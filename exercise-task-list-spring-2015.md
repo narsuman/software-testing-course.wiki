@@ -2,13 +2,8 @@ About this document
 
 In Finnish
 
-RYHMÄTYÖTEHTÄVÄT:
 
-https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
-
-
-
-## TUNTIHARJOITUKSET:
+## TUNTIHARJOITUKSET
 
 1. [Ford Malibu Infotaiment System](case-ford-malibu-infotainment)
 1. [Testlink Työkaluun tutustuminen](about-test-management-using-testlink-1)
@@ -16,7 +11,12 @@ https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
 
 
-##  Henkilökohtainen tehtävä aloitetaan (Päivä 4)
+##  HENKILÖKOHTAINEN TEHTÄVÄ 
 
 1. [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
+
+
+## RYHMÄTYÖTEHTÄVÄT:
+
+https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
 
