@@ -2,6 +2,8 @@ About this document
 
 In Finnish
 
+![Tasks to solve](https://dl.dropboxusercontent.com/u/14115930/IIO12300_OpintojaksonIntro2014.jpg)
+
 
 ## TUNTIHARJOITUKSET
 
