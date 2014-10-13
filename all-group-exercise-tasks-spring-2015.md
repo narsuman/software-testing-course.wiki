@@ -5,31 +5,6 @@
 
 
 
-Ryhmätyötehtävä–  RH7 Testaushallinan välineet
-
-Tutustukaa erilaisiin testauksen hallinta välineisiin Testlink:in ohella
-
-
-http://en.wikipedia.org/wiki/Test_management_tools
-
-https://www.melioratestlab.com/
-
-https://quickstart.atlassian.com/download/jira/get-started/test-management/set-up
-
-Vertailkaa yhtä valittua Testlink:in kanssa
-
-Vaatimukset:
-
-Raportti aiheesta ja lyhyt esitys 5 min
-
-
-Aikataulu:
-Palautettava tulos:
-Palautustilanne: Tarkistetaan tunnilla/ sähköposti
-Arviointi: Hyväksytty / Hylätty
-
-
-
 Ryhmätyötehtävä –  8  - Videopohjainen testitapaus (Tulevaisuus konsepti)
 
 Ryhmä suunnittelee kaksi (2) kappaletta videomuotoista testitapausta ja suunnittelee tapaukset ST1 palvelimen testlink:iin. Testitapaukseen liittyvä video ladataan youtubeen ja upotetaan (iframe) testitapauksen kuvaukseen  (Edit source).
