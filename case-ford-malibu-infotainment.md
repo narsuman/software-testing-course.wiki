@@ -11,7 +11,7 @@ Tämän testin vastapariksi voi suunnitella "Negatiivisen" -testi jossa jossa ka
 
 Näiden lisäksi suunnitellaan testitapauksia käyttäen eri näkökulmia, joita on esitelty seuraavassa artikkelissa:
 
-https://www.dropbox.com/sh/0jxe2e34ykpk5x1/jk3b65YfnM/Esitelm%C3%A4t%20ja%20%20materiaalit/GoodTest.pdf
+http://www.kaner.com/pdfs/GoodTest.pdf
 
 Esim: Käytettävyys, Riskipohjaisuus, performanssi etc.
 
