@@ -1,4 +1,4 @@
----++ Software Testing Course 2015 
+## Software Testing Course 2015 
 
 https://www.dropbox.com/s/kwash2hqyimk7h2/FreeNestTestingCourseMaterial_underwork.pdf
 
