@@ -1,17 +1,22 @@
-Yksilötehtävä –  HT1 -  Testaussuunnitelma
+Ryhmätyötehtävä –  RH1 – Testaushallinnan toimintaympäristö
 
-Tehtävän tekijä kehittää testitapaus esimerkkejä liittyen sovittuun vaatimusmääritelmään/ohjelmistoon.
-Kohteena voi olla esimerkiksi ohjelmistoprojektin aikana kehitetty ohjelmisto. Tärkeintä on käyttää suunnittelun kohteena todellista kohdetta. Testitapauksista koostetaan testaussuunnitelma, joka tallennetaan PDF muotoon. Testisuunnitelmassa esitellään ominaisuudet joita testitapauksilla aiotaan testata. Testitapauksia kirjoitetaan 15 kpl.   
-(Materiaali kannattaa koostaa Testlink muodossa) 
+Testaustyövälineympäristön asennus ja käyttöönotto
+
+Asenna Testlink 1.9.7 testaushallintatyökalu sovittuun palvelin ympäristöön (Ubuntu 12.04)
+
+Asenna valinnainen vikahallinta työkalu.  Ja integroi nämä yhteen käyttäen Testlinkin Issue Tracker integration ominaisuutta. ( esimerkkejä Bugzilla, Mantis, Trac )
 
 Vaatimukset:
-Opiskelija totetuttaa omaehtoisesti testaussuunnitelman valitsemalleen kohteelle. Testitapaukset kuvataan testitapausformaatissa ks. Testlink 
-
+Testlink 1.9.7 asennettuna
+Vikakanta (Bugzilla 4.x, Jira 5.0, Trac 12.x etc Mantis 1.x) asennettuna
+Testlink “Issue Tracker” integraatio toimii
+Käyttäjätunnukset kaikilla ryhmän jäsenillä
 Aikataulu:
-Helmikuu 2014
-
+Tarkastetaan Helmikuun aikana  
 Palautettava tulos:
-
-PDF dokumentti sähköposti
+Ryhmä esittelee toimintaympäristön ja pystyy esittelemään kurssilla tehtyjä harjoituksia ympäristön avulla. Esim. testitapauksia ja suunnitelmia. Jokainen ryhmän jäsen kykenee esittelemään tuloksia.
 Palautustilanne: Tarkistetaan tunnilla/ sähköposti
-Arviointi: (1-5)
+Tulos tarkistetaan tunnin aikana.
+
+Arviointi: Hyväksytty / Hylätty
+
