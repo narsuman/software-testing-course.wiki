@@ -1,1 +1,1 @@
-Test
+https://github.com/narsuman/software-testing-course/wiki
