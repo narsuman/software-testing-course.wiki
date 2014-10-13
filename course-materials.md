@@ -1,6 +1,4 @@
----++ Testing Course 12300.4K0D1 2014
-
-FreeNest oriented Course Material:
+---++ Software Testing Course 2015 
 
 https://www.dropbox.com/s/kwash2hqyimk7h2/FreeNestTestingCourseMaterial_underwork.pdf
 
@@ -8,13 +6,14 @@ All other material:
 
 https://www.dropbox.com/sh/0jxe2e34ykpk5x1/v_Wicc8vh3
 
----++ Official Course Book
+http://www.docendo.fi/products/pics/978-952-5912-99-9.jpg
+Ohjelmistotestauksen käsikirja 
+Jussi Pekka Kasurinen, Docendo
 
-<img alt="" height="206" src="http://www.docendo.fi/products/pics/978-952-5912-99-9.jpg" width="140" />
+http://www.docendo.fi/tuote/978-952-5912-99-9
+952-5912-99-9</a>
 
-Ohjelmistotestauksen käsikirja: Jussi Pekka Kasurinen, Docendo
 
-<a href="http://www.docendo.fi/tuote/978-952-5912-99-9" target="_top">http://www.docendo.fi/tuote/978-952-5912-99-9</a>
 
 
 ##  Interesting Links
@@ -31,3 +30,15 @@ Ohjelmistotestauksen käsikirja: Jussi Pekka Kasurinen, Docendo
 | Finnish Software Testing Board (FiSTB) | http://www.fistb.fi/#! | |
 | Good Test ? | http://www.kaner.com/pdfs/GoodTest.pdf | |
 | Unit Testing ? | http://stackoverflow.com/questions/67299/is-unit-testing-worth-the-effort | |
+
+## Interesting persons 
+
+| Cem Kaner | http://kaner.com/ | http://www.youtube.com/watch?v=2g4EqP57l7I&list=PL1C98945CECC21E22 |
+| James Bach | http://www.satisfice.com/ | http://www.youtube.com/watch?v=3FTwaojNkXw |
+| Janet Gregory | | |
+| Lisa Crispin | | http://www.youtube.com/watch?v=tbOKe9WpnRw |
+| Elisabeth Hendrickson | | http://www.youtube.com/watch?v=bqrOnIECCSg |
+| Matt Heusser | | http://www.youtube.com/watch?v=xkqqwwwugdY&feature=youtu.be |
+| Michael Bolton | | http://www.youtube.com/watch?v=VNfPwD9u9Bk |
+| Jerry Weinberg | | http://www.softwaretestpro.com/Item/4920/ |
+| | | http://www.youtube.com/watch?v=XcT4yYu_TTs |
