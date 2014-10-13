@@ -23,7 +23,7 @@
 |Vaatimushallinnan muistelo - Pet Capsule Concept v1.2.3 materiaali||
 |James Bach esitelmä http://www.youtube.com/watch?v=3FTwaojNkXw||
 |User Story ?||
-|JULKJAISU - Release||
+|JULKAISU - Release||
 |KOONTI - Build||
 |Use Case ?||
 |Vaatimukset: Toiminnallinen ja Ei-toiminnnallinen ?||
