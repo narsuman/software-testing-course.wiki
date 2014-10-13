@@ -11,16 +11,10 @@ https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
 TUNTIHARJOITUKSET:
 
 [Ford Malibu Infotaiment System](case-ford-malibu-infotainment)
+[Tesaushallinta ja Testlink Työkaluun tutustuminen ](about-test-management-using-testlink-1)
 
 
 
-
-Testaushallinta ja Testlink työkaluun perehtyminen (Päivä 4)
-
-Yksi ryhmäläinen otaa vastuulleen luoda käyttäjätunnukset ryhmän jäsenille st1:en testlink työkaluun.
-Ryhmän jäsenet kirjaavat aiemmin suunnittelemansa testitapaukset ja koostavat niista itsenäisen testisuunnitelman.
-Kaikki ryhmän jäsenet ovat vastuullisia kirjoittamaan suunnittelemansa testitapaukset Testlink järjestelmään.
-Ryhmien sisällä on valittu Testlink Admin joka kertoo tarvittaessa lisää, minne testitapaukset on tarkoitus sijoittaa
 Testaushallinta ja Testlink työkaluun perehtyminen osa 2 (Päivä 4)
 
 Ryhmän viimeistelevät testitapaukset tunnin alussa. Jokaisen ryhmän admin henkilö kopioi muilta ryhmiltä suunnitellut testitapaukset ja liittää ne osaksi omaa projektia.
