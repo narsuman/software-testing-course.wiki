@@ -1,8 +1,8 @@
 Welcome to the software-testing-course wiki!
 
 
-| Tables        | Are           | Cool  |
+| Topic        | Link           | Misc  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
+| Aikataulu  / Course Schedule | course-schedule-spring-2015 | TBD |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
