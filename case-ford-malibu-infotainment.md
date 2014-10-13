@@ -1,6 +1,6 @@
 Testisuunnitelma Case :Ford Malibu Infotainment 
 
-Opiskelija tutustuu Ford Malibu 2014 mallin "infotainment"-ominaisuuksiin ja valitsee kiinnostavan kohteen testitapausten suunnittelulle 
+Opiskelija tutustuu Ford Malibu 2014 mallin "infotainment"-ominaisuuksiin ja valitsee kiinnostavan kohteen testitapausten suunnittelulle. 
 
 Materiaali löytyy täältä: https://www.dropbox.com/sh/0jxe2e34ykpk5x1/FGUbytQeyz/Case%20Storys/2k14malibu_info.pdf
 Testitapauksia suunnitellaan 5. kpl ja ne kirjataan muistiin esim. Wiki/Word/Notepad etc muotoon
