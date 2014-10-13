@@ -1,4 +1,4 @@
----++ Software Testing Course
+## Software Testing Course
 
 | date | meeting | Topics | Timing | Material |
 |:------------|:------------|:------------|:------------|:------------|
