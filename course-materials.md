@@ -1,4 +1,4 @@
-| *Material* | *Link* | *Comment* |
+| Material | Link | Comment |
 | ISTQB Sanasto | http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto.pdf | |
 | James Back presentation | http://www.youtube.com/watch?v=3FTwaojNkXw | |
 | ISTQB | http://www.istqb.org/ | After James :) |
