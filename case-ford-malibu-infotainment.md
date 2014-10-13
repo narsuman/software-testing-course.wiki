@@ -1,4 +1,4 @@
-Ford Malibu Infotainment testisuunnittelu (Päivä 2)
+Testisuunnitelma Case :Ford Malibu Infotainment 
 
 Opiskelija tutustuu Ford Malibu 2014 mallin "infotainment"-ominaisuuksiin ja valitsee kiinnostavan kohteen testitapausten suunnittelulle 
 
