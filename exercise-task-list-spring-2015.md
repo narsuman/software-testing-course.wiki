@@ -23,9 +23,13 @@ PT1
 GT1
 
 1. [Group Tasks](all-group-exercise-tasks-spring-2015)
-
-[Group Task 1](group-task-GT1-spring-spring-2015)
-
+1. [Group Task 1](group-task-GT1-spring-spring-2015)
+1. [Group Task 2](group-task-GT2-spring-spring-2015)
+1. [Group Task 3](group-task-GT3-spring-spring-2015)
+1. [Group Task 4](group-task-GT4-spring-spring-2015)
+1. [Group Task 5](group-task-GT5-spring-spring-2015)
+1. [Group Task 6](group-task-GT6-spring-spring-2015)
+1. [Group Task 7](group-task-GT7-spring-spring-2015)
 
 https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
 
