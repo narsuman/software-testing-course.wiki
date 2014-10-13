@@ -32,5 +32,5 @@ GT1
 1. [Group Task 7](group-task-GT7-spring-spring-2015)
 1. [Group Task 8](group-task-GT8-spring-spring-2015)
 
-https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
+
 
