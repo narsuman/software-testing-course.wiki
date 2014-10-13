@@ -15,8 +15,14 @@ In Finnish
 
 1. [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
 
+PT1
+
 
 ## RYHMÄTYÖTEHTÄVÄT:
+
+GT1
+
+1. [Group Tasks](all-group-exercise-tasks-spring-2015)
 
 https://www.dropbox.com/s/km08r20p5f24gh9/Ryhm%C3%A4ty%C3%B6t%202014.pdf
 
