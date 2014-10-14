@@ -1,6 +1,6 @@
 Welcome to the software-testing-course wiki!
 
-![](https://www.dropbox.com/s/vnnevf25051h970/2014-07-20%2010.36.40.jpg?dl=1)
+![](https://github.com/narsuman/software-testing-course/blob/master/misc-graphics/2014-07-20%2010.36.40.jpg)
 
 | Topic        | Link           | Misc  |
 | ------------- |:-------------:| -----:|
