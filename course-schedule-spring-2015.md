@@ -7,17 +7,16 @@
 | 29 Jan 2015 | [Day 3](about-topics-day-3) | Design, planning and management | 4h |
 | 5 Feb 2015 | [Day 4](about-topics-day-4) | Test Execution and error reporting | 4h |
 | 12 Feb 2015 | [Day 5](about-topics-day-5) | Error/Defect/Issue management and reporting | 4h |
-| 19 Feb 2015 | [Day 6](about-topic-day 6) | Quality Assurance ? | 4h |
+| 19 Feb 2015 | [Day 6](about-topic-day 6) | Quality Assurance ? + Group Work Review | 4h |
 | 26 Feb 2015 | remote week | remote week | 4h |
 | 5 Mar 2015 | [Day 7](about-topic-day-7) | Test automation - Unit Testing & Continuous Integration 1 | 4h | 
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 4h | 
 | 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework 1 | | 4h |
 | 26 Mar 2015 | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework 2 | | 4h |
-| 2 Apr 2015 | Day 11 | tbd | 4h | HarjoitusTehtavatKurssille |
-| 9 Apr 2015 | Day 11 | tbd | 4h | HarjoitusTehtavatKurssille |
-| 16 Apr 2015 | Day 12 | tbd | 4h | HarjoitusTehtavatKurssille |
-| 23 Apr 2015 | Day 13 | tbd  Group work review | |
-| 30 Apr 2015 | Day 13 | Ketaus/Ryhmätöiden luovutus | 2h |
+| 2 Apr 2015 | Day 11 | Visitor Lecture | 4h | 
+| 9 Apr 2015 | Day 11 | Visitor Lecture | 4h | 
+| 16 Apr 2015 | Day 12 | Exam + Groupwork review| 4h | 
+| 23 Apr 2015 | Day 13 | Exam results Group work review | |
+| 30 Apr 2015 | Day 13 |  | 2h |
 | 15 Apr 2015 | Day 14 | Tentti | 2 h |
 | 22 Apr 2015 | Day 15 | Palatukset | |
-| 29 Apr 2015 | Day 16 | Uusintakoe / tarkistus |
