@@ -1,4 +1,4 @@
-
+| Item | What |
 | :-----------------|:----------------- |
 | Vaatimusmäärittely| |
 | HYVÄKSYNTÄTESTAUS - Acceptance Testing| |
