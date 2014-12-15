@@ -1,5 +1,5 @@
 
-| :----------------- | :----------------- |
+| :-----------------|:----------------- |
 | Vaatimusmäärittely| |
 | HYVÄKSYNTÄTESTAUS - Acceptance Testing| |
 | INTEGRAATIOTESTAUS - Integration Testing| |
