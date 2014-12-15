@@ -2,8 +2,8 @@
 
 | date | meeting | Topics | Timing | Material |
 |:------------|:------------|:------------|:------------|:------------|
-| 7 Jan 2015 | [Day 1](about-topics-day-1) | Course Introduction What is testing, Who want's to be a tester! http://www.youtube.com/watch?v=3FTwaojNkXw FISTB,ISTQB, peruskäsitteet Vaatimushallinan muistelo | 4h | HarjoitusTehtavatKurssille |
-| 14 Jan 2015 | [Day 2](about-topics-day-2) | Testaustasot ja testaussuunnittelu, Järjestelmätestaus ja eri osa-alueet | 4h | HarjoitusTehtavatKurssille |
+| 7 Jan 2015 | [Day 1](about-topics-day-1) | Course Introduction | 4h | HarjoitusTehtavatKurssille |
+| 14 Jan 2015 | [Day 2](about-topics-day-2) | Testing levels, Design and Plan 1 | 4h | HarjoitusTehtavatKurssille |
 | 21 Jan 2015 | [Day 3](about-topics-day-3) | Testaushallinnan alkeet ja testisunnittelu | 4h | HarjoitusTehtavatKurssille |
 | 28 Jan 2015 | Day 4 | Testisuunnitelman ajo + raportointi | 4h | HarjoitusTehtavatKurssille |
 | 4 Feb 2015 | Day 5 | Vianhallinta ja vikaraportointi  DefectWorkFlowExamples | 4h | HarjoitusTehtavatKurssille |
