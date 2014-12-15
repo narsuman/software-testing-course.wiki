@@ -17,6 +17,4 @@
 | 9 Apr 2015 | [Day 12](about-topic-day-12) | Visitor Lecture | 4h | 
 | 16 Apr 2015 | [Day 13](about-topic-day-13) | Exam + Groupwork review| 4h | 
 | 23 Apr 2015 | [Day 14](about-topic-day-14) | Exam results Group work review | |
-| 30 Apr 2015 | [Day 15](about-topic-day-15) |  | 2h |
-| 15 Apr 2015 | [Day 16](about-topic-day-16) | Tentti | 2 h |
-| 22 Apr 2015 | [Day 17](about-topic-day-17) | Palatukset | |
+| 30 Apr 2015 | [Day 15](about-topic-day-15) | New Try / Return | 2h |
