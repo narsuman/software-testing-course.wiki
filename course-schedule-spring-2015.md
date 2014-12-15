@@ -1,7 +1,7 @@
 ## Software Testing Course
 
 | date | meeting | Topics | Timing | Misc |
-|:------------|:------------|:------------|:------------|:------------|
+|:--------------|:------------|:------------|:------------|:------------|
 | 15 Jan 2015 | [Day 1](about-topics-day-1) | Course Introduction | 4h |
 | 22 Jan 2015 | [Day 2](about-topics-day-2) | Testing levels, design and Planning  | 4h |
 | 29 Jan 2015 | [Day 3](about-topics-day-3) | Design, planning and management | 4h |
