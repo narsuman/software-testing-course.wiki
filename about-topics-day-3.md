@@ -1,7 +1,7 @@
-|Vaatimusmäärittely||
-|HYVÄKSYNTÄTESTAUS - Acceptance Testing||
-|INTEGRAATIOTESTAUS - Integration Testing||
-|http://www.istqb.org/||
+| Vaatimusmäärittely| |
+|HYVÄKSYNTÄTESTAUS - Acceptance Testing| |
+|INTEGRAATIOTESTAUS - Integration Testing| |
+|http://www.istqb.org/ | |
 |ISTQB Syllabus||
 |JÄRJESTELMÄTESTAUS - System Testing||
 |TESTAUSTASOT - Testing Levels||
