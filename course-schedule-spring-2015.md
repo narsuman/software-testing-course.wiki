@@ -11,8 +11,8 @@
 | 26 Feb 2015 | remote week | remote week | 4h |
 | 5 Mar 2015 | [Day 7](about-topic-day-7) | Test automation - Unit Testing & Continuous Integration 1 | 4h | 
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 4h | 
-| 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework | | 4h |
-| 26 Mar 2015 | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework | | 4h |
+| 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework 1 | | 4h |
+| 26 Mar 2015 | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework 2 | | 4h |
 | 2 Apr 2015 | Day 11 | tbd | 4h | HarjoitusTehtavatKurssille |
 | 9 Apr 2015 | Day 11 | tbd | 4h | HarjoitusTehtavatKurssille |
 | 16 Apr 2015 | Day 12 | tbd | 4h | HarjoitusTehtavatKurssille |
