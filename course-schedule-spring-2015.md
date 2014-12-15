@@ -8,6 +8,7 @@
 | 5 Feb 2015 | [Day 4](about-topics-day-4) | Test Execution and error reporting | 4h |
 | 12 Feb 2015 | [Day 5](about-topics-day-5) | Error/Defect/Issue management and reporting | 4h |
 | 19 Feb 2015 | [Day 6](about-topic-day 6) | Quality Assurance ? | 4h |
+| 26 Feb 2015 | remote week | remote week | 4h |
 | 5 Mar 2015 | [Day 7](about-topic-day-7) | Test automation - Unit Testing & Continuous Integration 1 | 4h | 
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 4h | 
 | 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework | | 4h |
