@@ -28,13 +28,15 @@ http://www.docendo.fi/tuote/978-952-5912-99-9
 | [ISTQB](http://www.istqb.org/) | web  |  |
 | [TestausOSY](http://testausosy.fi/) | web |
 | [TestausOSY Linkedin group](http://www.linkedin.com/groups/TestausOSY-FAST-1812274/about) | web | |
-| stickyminds | | |
+| [Stickyminds](http://www.stickyminds.com/) | web |  |
 | [Finnish Software Testing Board (FiSTB)](http://www.fistb.fi/#!) | web  | |
 | [What is a good Test](http://www.kaner.com/pdfs/GoodTest.pdf) | pdf | |
 | [Unit Testing](http://stackoverflow.com/questions/67299/is-unit-testing-worth-the-effort)   | web | |
 
 ## Interesting persons 
 
+| Who | Link | Info |
+|:-----------|:------------------|:-------------------|
 | Cem Kaner | http://kaner.com/ | http://www.youtube.com/watch?v=2g4EqP57l7I&list=PL1C98945CECC21E22 |
 | James Bach | http://www.satisfice.com/ | http://www.youtube.com/watch?v=3FTwaojNkXw |
 | Janet Gregory | | |
