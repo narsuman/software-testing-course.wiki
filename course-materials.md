@@ -24,10 +24,10 @@ http://www.docendo.fi/tuote/978-952-5912-99-9
 ##  Interesting Links
 
 
-| Material | Link | Comment |
+| Material | Type | Comment |
 |:-----------|:------------------|:-------------------| 
-| ISTQB Sanasto | http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto.pdf | |
-| James Back presentation | http://www.youtube.com/watch?v=3FTwaojNkXw | |
+| [ISTQB Sanasto](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto.pdf) | :scroll:  | | 
+
 | ISTQB | http://www.istqb.org/ | After James :) |
 | TestausOSY | http://testausosy.fi/ | |
 | [[TestausOSY][T]]estausISY Linkedin | http://www.linkedin.com/groups/TestausOSY-FAST-1812274/about | |
