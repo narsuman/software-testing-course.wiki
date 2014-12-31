@@ -16,5 +16,5 @@
 | 2 Apr 2015 | [Day 11](about-topic-day-11) | Visitor Lecture | 4h | 
 | 9 Apr 2015 | [Day 12](about-topic-day-12) | Visitor Lecture | 4h | 
 | 16 Apr 2015 | [Day 13](about-topic-day-13) | Exam + Groupwork review| 4h | 
-| 23 Apr 2015 | [Day 14](about-topic-day-14) | Exam results Group work review | |
-| 30 Apr 2015 | [Day 15](about-topic-day-15) | New Try / Return | 2h |
+| 23 Apr 2015 | [Day 14](about-topic-day-14) | Exam results Group work review | 2 |
+| 30 Apr 2015 | [Day 15](about-topic-day-15) | Retry Exam / Return | 2h |
