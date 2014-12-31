@@ -37,6 +37,7 @@ http://www.docendo.fi/tuote/978-952-5912-99-9
 
 | Who | Link | Info |
 |:-----------|:------------------|:-------------------|
+| Maaret Pyhäjärvi | http://visible-quality.blogspot.fi/ https://www.linkedin.com/in/maaret | 
 | Cem Kaner | http://kaner.com/ | http://www.youtube.com/watch?v=2g4EqP57l7I&list=PL1C98945CECC21E22 |
 | James Bach | http://www.satisfice.com/ | http://www.youtube.com/watch?v=3FTwaojNkXw |
 | Janet Gregory | | |
