@@ -3,9 +3,7 @@
 
 
 
-
-
-https://www.dropbox.com/s/kwash2hqyimk7h2/FreeNestTestingCourseMaterial_underwork.pdf
+[Testing Course](https://www.dropbox.com/s/kwash2hqyimk7h2/FreeNestTestingCourseMaterial_underwork.pdf)
 
 All other material:
 
@@ -24,17 +22,16 @@ http://www.docendo.fi/tuote/978-952-5912-99-9
 ##  Interesting Links
 
 
-| Material | Type | Comment |
+| Material | Format | Comment |
 |:-----------|:------------------|:-------------------| 
-| [ISTQB Sanasto](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto.pdf) | :scroll:  | | 
-
-| ISTQB | http://www.istqb.org/ | After James :) |
-| TestausOSY | http://testausosy.fi/ | |
-| [[TestausOSY][T]]estausISY Linkedin | http://www.linkedin.com/groups/TestausOSY-FAST-1812274/about | |
+| [ISTQB Sanasto](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto.pdf) | pdf  | | 
+| [ISTQB](http://www.istqb.org/) | web  |  |
+| [TestausOSY](http://testausosy.fi/) | web |
+| [TestausOSY Linkedin group](http://www.linkedin.com/groups/TestausOSY-FAST-1812274/about) | web | |
 | stickyminds | | |
-| Finnish Software Testing Board (FiSTB) | http://www.fistb.fi/#! | |
-| Good Test ? | http://www.kaner.com/pdfs/GoodTest.pdf | |
-| Unit Testing ? | http://stackoverflow.com/questions/67299/is-unit-testing-worth-the-effort | |
+| [Finnish Software Testing Board (FiSTB)](http://www.fistb.fi/#!) | web  | |
+| [What is a good Test](http://www.kaner.com/pdfs/GoodTest.pdf) | pdf | |
+| [Unit Testing](http://stackoverflow.com/questions/67299/is-unit-testing-worth-the-effort)   | web | |
 
 ## Interesting persons 
 
