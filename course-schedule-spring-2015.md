@@ -13,8 +13,8 @@
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 4h | 
 | 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework 1 | 4h |  |
 | 26 Mar 2015 | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework 2 | 4h |  |
-| 2 Apr 2015 | [Day 11](about-topic-day-11) | Visitor Lecture | 4h | 
-| 9 Apr 2015 | [Day 12](about-topic-day-12) | Visitor Lecture | 4h | 
+| 2 Apr 2015 | [Day 11](about-topic-day-11) | fMBT Antti Kervinen Intel - Visitor Lecture, Digia | 4h | 
+| 9 Apr 2015 | [Day 12](about-topic-day-12) | Model Based Performance testing Ixonos -  Visitor Lecture | 4h | 
 | 16 Apr 2015 | [Day 13](about-topic-day-13) | Exam + Groupwork review| 4h | 
 | 23 Apr 2015 | [Day 14](about-topic-day-14) | Exam results Group work review | 2 |
 | 30 Apr 2015 | [Day 15](about-topic-day-15) | Retry Exam / Return | 2h |
