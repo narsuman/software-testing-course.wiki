@@ -1,0 +1,21 @@
+Kurssin aikana tehtävä testisuunnittelu ja niiden hallinta tehdää käyttäen apuna Testlink -työkalua (testlink.org) 
+
+Kurssille varattu palvelin löytyy osoitteesta: http://st2015.n4sjamk.org/
+
+
+Jokaiselle ryhmälle on varattu erillinen virtuaalikone instanssi, jonka avulla voidaan demonstroida ryhmätöiden tuloksia.
+
+Koneet on nimetty
+
+| Tiimi | Kone | Ip | 
+| :--: | :--: | :--: |
+| Team1 | Ewok1.labranet | x.x.x.x |
+| Team2 | Ewok2.labranet | x.x.x.x |
+| Team3 | Ewok3.labranet | x.x.x.x |
+| Team3 | Ewok4.labranet | x.x.x.x |
+| Team3 | Ewok5.labranet | x.x.x.x |
+| Team3 | Ewok6.labranet | x.x.x.x |
+| Team3 | Ewok7.labranet | x.x.x.x |
+
+
+
