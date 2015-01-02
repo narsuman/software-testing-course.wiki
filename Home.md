@@ -9,7 +9,7 @@ Welcome to the software-testing-course wiki!
 | [Ryhmätyötehtävät](exercise-task-list-spring-2015) | :page_facing_up:  | TBD |
 | [Henkilökohtainen tehtävä](exercise-task-list-spring-2015) | :page_facing_up:  | TBD |
 | [Ryhmien edistyminen](current-team-progress-spring-2015) | :page_facing_up:  | TBD |
-| [Services for Course](about-serivice-in-use)
+| [Kurssipalvelimet](about-serivices-in-use)
 
 
 Yleiset tärkeät materiaalit:
