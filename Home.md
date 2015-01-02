@@ -12,6 +12,7 @@ Welcome to the software-testing-course wiki!
 | [Kurssipalvelimet](about-serivices-in-use)
 
 
+
 Yleiset tärkeät materiaalit:
 
 | Aihe/Topic | Formaatti |  Muuta/Misc  |
