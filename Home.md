@@ -1,6 +1,6 @@
 Welcome to the software-testing-course wiki!
 
-![](https://github.com/narsuman/software-testing-course/blob/master/misc-graphics/2014-07-20%2010.36.40.jpg)
+![](http://img3.wikia.nocookie.net/__cb20071018160826/starwars/images/b/b7/Ewoks-endor.jpg)
 
 | Aihe/Topic | Formaatti |  Muuta/Misc  |
 | ------------- |:-------------:| -----:|
