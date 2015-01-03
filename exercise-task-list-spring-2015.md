@@ -13,11 +13,7 @@ In Finnish
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
 
 
-##  HENKILÖKOHTAINEN TEHTÄVÄ 
 
-1. [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
-
-PT1
 
 
 ## RYHMÄTYÖTEHTÄVÄT:
