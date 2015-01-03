@@ -1,14 +1,17 @@
 Yksilötehtävä –  HT1 -  Testaussuunnitelma
 
-Tehtävän tekijä kehittää testitapaus esimerkkejä liittyen sovittuun vaatimusmääritelmään/ohjelmistoon.
-Kohteena voi olla esimerkiksi ohjelmistoprojektin aikana kehitetty ohjelmisto. Tärkeintä on käyttää suunnittelun kohteena todellista kohdetta. Testitapauksista koostetaan testaussuunnitelma, joka tallennetaan PDF muotoon. Testisuunnitelmassa esitellään ominaisuudet joita testitapauksilla aiotaan testata. Testitapauksia kirjoitetaan 15 kpl.   
-(Materiaali kannattaa koostaa Testlink muodossa) 
+Tehtävän tekijä suunnittelee joukon testitapauksia liittyen Contriboard -tuotteeseen. 
+Testien tehtävänä on validoida Contriboard -tuote hyväksyntätestejä.
+
+Kaikki suunnitellut testi talletetaan Testlink -työkaluun (st2014.n4sjamk.org) ja sen avulla luodaan yleistestisuunnitelma (MPT) sekä testisuunnitelma (Test Suite). Suunitelma "tulostetaan" pdf muotoiseksi dokumentiksi. Testitapauksia kirjoitetaan 15 kpl.   
+
+Testitapauksien on oltava suoritettavissa eri henkilön toimesta! 
 
 Vaatimukset:
-Opiskelija totetuttaa omaehtoisesti testaussuunnitelman valitsemalleen kohteelle. Testitapaukset kuvataan testitapausformaatissa ks. Testlink 
+Opiskelija totetuttaa omaehtoisesti yleistestaussuunnitelman ja testisuunnitelman valitulle kohteelle. Testitapaukset kuvataan testitapausformaatissa ks. Testlink 
 
 Aikataulu:
-Helmikuu 2014
+Helmikuu 2015
 
 Palautettava tulos:
 
