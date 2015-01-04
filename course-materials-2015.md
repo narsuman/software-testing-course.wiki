@@ -1,5 +1,6 @@
 ## Kurssimateriaalit 2015
 
+Tässä kokoelma materiaalieja, joita voit tutkia kurssin ohessa. Dropbox -jaosta löytyvät kaikki tunnilla käydyt esitykset. 
 
 ## Dropbox
 
@@ -11,15 +12,12 @@
 http://en.wikipedia.org/wiki/Software_testing
 
 
-## Hyvää luettavaa:
+## Suomenkielistä kirjallisuutta:
 
 [Ohjelmistotestauksen käsikirja, Jussi Pekka Kasurinen, Docendo](http://www.docendo.fi/ohjelmistotestauksen-kasikirja.html)
 
 
-
-
-##  Linkkejä
-
+## Järjestöt & Yhteisöt
 
 | Material | Format | Comment |
 |:-----------|:------------------|:-------------------| 
@@ -29,6 +27,16 @@ http://en.wikipedia.org/wiki/Software_testing
 | [TestausOSY Linkedin group](http://www.linkedin.com/groups/TestausOSY-FAST-1812274/about) | web | |
 | [Stickyminds](http://www.stickyminds.com/) | web |  |
 | [Finnish Software Testing Board (FiSTB)](http://www.fistb.fi/#!) | web  | |
+
+
+##  Sekalaisia linkkejä
+
+| Material | Format | Comment |
+|:-----------|:------------------|:-------------------| 
+| http://ohjelmistotestaus.fi/ | web | |
+
+| Material | Format | Comment |
+|:-----------|:------------------|:-------------------| 
 | [What is a good Test](http://www.kaner.com/pdfs/GoodTest.pdf) | pdf | |
 | [Unit Testing](http://stackoverflow.com/questions/67299/is-unit-testing-worth-the-effort)   | web | |
 
