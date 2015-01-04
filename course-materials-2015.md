@@ -6,18 +6,14 @@
 [Täältä löytyy kaikki materiaali Dropbox jakona](https://www.dropbox.com/sh/4k1bsnd3esdpv8l/AAAvieieIiKpFLTjE0Gc0SPea?dl=0)
 
 
-## Wikipedia osaa kitetyttää!
+## Wikipedia 
 
 http://en.wikipedia.org/wiki/Software_testing
 
 
-
 ## Hyvää luettavaa:
 
-![](http://www.docendo.fi/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/9/7/9789525912999.jpg)
-
-[Ohjelmistotestauksen käsikirja, Jussi Pekka Kasurinen, Docendo](http://www.docendo.fi/tuote/978-952-5912-99-9
-952-5912-99-9)
+[Ohjelmistotestauksen käsikirja, Jussi Pekka Kasurinen, Docendo](http://www.docendo.fi/ohjelmistotestauksen-kasikirja.html)
 
 
 
