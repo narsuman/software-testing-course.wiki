@@ -39,7 +39,7 @@ http://en.wikipedia.org/wiki/Software_testing
 |:-----------|:------------------|:-------------------| 
 | [What is a good Test](http://www.kaner.com/pdfs/GoodTest.pdf) | pdf | |
 | [Unit Testing](http://stackoverflow.com/questions/67299/is-unit-testing-worth-the-effort)   | web | |
-| [How to Write Clean, Testable Code](https://www.youtube.com/watch?v=XcT4yYu_TTs) | youtube | |
+| [How to Write Clean, Testable Code, Misco Hevery](https://www.youtube.com/watch?v=XcT4yYu_TTs) | youtube | |
 
 ## Kiinnostavia henkilöitä 
 
