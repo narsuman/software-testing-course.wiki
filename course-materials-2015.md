@@ -1,12 +1,15 @@
+## Kurssimateriaalit 2015
 
 
-## Tämän jos osaa niin homma on hanskassa :)
+## Dropbox
+
+[Täältä löytyy kaikki materiaali Dropbox jakona](https://www.dropbox.com/sh/4k1bsnd3esdpv8l/AAAvieieIiKpFLTjE0Gc0SPea?dl=0)
+
+
+## Wikipedia osaa kitetyttää!
 
 http://en.wikipedia.org/wiki/Software_testing
 
-## Materiaali
-
-[Täältä löytyy kaikki materiaali Dropbox jakona](https://www.dropbox.com/sh/4k1bsnd3esdpv8l/AAAvieieIiKpFLTjE0Gc0SPea?dl=0)
 
 
 ## Hyvää luettavaa:
