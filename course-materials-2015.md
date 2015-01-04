@@ -66,8 +66,8 @@ http://en.wikipedia.org/wiki/Software_testing
   * [DO-178b DO-178B:1992. Software Considerations in Airborne Systems and Equipment Certification,
 Requirements and Technical Concepts for Aviation (RTCA SC167)]()
   * [IEEE 610 IEEE 610.12:1990. Standard Glossary of Software Engineering Terminology.]()
-  * [IEEE 829 IEEE 829:1998. Standard for Software Test Documentation]()
-  * [IEEE 1008 IEEE 1008:1993. Standard for Software Unit Testing]()
+  * [IEEE 829 IEEE 829:1998. Standard for Software Test Documentation](http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?reload=true&punumber=4578271)
+  * [IEEE 1008 IEEE 1008:1993. Standard for Software Unit Testing](http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=2599)
   * [IEEE 1028 IEEE 1028:1997. Standard for Software Reviews and Audits]()
   * [IEEE 1044 IEEE 1044:1993. Standard Classification for Software Anomalies]()
   * [IEEE 1219 IEEE 1219:1998. Software Maintenance]()
