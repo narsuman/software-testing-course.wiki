@@ -16,6 +16,9 @@ http://en.wikipedia.org/wiki/Software_testing
 
 [Ohjelmistotestauksen käsikirja, Jussi Pekka Kasurinen, Docendo](http://www.docendo.fi/ohjelmistotestauksen-kasikirja.html)
 
+## Välineitä
+
+[Testing Tools](http://en.wikipedia.org/wiki/Category:Software_testing_tools)
 
 ## Järjestöt & Yhteisöt
 
