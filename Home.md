@@ -4,6 +4,7 @@ Welcome to the software-testing-course wiki!
 
 | Aihe/Topic | Formaatti |  Muuta/Misc  |
 | ------------- |:-------------:| -----:|
+| [Opintojakso intro 2015](https://www.dropbox.com/s/rwhelyxnhefwogk/IIO12300-opintojakson-Intro-2015.pdf?dl=0) | :scroll: | TBD |
 | [Kurssin Aikataulu / Schedule](course-schedule-spring-2015) | :page_facing_up:  | TBD |
 | [Kurssimateriaali] (course-materials-2015) | :file_folder: | TBD |
 | [Ryhmätyötehtävät](exercise-task-list-spring-2015) | :page_facing_up:  | TBD |
