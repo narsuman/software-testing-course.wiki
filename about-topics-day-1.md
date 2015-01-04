@@ -12,4 +12,4 @@ Agenda:
 
 Links:
 
-![](https://www.dropbox.com/s/vnnevf25051h970/2014-07-20%2010.36.40.jpg?dl=0)
+![kuva](https://www.dropbox.com/s/vnnevf25051h970/2014-07-20%2010.36.40.jpg?dl=1)
