@@ -1,10 +1,9 @@
-###  RHT1 – Testaushallinnan toimintaympäristö
-
-## Testlink -testaushallinta työkalun asennus ja käyttöönotto
+###  RHT1 – Testausjärjestelmän asentaminen ja käyttöönotto
 
 Asenna Testlink 1.9.11 testaushallintatyökalu sovittuun palvelin ympäristöön (Ubuntu 14.04)
+Samaan koneeseen asennetaan myös valinnainen Open Source pohjainen "Bugi Tracker" -työkalu.  Ohjelmistot liitetään yhteen soveltaen tähän Testlinkin "Issue Tracker" -integraatio ominaisuutta. 
 
-Asenna koneeseen myös valinnainen Open Source pohjainen "Bugi Tracker" -työkalu.  Integroi nämä yhteen soveltaen tähän Testlinkin "Issue Tracker" -integraatio ominaisuutta. 
+Esim. vikakantoja
 
   * Bugzilla
   * Mantis
@@ -16,6 +15,7 @@ Asenna koneeseen myös valinnainen Open Source pohjainen "Bugi Tracker" -työkal
   * Vikakanta (Bugzilla 4.x, Trac 12.x etc Mantis 1.x) asennettuna
   * Testlink “Issue Tracker” -integraatio toiminnassa
   * Käyttäjätunnukset kaikilla ryhmän jäsenillä
+
 ## Aikataulu:
 
   * Tarkastetaan Helmikuun aikana  
