@@ -1,21 +1,18 @@
-Ryhmätyötehtävä –  RH3 – Hyväksyntätestaus
+### Ryhmätyötehtävä –  RHT3 – käytettävyystestaus 
 
-Ryhmä kehittää käytettävyystestausjärjestelyn Docedumin kirjastoalustalle
+Ryhmä osallistuu käytettävyystestausjärjestelyyn Contriboard -palvelulle
 
-Ryhmä tutustuu käytettävyystestaukseen (esimerkkinä:  http://www.userpoint.fi/reports/VR%20verkkokauppa%20kaytettavyysarvio.pdf)
+## Vaatimukset:
 
-Vaatimukset:
-
-Perusskenaarioden määrittely
-Käytettävyys kriteerien määrittely
 Tulosten kerääminen ja raportointi
 
-Aikataulu:
+## Aikataulu:
+
+Maaliskuussa 2015 / Osallistuminen pakollinen
+
+## Palautettava tulos:
+
+Kirjatut vikaraportit ja huomiot arvioidaan
 
 
-Palautettava tulos:
-
-Skenaarioiden esittely ja tulosten raportointi
-
-Palautustilanne: Tarkistetaan tunnilla/ sähköposti
-Arviointi: HUOM Työ arvoidaan ryhmäkohtaisella arvosanalla 1-5
+Esimerkki raportti http://www.userpoint.fi/reports/VR%20verkkokauppa%20kaytettavyysarvio.pdf)
