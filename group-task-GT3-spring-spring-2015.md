@@ -1,6 +1,6 @@
 ### Ryhmätyötehtävä –  RHT3 – käytettävyystestaus 
 
-Ryhmä osallistuu käytettävyystestausjärjestelyyn Contriboard -palvelulle
+Ryhmä osallistuu käytettävyystestausjärjestelyyn Contriboard -palvelulle ja tuottaa huomioistaan raportin ks. [esimerkki](http://www.userpoint.fi/reports/VR%20verkkokauppa%20kaytettavyysarvio.pdf)
 
 ## Vaatimukset:
 
@@ -12,7 +12,4 @@ Maaliskuussa 2015 / Osallistuminen pakollinen
 
 ## Palautettava tulos:
 
-Kirjatut vikaraportit ja huomiot arvioidaan
-
-
-Esimerkki raportti http://www.userpoint.fi/reports/VR%20verkkokauppa%20kaytettavyysarvio.pdf)
+Raportti hyväksytty/hylätty
