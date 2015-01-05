@@ -1,4 +1,4 @@
-###  Ryhmätyötehtävä –  RHT1 – Testaushallinnan toimintaympäristö
+###  RHT1 – Testaushallinnan toimintaympäristö
 
 ## Testlink -testaushallinta työkalun asennus ja käyttöönotto
 
