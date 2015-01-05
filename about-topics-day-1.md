@@ -1,6 +1,10 @@
 Agenda:
 
 
+ * Johdatus kurssille
+ * GitHub - tunnukset
+ * [DropBox Materiaalit](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
+
 
 [Materiaalit Dropbox muodossa](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
 
