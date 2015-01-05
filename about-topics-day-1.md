@@ -1,6 +1,7 @@
 Agenda:
 
  * Johdatus kurssille
+ * Osallistujalista
  * GitHub - tunnukset
  * Peruskäsitteitä
  * [DropBox Materiaalit](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
