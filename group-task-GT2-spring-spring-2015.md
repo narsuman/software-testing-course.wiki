@@ -6,6 +6,10 @@ Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä.
 
 Tutustukaa Contriboard -tuotteen github issue -malliin ja pyrkikää toteuttamaan vastaava prosessi käyttäen JIRA:a 
 
+![](https://www.lucidchart.com/publicSegments/view/547dc4f0-5f74-4d4e-add8-48dc0a00d3e1/image.png)
+
+
+
 Contriboard -tuote pilkotaan oleellisimpiin osa-alueisiin / palvelukomponentteihin teamboard-io, api-service, UI, käytettävyys, tietokanta, yleiset...
 
 Ryhmän jäseniä vastuutetaan eri tehtäviin. Luo esimerkki vikaraportteja. (Katso esimerkkejä forumilta)
