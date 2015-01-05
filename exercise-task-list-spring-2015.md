@@ -18,17 +18,16 @@ In Finnish
 
 ## RYHMÄTYÖTEHTÄVÄT:
 
-GT1
 
-1. [Group Tasks](all-group-exercise-tasks-spring-2015)
-1. [Group Task 1](group-task-GT1-spring-spring-2015)
-1. [Group Task 2](group-task-GT2-spring-spring-2015)
-1. [Group Task 3](group-task-GT3-spring-spring-2015)
-1. [Group Task 4](group-task-GT4-spring-spring-2015)
-1. [Group Task 5](group-task-GT5-spring-spring-2015)
-1. [Group Task 6](group-task-GT6-spring-spring-2015)
-1. [Group Task 7](group-task-GT7-spring-spring-2015)
-1. [Group Task 8](group-task-GT8-spring-spring-2015)
+1. [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015)
+1. [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015)
+1. [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015)
+1. [Ryhmätyötehtävä 4](group-task-GT4-spring-spring-2015)
+1. [Ryhmätyötehtävä 5](group-task-GT5-spring-spring-2015)
+1. [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015)
+1. [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015)
+1. [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015)
+1. [Ryhmätyötehtävä 9](group-task-GT8-spring-spring-2015)
 
 
 
