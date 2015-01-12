@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/bkk14tzu5ze3hp6/fantasy-ruins-1-11059433.jpg?dl=1)
+![](http://thumbs.dreamstime.com/z/bug-computer-chip-2813860.jpg)
 
 ## IIO12300 Kurssin status
 
