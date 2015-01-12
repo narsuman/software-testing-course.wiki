@@ -23,4 +23,4 @@
    * Apua en osaa ! En löydä kotiin... [Paina tästä niin pääset wikiin](https://github.com/narsuman/software-testing-course/wiki)
    * Mitä kurssin aikana tapahtuu ? [ks. aikataulut](https://github.com/narsuman/software-testing-course/wiki/about-course-schedule-2015)
    * Miksi GitHub ? Niin, mietippä sitä....
-   * Miten saan kurssin ohjaajia/tilaajan kiinni arkiaikana? Kurssille on avattu [flowdock kanava](http://flowdock.com)  voit kirjautua tunnuksella chalfactor@gmail.com / Salasana kerrotaan kurssin aikana :)
+   
