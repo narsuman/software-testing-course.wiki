@@ -8,7 +8,8 @@ Agenda:
  * Johdanto peruskäsitteisiin
 
  * Testaus työnä?
- * 
+ 
+[Päivän valitut](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0) 
 
 
 (https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
