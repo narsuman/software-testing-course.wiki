@@ -1,14 +1,15 @@
 ## Ryhmätyötehtävä –  8  - Videopohjainen testitapaus (Tulevaisuus konsepti?)
 
-Ryhmä suunnittelee kaksi (2) kappaletta videomuotoista testitapausta Contriboard -palveluun liittyen ja tallettaa testitapaukset testlink:iin. Testitapaukseen liittyvä video ladataan youtubeen
+Ryhmä suunnittelee kaksi (2) kappaletta videomuotoista testitapausta Contriboard -palveluun liittyen ja tallettaa testitapaukset testlink:iin. Testitapaukseen liittyvä video ladataan youtubeen etc.
 
-Pyrkikää suunnittelemaan muokkaamaan / leikkaamaan testitapause siten, että sen ajo onnistuu ulkopuolisen testaajankin toimiesta. (Kirjoitakaa auki testi myös askeleina ja liittäkää ne osaksi testitapausta) 
+Pyrkikää suunnittelemaan muokkaamaan / leikkaamaan testitapaus esimerkki siten, että sen ajo onnistuu ulkopuolisen testaajankin toimesta. (Kirjoitakaa auki testi myös askeleina ja liittäkää ne osaksi testitapausta) 
 Kerätkää tärkeimmät huomiot/esilletulleet ongelmat suunnittelun aikana ja esitelkää ne katselmoinnin yhteydessä. 
 
-Vaatimukset:
+## Vaatimukset:
 
+Testlink -palvelimelta löytyy testitapaukset, joihin on liitetty video osuus. 
 Ryhmä on tuottanut testitapaukseen liittyvät videot, jotka voidaan tarvittaessa katsoa Youtubelta. 
-Testitapaukset kirjoitetaan johtaen ne suoraan tuotetun videon pohjalta.
+Kirjoitetut testitapaukset ovat yhteneväiset videon kanssa.
 
 
 
