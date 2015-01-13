@@ -19,7 +19,7 @@ In Finnish
 | [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | |
 | [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | |
 | [Ryhmätyötehtävä 4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | |
-| [Ryhmätyötehtävä 5](group-task-GT5-spring-spring-2015) | Hyväksytty/Hylätty | |
+| [Ryhmätyötehtävä 5](group-task-GT5-spring-spring-2015) | 1-5 p | |
 | [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | |
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | |
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | |
