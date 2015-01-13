@@ -4,7 +4,7 @@
 
 :exclamation: MUISTA PAKOLLINEN LÄSNÄOLO ENSIKERRALLA:exclamation:
 
-  * Ryhmä	IIO12S
+  * Ryhmä	IIO12S + Co
   * Aikaväli	12:15 - 15:45 :exclamation: 
   * Laboratoriotilat P2_D334 (TEKN/IT) :exclamation: 
     
