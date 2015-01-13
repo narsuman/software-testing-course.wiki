@@ -8,10 +8,7 @@ Agenda:
  * Johdanto peruskäsitteisiin
 
  * Testaus työnä?
- * Testaustasot - Testing Levels
- * Tarkistus & Validointi (Verification & Validation)
- * V -malli
- * Black box - White Box
+ * 
 
 
 (https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
