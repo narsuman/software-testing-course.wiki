@@ -2,7 +2,7 @@
 
 Kurssin suorittaminen on mahdollista etänä (Tästä on sovittu erikseen)
 
-Kaikki harjoitustehtävät palautetaan henkilökohtaisina suorituksina ja ne arvioidaan erikseen. 
+Kaikki sovitut harjoitustehtävät palautetaan henkilökohtaisina suorituksina ja ne arvioidaan erikseen. 
 
 
 Lisää tietoa kun kurssi etenee...
