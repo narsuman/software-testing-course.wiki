@@ -12,7 +12,8 @@ Agenda:
 [Päivän valitut](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0) 
 
 
-(https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
+## Gurujen juttuja
+
  * [James Bach - Who want's to be a tester!](http://www.youtube.com/watch?v=3FTwaojNkXw) 
  * [James Bach Buccaneer-Tester: Winning your reputation](https://www.youtube.com/watch?v=MKFqwKSon-E)
  * [Buccaneer Tester?](http://www.qasig.org/presentations/buccaneertester.pdf)
