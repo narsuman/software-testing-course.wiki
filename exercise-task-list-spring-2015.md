@@ -13,8 +13,8 @@ In Finnish
 
 ## RYHMÄTYÖTEHTÄVÄT:
 
-| Tehtävä | Arviointi | Milloin | Muuta |
-|:----:|:----:|:----:|:----:|
+| Tehtävä | Arviointi | Milloin | Muuta | 
+|:----:|:----:|:----:|:----:|:----:|
 | [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | | | 
 | [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | | | Pakollinen |
 | [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | | | Pakollinen |
