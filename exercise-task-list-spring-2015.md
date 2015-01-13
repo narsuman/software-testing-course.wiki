@@ -18,8 +18,9 @@ In Finnish
 
 ## RYHMÄTYÖTEHTÄVÄT:
 
-
-1. [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015)
+| Tehtävä | Arviointi | Milloin | Muuta |
+| :--: | :--: | :--: | :--: |
+ |[Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015)
 1. [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015)
 1. [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015)
 1. [Ryhmätyötehtävä 4](group-task-GT4-spring-spring-2015)
