@@ -9,7 +9,7 @@
   * Laboratoriotilat P2_D334 (TEKN/IT) :exclamation: 
     
 
-  * Opettaja	Rintamäki Marko
+  * Opettaja	Rintamäki Marko ja Niko Korhonen
 
 
 ## Mitä minun kannattaa tehdä ennen, kurssille tuloa ? 
