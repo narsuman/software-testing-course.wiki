@@ -2,9 +2,19 @@ Agenda:
 
  * Johdatus kurssille
  * Osallistujalista
- * GitHub - tunnukset
- * Peruskäsitteitä
- * [DropBox Materiaalit](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
+ * GitHub -tunnukset ?
+ * Ryhmäjako
+
+ * Johdanto peruskäsitteisiin
+
+ * Testaus työnä?
+ * Testaustasot - Testing Levels
+ * Tarkistus & Validointi (Verification & Validation)
+ * V -malli
+ * Black box - White Box
+
+
+(https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0)
  * [James Bach - Who want's to be a tester!](http://www.youtube.com/watch?v=3FTwaojNkXw) 
  * [James Bach Buccaneer-Tester: Winning your reputation](https://www.youtube.com/watch?v=MKFqwKSon-E)
  * [Buccaneer Tester?](http://www.qasig.org/presentations/buccaneertester.pdf)
