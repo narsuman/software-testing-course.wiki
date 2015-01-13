@@ -1,6 +1,5 @@
-About this document
 
-In Finnish
+:exclamation: Vielä työn alla!!!! :exclamation: 
 
 
 
@@ -24,6 +23,5 @@ In Finnish
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | | | Vaihtoehto 1 | 
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | | | Pakollinen |
 | [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | | | Vaihtoehto 2 |
-
 
 
