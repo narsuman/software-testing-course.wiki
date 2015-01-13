@@ -16,15 +16,3 @@ Tervetuloa IIO12300 wikiin!
 
 
 Yleiset tärkeät materiaalit:
-
-| Aihe/Topic | Formaatti |  Muuta/Misc  |
-| ------------- |:-------------:| -----:|
-| | :scroll: | | 
-| | :scroll: | | 
-| | :scroll: | | 
-| | :scroll: | | 
-| | :scroll: | | 
-| | :scroll: | | 
-| | :scroll: | | 
-| | :scroll: | | 
-
