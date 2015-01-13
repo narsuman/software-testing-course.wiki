@@ -1,4 +1,4 @@
-Agenda:
+## Agenda:
 
  * Johdatus kurssille
  * Osallistujalista
