@@ -23,7 +23,7 @@ In Finnish
 | [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | |
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | |
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | |
-| [Ryhmätyötehtävä 9](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | |
+| [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | |
 
 
 
