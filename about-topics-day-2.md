@@ -1,10 +1,12 @@
 Agenda:
 
 
-* Testing levels
-* Test Desing
-* Test Plan 
-* Test Management
+ * Testaustasot - Testing Levels
+ * Tarkistus & Validointi (Verification & Validation)
+ * V -malli
+ * Lasilaatikko ?
+ * Testitapaus ? 
+ * Testauksen hallinta ?
 
 
 
