@@ -6,7 +6,6 @@
  * Ryhmäjako
 
  * Johdanto peruskäsitteisiin
-
  * Testaus työnä?
  
 [Päivän valitut](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0) 
