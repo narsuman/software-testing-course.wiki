@@ -4,6 +4,10 @@
 
 Ryhmä asentaa CI ympäristön käyttäen oletuksena GitHub + Jenkins + JUnit + JAVA kombinaatiota.
 
+  * http://jenkins-ci.org/
+  * http://en.wikipedia.org/wiki/XUnit
+  * http://junit.org/
+
 Jenkins palvelin pystytetään JAMK:in labranet koneelle (ewok xx)
 Jenkins palvelimeen luodaan "jobit" jotka sopivin välien noutavat koodia Github palvelusta.
 
