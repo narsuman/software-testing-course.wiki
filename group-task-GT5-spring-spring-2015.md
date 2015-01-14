@@ -7,7 +7,7 @@ Ryhmä asentaa CI ympäristön käyttäen oletuksena GitHub + Jenkins + JUnit + 
 Jenkins palvelin pystytetään JAMK:in labranet koneelle (ewok xx)
 Jenkins palvelimeen luodaan "jobit" jotka sopivin välien noutavat koodia Github palvelusta.
 
-Jokainen ryhmän jäsen tuottaa itsenäisen koodi esimerkin github repositorioon. Koodin on oltava talletettuna henkilökohtaisella github tunnuksella. Koodi sisältää toteutus esimerking ja siihen liittyvän yksikkötestisarjan (5 kpl). Teknologiana käytetään esim. xUnit kehikkoa. Testit tarvittaessa ajetaan ja esitellään katselmoinnin yhteydessä. Jokainen esimerkki pyrii omana työnä Jenkinsissä ja testit ajetaan ajastimen avulla
+Jokainen ryhmän jäsen tuottaa itsenäisen koodi esimerkin github repositorioon. Koodin on oltava talletettuna henkilökohtaisella github tunnuksella. Koodi sisältää toteutus esimerkin ja siihen liittyvän yksikkötestisarjan (5 kpl). Teknologiana käytetään esim. xUnit kehikkoa. Testit tarvittaessa ajetaan ja esitellään katselmoinnin yhteydessä. Jokainen esimerkki pyrii omana työnä Jenkinsissä ja testit ajetaan ajastimen avulla
 
 ## Vaatimukset:
 
