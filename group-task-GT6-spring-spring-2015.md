@@ -1,4 +1,4 @@
-Ryhmätyötehtävä –  RH6 – Laaja järjestelmätestaus
+## Ryhmätyötehtävä –  RH6 – Laaja järjestelmätestaus
 
 Ryhmä tutustuu valitsemansa käyttöjärjestelmän Ubuntu/Red Hat/Centos/Windows/Android/IOS käyttöjärjestelmien testausprosesseihin. Ryhmä tekee esitelmän  miten valitun käyttöjärjestelmän testaus on pääsääntöisesti toteutettu.
  
