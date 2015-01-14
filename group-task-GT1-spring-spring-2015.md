@@ -14,8 +14,7 @@ Samaan koneeseen asennetaan myös valinnainen Open Source pohjainen "Bugi Tracke
   * Testlink “Issue Tracker” -integraatio toiminnassa
   * Käyttäjätunnukset kaikilla ryhmän jäsenillä
   * Testplan ~50 testitapausta, josta suoritettuna 100 %
-  * 10 kpl kuvitteellisia vikaraportteja, jotka ovat näkyvillä Testlink:in tarjoamissa 
-raporteissa
+  * 10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa (
 
 ## Aikataulu:
 
