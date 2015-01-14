@@ -10,6 +10,15 @@
 1. [Testauksen hallinta](about-test-management-using-testlink-2)
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
 
+
+## Henkilökohtainen tehtävä
+
+| Tehtävä | Arviointi | Milloin | Muuta | Vaaditaan ? | 
+|:----:|:----:|:----:|:----:|:----:|
+| [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | | | Pakollinen |
+ 
+
+
 ## RYHMÄTYÖTEHTÄVÄT:
 
 | Tehtävä | Arviointi | Milloin | Muuta | Vaaditaan ? | 
@@ -23,5 +32,4 @@
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | | | Vaihtoehto 1 | 
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | | | Pakollinen |
 | [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | | | Vaihtoehto 2 |
-
 
