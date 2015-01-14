@@ -4,7 +4,7 @@ Tehtävän tekijä suunnittelee joukon testitapauksia liittyen Contriboard -tuot
 
 Suunniteltavien testien täytyy liittyä järjestelmätestaukseen 
 
-Kaikki suunnitellut testitapaukset talletetaan Testlink -työkaluun ( http://st2015.n4sjamk.org ) ja sen avulla luodaan yleistestisuunnitelma (MPT) sekä testisuunnitelma (Test Suite). Suunitelma "tulostetaan" pdf muotoiseksi dokumentiksi. Testitapauksia kirjoitetaan 15 kpl.   
+Kaikki suunnitellut testitapaukset talletetaan Testlink -työkaluun ( http://st2015.n4sjamk.org ) ja sen avulla luodaan yleistestisuunnitelma (MPT) sekä testisuunnitelma (Test Suite). Suunnitelma on oltava tulostettavissa word muotoiseksi dokumentiksi. Testitapauksia kirjoitetaan 15 kpl.   
 
 Testitapauksien on oltava suoritettavissa eri henkilön toimesta! 
 
