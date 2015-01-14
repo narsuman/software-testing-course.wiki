@@ -9,7 +9,7 @@
 1. [Testlink Työkaluun tutustuminen](about-test-management-using-testlink-1)
 1. [Testauksen hallinta](about-test-management-using-testlink-2)
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
-
+1. Lisää tulee myöhemmin....
 
 ## Henkilökohtainen tehtävä
 
