@@ -31,5 +31,5 @@
 | [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | | Järjestelmätestaus | Pakollinen |
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | | Testaushallinta  | Vaihtoehto 1 | 
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | | Videopohjainen testi | Vaihtoehto 2 |
-| [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | | | Vaihtoehto 3 |
+| [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | | Vagrant | Vaihtoehto 3 |
 
