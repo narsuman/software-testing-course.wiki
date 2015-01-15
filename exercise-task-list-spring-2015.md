@@ -21,7 +21,7 @@
 
 ## RYHMÄTYÖTEHTÄVÄT:
 
-| Tehtävä | Arviointi | Milloin | Muuta | Palautettava ? | 
+| Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
 | [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | | Testausjärjestelmä | Pakollinen |
 | [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | | JIRA | Pakollinen |
