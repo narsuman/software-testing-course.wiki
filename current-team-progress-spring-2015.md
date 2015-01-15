@@ -2,7 +2,7 @@
 |:-------|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | Team 1 | | | | | | |
 | Team 2 | | | | | | |
-| Team 3 | | | | | | |
+| [Team 3](https://github.com/Nabixy/Team3) | | | | | | |
 | [Team 4](https://github.com/Intru/Testaus_ryhma4) | | | | | | |
 | Team 5 | | | | | | |
 | [Team 6](https://github.com/stteam6/st_team6/wiki) | | | | | | |
