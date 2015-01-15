@@ -6,7 +6,5 @@ Kaikki sovitut harjoitustehtävät palautetaan henkilökohtaisina suorituksina j
 
 
 
-Lisää tietoa kun kurssi etenee...
-
 
 tv:Narsu
