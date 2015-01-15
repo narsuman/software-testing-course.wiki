@@ -2,20 +2,9 @@
 
 ## IIO12300 Kurssin status
 
-:exclamation: MUISTA PAKOLLINEN LÄSNÄOLO ENSIKERRALLA:exclamation:
+No niin kurssi alkoi! [Tässä tiimien tilanne!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
 
-  * Ryhmä	IIO12S + Co
-  * Aikaväli	12:15 - 15:45 :exclamation: 
-  * Laboratoriotilat P2_D334 (TEKN/IT) :exclamation: 
-    
-
-  * Opettaja	Rintamäki Marko ja Niko Korhonen
-
-
-## Mitä minun kannattaa tehdä ennen, kurssille tuloa ? 
-
-   * Luo itsellesi GitHub tunnus, jollet jo sitä omista!
-   * Ilmesty fyysisesti paikalle jos aiot todella osallistua kurssille...  
+Osalta puuttuu vielä linkki ryhmän omalle sivulle...!
 
 
 ## Kysymyksiä & vastauksia:
