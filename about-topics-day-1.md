@@ -1,9 +1,11 @@
 ## Agenda:
 
- * Johdatus kurssille
- * Osallistujalista
- * GitHub -tunnukset ?
- * Ryhmäjako
+ * Johdatus kurssille :+1: 
+ * Osallistujalista :+1:  
+ * GitHub -tunnukset :+1: 
+ * Ryhmäjako :+1: 
+
+
 
  * Johdanto peruskäsitteisiin
  * Testaus työnä?
