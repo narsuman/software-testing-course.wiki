@@ -23,6 +23,8 @@ Links:
   * [FISTB](http://www.fistb.fi/)
   * http://www.stickyminds.com/
   * [Testaus OSY](https://www.linkedin.com/groups?gid=1812274&mostPopular=&trk=tyah&trkInfo=tarId%3A1410106737672%2Ctas%3Atestausosy%2Cidx%3A1-1-1)
+  * http://ohjelmistotestaus.fi/
+  * http://prove.fi/
 
 
 ![](https://raw.githubusercontent.com/narsuman/software-testing-course/master/all-slides-as-images/Course-topic-support-materials/Slide2.JPG)
