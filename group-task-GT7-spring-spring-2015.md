@@ -2,6 +2,8 @@
 
 Tutustukaa erilaisiin testauksen hallinta välineisiin Testlink:in ohella
 
+esimerkkejä:
+
   * http://www8.hp.com/us/en/software-solutions/quality-center-quality-management/
   * http://en.wikipedia.org/wiki/Test_management_tools
   * https://www.melioratestlab.com/
