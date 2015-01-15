@@ -13,7 +13,7 @@
 
 ## Henkilökohtainen tehtävä
 
-| Tehtävä | Arviointi | Milloin | Muuta | Vaaditaan ? | 
+| Tehtävä | Arviointi | Milloin | Muuta | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
 | [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | | | Pakollinen |
  
@@ -21,7 +21,7 @@
 
 ## RYHMÄTYÖTEHTÄVÄT:
 
-| Tehtävä | Arviointi | Milloin | Muuta | Vaaditaan ? | 
+| Tehtävä | Arviointi | Milloin | Muuta | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
 | [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | | | Pakollinen |
 | [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | | | Pakollinen |
