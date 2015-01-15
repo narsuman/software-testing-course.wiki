@@ -3,7 +3,7 @@ Kurssin aikana tehtävä testisuunnittelu ja niiden hallinta tehdää käyttäen
 Kurssille varattu palvelin löytyy osoitteesta: http://st2015.n4sjamk.org/
 
 
-Jokaiselle ryhmälle on varattu erillinen virtuaalikone instanssi, jonka avulla voidaan demonstroida ryhmätöiden tuloksia.
+Jokaiselle ryhmälle on varattu labranetissä Ubuntu 14.04 -virtuaalikone, jonka avulla voidaan demonstroida ryhmätöiden tuloksia.
 
 Koneet on nimetty
 
