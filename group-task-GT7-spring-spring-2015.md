@@ -2,12 +2,10 @@
 
 Tutustukaa erilaisiin testauksen hallinta välineisiin Testlink:in ohella
 
-
-http://en.wikipedia.org/wiki/Test_management_tools
-
-https://www.melioratestlab.com/
-
-https://quickstart.atlassian.com/download/jira/get-started/test-management/set-up
+  * http://www8.hp.com/us/en/software-solutions/quality-center-quality-management/
+  * http://en.wikipedia.org/wiki/Test_management_tools
+  * https://www.melioratestlab.com/
+  * https://quickstart.atlassian.com/download/jira/get-started/test-management/set-up
 
 Vertailkaa yhtä valittua Testlink:in kanssa
 
