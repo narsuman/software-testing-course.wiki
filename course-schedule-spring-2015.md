@@ -13,8 +13,8 @@
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 3h | 
 | 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework 1 | 3h |  |
 | 26 Mar 2015 | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework 2 | 3h |  |
-| 2 Apr 2015 | [Day 11](about-topic-day-11) | Anssi Pekkarinen [Ixonos](www.ixonos.com) ja [Harri Valkonen](https://www.linkedin.com/profile/view?id=1076297&authType=NAME_SEARCH&authToken=6xnV&locale=en_US&srchid=10642691421412459890&srchindex=1&srchtotal=9&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A10642691421412459890%2CVSRPtargetId%3A1076297%2CVSRPcmpt%3Aprimary) [Aidon](http://www.aidon.com/fi/) | 3h | 
-| 9 Apr 2015 | [Day 12](about-topic-day-12) | Visitor Lectures ? | 3h | 
+| 2 Apr 2015 | [Day 11](about-topic-day-11) | Anssi Pekkarinen [Ixonos](www.ixonos.com) [Harri Valkonen](https://www.linkedin.com/profile/view?id=1076297&authType=NAME_SEARCH&authToken=6xnV&locale=en_US&srchid=10642691421412459890&srchindex=1&srchtotal=9&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A10642691421412459890%2CVSRPtargetId%3A1076297%2CVSRPcmpt%3Aprimary) [Aidon](http://www.aidon.com/fi/) | 3h | 
+| 9 Apr 2015 | [Day 12](about-topic-day-12) | Jukka Laukkanen & Anssi Kervinen [Intel](http.intel.com) | 3h | 
 | 16 Apr 2015 | [Day 13](about-topic-day-13) | Exam + Group Work Review| 3h | 
 | 23 Apr 2015 | [Day 14](about-topic-day-14) | Exam results Group work review | 2h |
 | 30 Apr 2015 | [Day 15](about-topic-day-15) | Retry Exam / Return | 2h |
