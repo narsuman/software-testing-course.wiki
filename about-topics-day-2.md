@@ -13,5 +13,5 @@ Agenda:
 
 
 Links:
-https://github.com/narsuman/software-testing-course/blob/master/material/Course-topic-general-concepts-related-to-testing.pdf
-[Päivän valitut](https://www.dropbox.com/sh/iezprtmsz8ci84n/AACM86J0MYGha7U_2tg0oXoOa?dl=0)
+  * [Course-topic-general-concepts-related-to-testing](https://github.com/narsuman/software-testing-course/blob/master/material/Course-topic-general-concepts-related-to-testing.pdf)
+  * [Päivän valitut](https://www.dropbox.com/sh/iezprtmsz8ci84n/AACM86J0MYGha7U_2tg0oXoOa?dl=0)
