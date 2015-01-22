@@ -2,7 +2,7 @@
 
 | date | meeting | Topics | Timing | Misc |
 |--------------|:------------|:------------|:------------|:------------|
-| 15 Jan 2015 | [Day 1](about-topics-day-1) | Course Introduction | 3h |
+| 15 Jan 2015 :+1: | [Day 1](about-topics-day-1) | Course Introduction | 3h |
 | 22 Jan 2015 | [Day 2](about-topics-day-2) | Testing levels, design and Planning  | 3h |
 | 29 Jan 2015 | [Day 3](about-topics-day-3) | Design, planning and management | 3h |
 | 5 Feb 2015 | [Day 4](about-topics-day-4) | Test Execution and error reporting | 3h |
