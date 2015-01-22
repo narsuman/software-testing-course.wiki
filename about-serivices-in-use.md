@@ -15,13 +15,13 @@ Koneet on nimetty
 
 | Tiimi | Kone | Ip | 
 | :--: | :--: | :--: |
-| Team1 | Ewok1.labranet | x.x.x.x |
-| Team2 | Ewok2.labranet | x.x.x.x |
-| Team3 | Ewok3.labranet | x.x.x.x |
-| Team3 | Ewok4.labranet | x.x.x.x |
-| Team3 | Ewok5.labranet | x.x.x.x |
-| Team3 | Ewok6.labranet | x.x.x.x |
-| Team3 | Ewok7.labranet | x.x.x.x |
+| Team1 | ewok1.vm | x.x.x.x |
+| Team2 | ewok2.vm | x.x.x.x |
+| Team3 | ewok3.vm | x.x.x.x |
+| Team3 | ewok4.vm | x.x.x.x |
+| Team3 | ewok5.vm | x.x.x.x |
+| Team3 | ewok6.vm | x.x.x.x |
+| Team3 | ewok7.vm | x.x.x.x |
 
 
 
