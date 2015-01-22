@@ -5,6 +5,12 @@ Kurssille varattu palvelin löytyy osoitteesta: http://st2015.n4sjamk.org/
 
 Jokaiselle ryhmälle on varattu labranetissä Ubuntu 14.04 -virtuaalikone, jonka avulla voidaan demonstroida ryhmätöiden tuloksia.
 
+Hei,
+
+Koneet ewok1.vm - ewok9.vm ajossa.
+
+Tunnus: administrator
+Salasana: root66
 Koneet on nimetty
 
 | Tiimi | Kone | Ip | 
