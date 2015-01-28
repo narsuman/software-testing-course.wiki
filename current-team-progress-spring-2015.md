@@ -3,7 +3,7 @@
 | [Team 1](https://github.com/CalleJuhani/testaus/wiki) | | | | | | |
 | [Team 2](https://github.com/rasek7/ohjelmistotestaus/wiki) | | | | | | |
 | [Team 3](https://github.com/Nabixy/Team3) | | | | | | |
-| [Team 4](https://github.com/Intru/Testaus_ryhma4) | | | | | | |
+| [Team 4](https://github.com/Intru/Testaus_ryhma4/wiki) | | | | | | |
 | [Team 5](https://github.com/Monttinen/Team-5/wiki) | | | | | | |
 | [Team 6](https://github.com/stteam6/st_team6/wiki) | | | | | | |
 | Team 7 | | | | | | |
