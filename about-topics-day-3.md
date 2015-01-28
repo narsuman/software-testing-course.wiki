@@ -1,6 +1,7 @@
 Agenda:
 
   * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
+  * Kurssin [testlink-instanssi](http://st2015.n4sjamk.org/Testlink1911/login.php)
 
   * Mitä on testauksen hallinta ?
   * Yleistestisuunnitelma (Master Test Plan)
