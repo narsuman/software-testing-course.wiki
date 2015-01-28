@@ -2,6 +2,11 @@
 
 ## IIO12300 Kurssin status
 
+
+  * Torstaina 29.1.2015 tutustutaan Testlink-työkaluun
+  * Ryhmätyöt jatkuvat!
+
+
 No niin kurssi alkoi! [Tässä tiimien tilanne!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
 
 Osalta puuttuu vielä linkki ryhmän omalle sivulle...!
