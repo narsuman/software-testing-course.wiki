@@ -7,12 +7,14 @@ Agenda:
 
   * Testlink projekti file: [First Encounter Export](https://www.dropbox.com/s/5muj8ke3rzsifjl/First%20Encounter.testproject-deep.xml?dl=0)
 
+Yleistestisuunnitelma:
 
   * Yleistestisuunnitelma (Master Test Plan)
 
-  * Tutustutaan standardiin IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829)
-http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf 
-  * Toteuttaminen Testlink työkalun avulla?
+  * Tutustu standardiin IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829)
+ ja [Matti Vuoren listaan](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf)
+ 
+  * Miten onnistuu MTP:n toteuttaminen Testlink työkalun avulla? KOKEILE!
 
 
 Linkit:
