@@ -15,6 +15,7 @@ http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf
   * Toteuttaminen Testlink työkalun avulla?
 
 
+Linkit:
 
   * [Feature Oriented Testing](https://www.dropbox.com/s/dndvmb4qqjr9e4n/Course-topic-feature-oriented-development.pdf?dl=0)
 
