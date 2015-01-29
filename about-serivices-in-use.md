@@ -2,6 +2,7 @@ Kurssin aikana tehtävä testisuunnittelu ja niiden hallinta tehdää käyttäen
 
 Kurssille varattu palvelin löytyy osoitteesta: http://st2015.n4sjamk.org/
 
+Ryhmien pääkäyttäjät löytyvät täältä: [Lead Users for Testlink](testlink-course-user-accounts)
 
 Jokaiselle ryhmälle on varattu labranetissä Ubuntu 14.04 -virtuaalikone, jonka avulla voidaan demonstroida ryhmätöiden tuloksia.
 
