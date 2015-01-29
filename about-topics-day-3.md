@@ -10,9 +10,19 @@ Agenda:
 http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf 
 
 
-  * Olen luonut testlinkpalvelimeen tunnukset jokaisen ryhmä ensimmäisen henkilön nimen mukaan
-  anttil, janneh, juusoh,timoh,villej
-  
+> 
+Olen luonut testlinkpalvelimeen tunnukset jokaisen ryhmä ensimmäisen henkilön nimen mukaan:
+
+  * anttil
+  * janneh 
+  * juusoh 
+  * mikkom
+  * timoh
+  * villej
+
+Salasana kerrotaan tunnin alussa!
+
+> 
 
 
 
