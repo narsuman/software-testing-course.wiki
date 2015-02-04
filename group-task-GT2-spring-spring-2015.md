@@ -8,9 +8,9 @@ Tutustukaa seuraavaksi miten Contriboard-tuotteen github issue-malli toimii. (T�
 
 Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
 
-Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallitaa käyttäen JIRA:a 
+Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallintaa käyttäen apuna JIRA:a 
 
-Vikaraporttien lähteet, jotka on oltava mukana!
+Vikaraporttien lähteet, jotka on otettava huomioon!
 
   * Käyttäjäpalaute - User Voice
   * Yhteisön tekemät vikaraportit Github:issa 
