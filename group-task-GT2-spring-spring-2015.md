@@ -6,7 +6,7 @@ Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä.
 
 Tutustukaa seuraavaksi miten Contriboard-tuotteen github issue-malli toimii. (Tämä käydään läpi erikseen luennolla!)
 
-Kuten ehkä huomaatte github ei taivu helposti laajaan tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
+Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
 
 Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallitaa käyttäen JIRA:a 
 
