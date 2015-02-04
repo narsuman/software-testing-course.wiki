@@ -3,7 +3,11 @@
 ## IIO12300 Kurssin status
 
 
-  * Torstaina 29.1.2015 tutustutaan Testlink-työkaluun
+Agendaa:
+
+  * Testlink tutustuminen jatkuu
+  * Testisuunnitelman koostaminen
+  * Testien suorittaminen 
   * Ryhmätyöt jatkuvat!
 
 
