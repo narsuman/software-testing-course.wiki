@@ -7,7 +7,7 @@
 | 29 Jan 2015 :+1:  | [Day 3](about-topics-day-3) | Design, planning and management | 3h |
 | 5 Feb 2015 :+1:  | [Day 4](about-topics-day-4) | Test Execution and error reporting | 3h |
 | 12 Feb 2015 | [Day 5](about-topics-day-5) | Error/Defect/Issue management and reporting | 3h |
-| 19 Feb 2015 | [Day 6](about-topic-day 6) | Agile Testing - Quality Assurance - Group Work Review | 3h |
+| 19 Feb 2015 | [Day 6](about-topic-day 6) | Group Work Review | 3h |
 | 26 Feb 2015 | remote week | remote week | - |
 | 5 Mar 2015 | [Day 7](about-topic-day-7) | Test automation - Unit Testing & Continuous Integration 1 | 3h | 
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 3h | 
