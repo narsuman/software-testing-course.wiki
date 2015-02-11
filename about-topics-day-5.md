@@ -2,6 +2,12 @@
 
 Agenda:
 
+
+Testitapauksien ristiin katselmointi ?
+
+[Tutustu Matti Vuoren ajatuksiin katselmoinnista](http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf)
+
+
 Bugi ?
 
 [Tutkitaan ISTQB/FISTB käännostä](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto_2007-12-20_fi_en.pdf) 
