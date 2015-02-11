@@ -1,14 +1,16 @@
 
 
-Agenda:
+# Agenda:
 
 
-Testitapauksien ristiin katselmointi ?
+##Testitapauksien ristiin katselmointi ?
 
 [Tutustu Matti Vuoren ajatuksiin katselmoinnista](http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf)
 
 Ja vastaikkaisia mielipiteitä
 http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html
+
+##Vikaraportointi ja hallinta
 
 Bugi ?
 
