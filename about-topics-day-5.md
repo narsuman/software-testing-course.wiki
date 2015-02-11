@@ -10,7 +10,7 @@
 Ja vastaikkaisia mielipiteitä
 http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html
 
-  * Anna aiemmin suunnittelemasi testitapaus (2 kpl) katselmoitavaksi toiselle henkilölle. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
+HARJOITUS: Anna aiemmin suunnittelemasi testitapaus (2 kpl) katselmoitavaksi toiselle henkilölle. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
 
 
 ##Vikaraportointi ja hallinta
