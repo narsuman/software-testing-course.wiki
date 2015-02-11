@@ -2,13 +2,22 @@
 
 Agenda:
 
-  * Käsite Bug: Failure, Fault, Defect, Bug,  Incident, Error, Anomaly ?
-  
-    http://www.allinterview.com/showanswers/36257.html
+Bugi ?
 
+[Tutkitaan ISTQB/FISTB käännostä](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto_2007-12-20_fi_en.pdf) 
+
+Lue kuvaukset ja mieti alla olevia käsitteitä miten ne suhtautuvat toisiinsa ?
+
+  * Häiriö
+  * Vika 
+  * Virhe
+  * Poikkeama
+  * Havainto 
+
+Fistb
 
   * Vikaraportin elinkaari (Error life cycle)
-
+  
 
 
 
