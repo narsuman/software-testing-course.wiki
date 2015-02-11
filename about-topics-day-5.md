@@ -17,9 +17,12 @@ HARJOITUS: Anna aiemmin suunnittelemasi testitapaus (2 kpl) katselmoitavaksi toi
 
 Bugi ?
 
-[Tutkitaan ISTQB/FISTB käännostä](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto_2007-12-20_fi_en.pdf) 
+[Pahimmat bugit](http://en.wikipedia.org/wiki/List_of_software_bugs 
+)
 
-Lue kuvaukset ja mieti alla olevia käsitteitä miten ne suhtautuvat toisiinsa ?
+HARJOITUS: 
+
+[Tutkitaan ISTQB/FISTB käännostä](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto_2007-12-20_fi_en.pdf) Etsi allaolevat käsitteet sanastosta ja mieti miten ne suhtautuvat toisiinsa ?
 
   * Häiriö
   * Vika 
@@ -27,13 +30,8 @@ Lue kuvaukset ja mieti alla olevia käsitteitä miten ne suhtautuvat toisiinsa ?
   * Poikkeama
   * Havainto 
 
-Fistb
 
-  * Vikaraportin elinkaari (Error life cycle)
-  
-
-
-
+Miten vikaraportti elää? Vikaraportin elinkaari (Error life cycle)
 
   * [Luento materiaalia](https://www.dropbox.com/s/oew481fh52pva14/Course-topic-error-management.pdf?dl=0)
   * [Kaner Document](https://www.dropbox.com/s/xbpld92xki1rzby/Kaner_CommonSoftwareErrors.doc?dl=0)
