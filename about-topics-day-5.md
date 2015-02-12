@@ -1,4 +1,6 @@
-
+> 
+Narsu on sairaana! Ei opetusta, mutta jatkakaa testitapausten kirjoittamista ja tehkää vertaiskatselmointi! Ks. alla
+> 
 
 # Agenda:
 
