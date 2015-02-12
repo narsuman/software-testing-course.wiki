@@ -15,7 +15,7 @@
 
 | Tehtävä | Arviointi | Milloin | Muuta | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | | | Pakollinen |
+| [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | Etäviikon jälkeen | | Pakollinen |
  
 
 
