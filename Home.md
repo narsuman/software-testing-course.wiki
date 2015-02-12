@@ -4,7 +4,7 @@ Tervetuloa IIO12300 wikiin!
 
 ## Narsu on tänään 12.2.2015 sairaana..... Ei opetusta...... 
 
-[Mitäs Nyt?](about-agenda-day-5)
+[Mitäs Nyt?](about-topics-day-5)
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
