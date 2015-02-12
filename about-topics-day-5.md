@@ -16,4 +16,8 @@ http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html
 
 HARJOITUS: Anna aiemmin suunnittelemasi testitapaus (2 kpl) katselmoitavaksi toiselle henkilölle. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
 
+Esimerkkejä tarkistuslistoista
+
+  * http://www2.cdc.gov/cdcup/library/hhs_eplc/39%20-%20Test%20Plan/EPLC_Test_Plan_Checklist.pdf
+
 
