@@ -1,6 +1,10 @@
 Tervetuloa IIO12300 wikiin!
 
-![](http://img3.wikia.nocookie.net/__cb20071018160826/starwars/images/b/b7/Ewoks-endor.jpg)
+![](https://astrologiantaika.files.wordpress.com/2011/01/sairaana.jpg)
+
+## Narsu on tänään sairaana..... Ei opetusta...... 
+
+
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
