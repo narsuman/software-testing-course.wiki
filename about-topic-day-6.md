@@ -1,3 +1,11 @@
+
+
+Ryhmätyötehtävien palautusta!
+
+Henkilökohtaisen tehtävän palatus!
+
+
+
 ##Vikaraportointi ja hallinta
 
 Bugi ?
