@@ -6,7 +6,6 @@ Narsu on sairaana! Ei opetusta, mutta jatkakaa testitapausten kirjoittamista ja 
 
 # Agenda:
 
-
 ##Testitapauksien katselmointi ?
 
 [Tutustu Matti Vuoren ajatuksiin katselmoinnista](http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf)
