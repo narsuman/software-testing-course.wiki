@@ -1,9 +1,8 @@
-
-
 Ryhmätyötehtävien palautusta!
 
-Henkilökohtaisen tehtävän palatus!
+[group-work-1](
 
+Henkilökohtaisen tehtävän katselmointi!
 
 
 ##Vikaraportointi ja hallinta
