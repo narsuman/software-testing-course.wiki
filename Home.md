@@ -1,8 +1,6 @@
 Tervetuloa IIO12300 wikiin!
 
-![](https://astrologiantaika.files.wordpress.com/2011/01/sairaana.jpg)
 
-## Narsu on tänään 12.2.2015 sairaana..... Ei opetusta...... 
 
 [Mitäs Nyt?](about-topics-day-5)
 
