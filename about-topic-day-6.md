@@ -1,10 +1,3 @@
-Ryhmätyötehtävien palautusta!
-
-[group-work-1](
-
-Henkilökohtaisen tehtävän katselmointi!
-
-
 ##Vikaraportointi ja hallinta
 
 Bugi ?
@@ -31,6 +24,12 @@ Miten vikaraportti elää? Vikaraportin elinkaari (Error life cycle)
 Miten kirjoittaa hyvä bugi raportti?
 
   * http://musescore.org/en/developers-handbook/how-write-good-bug-report-step-step-instructions
+
+Ryhmätyötehtävien palautusta!
+
+[group-work-1](
+
+Henkilökohtaisen tehtävän katselmointi!
 
 
 
