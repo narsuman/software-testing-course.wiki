@@ -5,16 +5,8 @@
 
 Agendaa:
 
-  * Testlink tutustuminen jatkuu
-  * Testisuunnitelman koostaminen
-  * Testien suorittaminen 
-  * Ryhmätyöt jatkuvat!
-
-
-No niin kurssi alkoi! [Tässä tiimien tilanne!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
-
-Osalta puuttuu vielä linkki ryhmän omalle sivulle...!
-
+  * Valmistaudutaan esittelemään [Ryhmätyö 1](group-task-GT1-spring-spring-2015)  
+  * Esikatselmoidaan [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
 
 ## Kysymyksiä & vastauksia:
 
