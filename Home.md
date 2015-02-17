@@ -2,8 +2,6 @@ Tervetuloa IIO12300 wikiin!
 
 
 
-[Mitäs Nyt?](about-topics-day-5)
-
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
 | [Kurssin tilanne 2015](about-testing-course-status-2015) | :scroll: | TBD |
