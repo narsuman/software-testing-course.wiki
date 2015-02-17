@@ -1,6 +1,8 @@
 ##Vikaraportointi ja hallinta
 
-Bugi ?
+
+
+
 
 [Pahimmat bugit](http://en.wikipedia.org/wiki/List_of_software_bugs 
 )
