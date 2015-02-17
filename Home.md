@@ -1,5 +1,6 @@
 Tervetuloa IIO12300 wikiin!
 
+![](http://www.tivix.com/uploads/blog_pics/sally-code-review.png)
 
 
 | Aihe | muoto |  Kommentti  |
