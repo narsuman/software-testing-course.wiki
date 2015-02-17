@@ -13,12 +13,6 @@ Testisuunnitelma kokonaisuus on exportoitavissa word/html muotoon. Kaikki testit
 
 
 
-
-
-
-
-
-
 Aikataulu:
 Helmikuu 2015
 
