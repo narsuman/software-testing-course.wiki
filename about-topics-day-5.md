@@ -1,9 +1,3 @@
-> 
-Narsu on sairaana! Ei opetusta, mutta jatkakaa testitapausten kirjoittamista ja tehkää vertaiskatselmointi! Ks. alla
-> 
-
-![](http://1.bp.blogspot.com/-i_NxXfE9DU0/UxCvTtf0vMI/AAAAAAAAB94/IU9VqnMvLeQ/s1600/feeling-sick.jpg)
-
 # Agenda:
 
 ##Testitapauksien katselmointi ?
