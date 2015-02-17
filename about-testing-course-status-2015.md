@@ -5,6 +5,10 @@
 
 Agendaa:
 
+Koska sairastelu siirsi hieman luentoja, niin ryhmätöiden tarkistaminen siirtyy hiihtoloman jälkeiseen aikaan...
+
+Mutta Torstaina 19.2.2015 
+
   * Valmistaudutaan esittelemään [Ryhmätyö 1](group-task-GT1-spring-spring-2015)  
   * Esikatselmoidaan [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
 
