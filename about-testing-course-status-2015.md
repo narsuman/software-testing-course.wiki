@@ -1,4 +1,4 @@
-![](http://thumbs.dreamstime.com/z/bug-computer-chip-2813860.jpg)
+![](https://openclipart.org/image/350px/svg_to_png/169757/check-and-cross-marks.png)
 
 ## IIO12300 Kurssin status
 
