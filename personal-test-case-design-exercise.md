@@ -21,6 +21,8 @@ Helmikuu 2015
 
 Palautettava tulos:
 
-PDF dokumentti sähköposti
+PDF dokumentti sähköposti: marko.rintamaki@jamk.fi
+
+
 Palautustilanne: Esi-katseloidaan tunnilla/ Palautetaan sähköpostina
 Arviointi: (1-5)
