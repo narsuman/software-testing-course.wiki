@@ -2,16 +2,13 @@
 
 Tehtävän tekijä suunnittelee joukon testitapauksia liittyen Contriboard -tuotteeseen. Suunniteltavien testien täytyy liittyä järjestelmän hyväksyntätestaukseen 
 
-Kaikki suunnitellut testitapaukset talletetaan kurssin [Testlink -työkaluun]( http://st2015.n4sjamk.org) ja sen avulla luodaan [yleistestisuunnitelma](about-master-test-plan-using-testlik-3) (MPT) sekä testisuunnitelma (Test Suite). Suunnitelma luovutetaan pdf formaatissa. Testitapauksia kirjoitetaan 15 kpl.   
+Kaikki suunnitellut testitapaukset talletetaan kurssin [Testlink -työkaluun]( http://st2015.n4sjamk.org) niistä muodostetaan jokaiselle henkilökohtainen testisuunnitelma (Test Plan). Lisäksi laaditaan [yleistestisuunnitelma - Master Test Plan](https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=master%20test%20plan%20example), joka liitetään osaksi testisuunnitelmaa. Henkilökohtainen testaussuunnitelma luovutetaan pdf formaatissa. Testitapauksia kirjoitetaan 15 kpl.   
 
-Testitapauksien on oltava suoritettavissa eri henkilön toimesta! 
+
 
 Vaatimukset:
 
-Opiskelija toteuttaa Testlink:in avulla testisuunnitelman (Test Plan) sekä siihen kuuluvat testitapaukset (Test Case)  15 kpl.
-Testisuunnitelman alkuosasta on löydyttävä testauksen yleissuunnitelma (Master Test Plan), joka kirjoitetaan osaksi. 
-
-Testisuunnitelma on exportoitu pdf muotoon (Miettikää miten se onnistuu?). Kaikki testit ovat tekijän omaa tuotantoa ja ne ovat näkyvissä Contriboard -tuotteelle varatussa "folder"-rakenteessa.
+Testitapauksien on oltava suoritettavissa eri henkilön toimesta! 
 
 (Kaikki hyväksytyt testitapaukset liitetään osaksi Contriboard Product 2015 -projektia. Tämän tehdään yhdessä ohjaajan kanssa)
 
