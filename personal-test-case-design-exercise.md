@@ -11,7 +11,7 @@ Vaatimukset:
 Opiskelija toteuttaa Testlink:in avulla yleistestisuunnitelman (Master Test Plan), testisuunnitelman (Test Plan) sekä siihen kuuluvat testitapaukset (Test Case)  15 kpl.
 Testisuunnitelma kokonaisuus on exportoitavissa word/html muotoon. Kaikki testit ovat tekijän omia ja ne on ovat liitetty Contriboard -tuotteelle sovitettuun "folder"-rakenteeseen.
 
-
+![](https://www.dropbox.com/s/ym7bfjptgsz2edn/Untitled.png?dl=1)
 
 Aikataulu:
 Helmikuu 2015
