@@ -1,23 +1,14 @@
-##Testitapauksien katselmointi ?
-
-  * [Tutustu Matti Vuoren ajatuksiin katselmoinnista]    (http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf) ja [tutustu vastaikkaisiin ajatuksiin] (http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html)
-
-HARJOITUS: Anna aiemmin suunnittelemasi testitapaus (> 2 kpl) katselmoitavaksi toiselle henkilölle. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
-
-
 ##Vikaraportointi ja hallinta
 
-
-Katselmointi harjoitus:
-
-
-
-[Pahimmat bugit](http://en.wikipedia.org/wiki/List_of_software_bugs 
+  * [Esimerkkejä pahoista bugeista](http://en.wikipedia.org/wiki/List_of_software_bugs 
 )
+  * [Kaner, Common Software errors](https://www.dropbox.com/s/xbpld92xki1rzby/Kaner_CommonSoftwareErrors.doc?dl=0)
+  * [Miten kirjoittaa hyvä bugi raportti?](http://musescore.org/en/developers-handbook/how-write-good-bug-report-step-step-instructions)
+  * [googleta sama](https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how%20to%20create%20good%20bug%20report)
 
 HARJOITUS: 
 
-[Tutkitaan ISTQB/FISTB käännostä](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto_2007-12-20_fi_en.pdf) Etsi allaolevat käsitteet sanastosta ja mieti miten ne suhtautuvat toisiinsa ?
+[Tutki ISTQB/FISTB testauksen sanastoa](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto_2007-12-20_fi_en.pdf)  ja etsi tarkista allaolevien käsitteiden käännökset mieti miten ne suhtautuvat toisiinsa ?
 
   * Häiriö
   * Vika 
@@ -25,19 +16,22 @@ HARJOITUS:
   * Poikkeama
   * Havainto 
 
+##Henkilökohtaisen harjoituksen esikatselmointi 
 
-Miten vikaraportti elää? Vikaraportin elinkaari (Error life cycle)
+  * Esittele suunnittelemiasi testitapauksia (> 2 kpl) tunnin aikana toiselle opiskelijalle. Tarkistakaa, että testi on suoritettavissa. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
+  * Tarkista, että saat luotua testisuunnitelman (Test Plan) ja liitettyä suunnittelemasi testitapaukset. 
+  * Tarkista, että osaat liittää yleistestisuunnitelma osion (Master Test Plan) 
+  * Tarkista, että osaat tuottaa pdf dokumentin testisuunnitelmasta
 
-  * [Luento materiaalia](https://www.dropbox.com/s/oew481fh52pva14/Course-topic-error-management.pdf?dl=0)
-  * [Kaner Document](https://www.dropbox.com/s/xbpld92xki1rzby/Kaner_CommonSoftwareErrors.doc?dl=0)
+  * [Tutustu Matti Vuoren ajatuksiin katselmoinnista]    (http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf) ja [tutustu vastaikkaisiin ajatuksiin] (http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html)
 
-Miten kirjoittaa hyvä bugi raportti?
-
-  * http://musescore.org/en/developers-handbook/how-write-good-bug-report-step-step-instructions
-
-Ryhmätyötehtävien palautusta!
+## Ryhmätyötehtävän palautus!
 
 [group-work-1](
+
+  * [Luento materiaalia](https://www.dropbox.com/s/oew481fh52pva14/Course-topic-error-management.pdf?dl=0)
+
+
 
 Henkilökohtaisen tehtävän katselmointi!
 
