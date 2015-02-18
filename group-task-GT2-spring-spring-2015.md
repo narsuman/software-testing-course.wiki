@@ -16,7 +16,7 @@ Tutustukaa seuraaviin palveluihin (tarvittaessa kokeilkaa)
 ![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
 Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
 
- 
+https://www.lucidchart.com/publicSegments/view/547dc4f0-5f74-4d4e-add8-48dc0a00d3e1/image.png
 
 
 Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
