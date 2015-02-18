@@ -22,5 +22,5 @@ Helmikuu 2015
 Palautettava tulos:
 
 PDF dokumentti sähköposti
-Palautustilanne: Tarkistetaan tunnilla/ sähköposti
+Palautustilanne: Esi-katseloidaan tunnilla/ Palautetaan sähköpostina
 Arviointi: (1-5)
