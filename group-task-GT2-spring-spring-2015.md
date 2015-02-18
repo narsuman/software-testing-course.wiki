@@ -4,24 +4,45 @@ Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä.
 
   * https://www.atlassian.com/software/jira 
 
-Tutustukaa seuraavaksi miten Contriboard-tuotteen github issue-malli toimii. (Tämä käydään läpi erikseen luennolla!)
+
+
+Tutustukaa seuraaviin palveluihin (tarvittaessa kokeilkaa)
+
+  * User Voice  
+  * Github Issue Mover 
+  * Zapier
+
+Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
+
+ 
+
 
 Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
 
 Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallintaa käyttäen apuna JIRA:a 
 
+Tässä arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät komponentit
+
+https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture
+
+
+
 Vikaraporttien lähteet, jotka on otettava huomioon!
 
+  * Mitä huomaatte ongelmia huomaatte nykyisessä mallissa?
   * Käyttäjäpalaute - User Voice
   * Yhteisön tekemät vikaraportit Github:issa 
   * Tuotekehitystiimin sisäiset vikaraportit
 
-Miettikää ratkaisua seuraavista näkokulmista
+Miettikää ratkaisu ja käykää läpi seuraavat tilanteet:
 
-  * Vianhallinnan ohjaus (Kuka päättää mitä korjataa?)
-  * Miten voimme yksinkertaistaa vianhallintaa käyttäen JIRA:a 
+Kuvitelkaa, että Contriboard kehityksessä on > 15 henkilöä. Eli vianhallinnalle on tarve..
+
+  * Miten voimme yksinkertaistaa vianhallintaa käyttäen JIRA:a ?
+  * Jos vikaraportti tulee käyttäjäpalauteen muodossa (User Voice), niin miten vianhallintaa voidaan ohjataan (esim. Kuka päättää mitä korjataa ja kuka korjaa?) Miten tämä tapahtuu) ?
   * Korjaus "taskin" ohjaus oikeaan komponenttiin?
-  * Koko tuotteen reaaliaikainen vikatilanne, miten muodostamme raportin?
+  * Koko tuotteen vikatilanne, miten kasataan raportti?
+  * Mikä on vikaantunein komponentti ? 
 
 
 Huomioitavaa
