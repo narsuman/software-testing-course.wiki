@@ -15,6 +15,9 @@ HARJOITUS:
   * Virhe
   * Poikkeama
   * Havainto 
+  * Ongelma
+  * Mikäs on Issue?
+
 
 ##Henkilökohtaisen harjoituksen esikatselmointi 
 
