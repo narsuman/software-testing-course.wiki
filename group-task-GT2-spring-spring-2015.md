@@ -12,6 +12,8 @@ Tutustukaa seuraaviin palveluihin (tarvittaessa kokeilkaa)
   * Github Issue Mover 
   * Zapier
 
+
+![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
 Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
 
  
