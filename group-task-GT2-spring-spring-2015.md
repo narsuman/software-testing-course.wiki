@@ -23,9 +23,12 @@ Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan
 
 Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallintaa käyttäen apuna JIRA:a 
 
-Tässä arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit
+Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
 
-https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture
+![](https://www.lucidchart.com/publicSegments/view/547dc4f0-5f74-4d4e-add8-48dc0a00d3e1/image.png)
+
+
+
 
 Kuvitelkaa, että Contriboard kehityksessä on > 15 henkilöä. Eli vianhallinnalle on tarve..
 Määritelkää tämän seurauksena JIRAn varaan vianhallinta prosessi ottaen huomioon seuraavat asiat:
