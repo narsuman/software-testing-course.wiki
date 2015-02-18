@@ -1,6 +1,7 @@
 ##Vikaraportointi ja hallinta
 
 
+Katselmointi harjoitus:
 
 
 
@@ -33,6 +34,7 @@ Ryhmätyötehtävien palautusta!
 
 Henkilökohtaisen tehtävän katselmointi!
 
-
-
 ![](https://www.dropbox.com/s/usf5q8hmtd5vg6z/Slide4.JPG?dl=1)
+
+
+![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
