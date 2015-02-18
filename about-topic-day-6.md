@@ -1,3 +1,10 @@
+##Testitapauksien katselmointi ?
+
+  * [Tutustu Matti Vuoren ajatuksiin katselmoinnista]    (http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf) ja [tutustu vastaikkaisiin ajatuksiin] (http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html)
+
+HARJOITUS: Anna aiemmin suunnittelemasi testitapaus (> 2 kpl) katselmoitavaksi toiselle henkilölle. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
+
+
 ##Vikaraportointi ja hallinta
 
 
