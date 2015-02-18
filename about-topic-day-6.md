@@ -21,7 +21,7 @@ HARJOITUS:
 
 ##Henkilökohtaisen harjoituksen esikatselmointi 
 
-  * Esittele suunnittelemiasi testitapauksia (> 2 kpl) tunnin aikana toiselle opiskelijalle. Tarkistakaa, että testi on suoritettavissa. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
+  * Esittele suunnittelemiasi testitapauksia (> 2 kpl) tunnin aikana toiselle opiskelijalle. Tarkistakaa, että testi on suoritettavissa. Käyttäkää palautteen antoon tunnilla jaettua [tarkistuslistaa](Test-Case-Check-list). 
   * Tarkista, että saat luotua testisuunnitelman (Test Plan) ja liitettyä suunnittelemasi testitapaukset. 
   * Tarkista, että osaat liittää yleistestisuunnitelma osion (Master Test Plan) 
   * Tarkista, että osaat tuottaa pdf dokumentin testisuunnitelmasta
