@@ -13,6 +13,8 @@ Testisuunnitelma kokonaisuus on exportoitavissa word/html muotoon. Kaikki testit
 
 ![](https://www.dropbox.com/s/ym7bfjptgsz2edn/Untitled.png?dl=1)
 
+Eli A osaan [toiminnalliset testit](http://en.wikipedia.org/wiki/Functional_testing) ja B osan [ei-toiminnalliset](http://en.wikipedia.org/wiki/Non-functional_testing) testit
+
 Aikataulu:
 Helmikuu 2015
 
