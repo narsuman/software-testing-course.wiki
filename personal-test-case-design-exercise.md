@@ -8,8 +8,12 @@ Testitapauksien on oltava suoritettavissa eri henkilön toimesta!
 
 Vaatimukset:
 
-Opiskelija toteuttaa Testlink:in avulla yleistestisuunnitelman (Master Test Plan), testisuunnitelman (Test Plan) sekä siihen kuuluvat testitapaukset (Test Case)  15 kpl.
-Testisuunnitelma kokonaisuus on exportoitavissa word/html muotoon. Kaikki testit ovat tekijän omia ja ne on ovat liitetty Contriboard -tuotteelle sovitettuun "folder"-rakenteeseen.
+Opiskelija toteuttaa Testlink:in avulla testisuunnitelman (Test Plan) sekä siihen kuuluvat testitapaukset (Test Case)  15 kpl.
+Testisuunnitelman alkuosasta on löydyttävä testauksen yleissuunnitelma (Master Test Plan), joka kirjoitetaan osaksi. 
+
+Testisuunnitelma on exportoitu pdf muotoon (Miettikää miten se onnistuu?). Kaikki testit ovat tekijän omaa tuotantoa ja ne ovat näkyvissä Contriboard -tuotteelle varatussa "folder"-rakenteessa.
+
+(Kaikki hyväksytyt testitapaukset liitetään osaksi Contriboard Product 2015 -projektia. Tämän tehdään yhdessä ohjaajan kanssa)
 
 ![](https://www.dropbox.com/s/ym7bfjptgsz2edn/Untitled.png?dl=1)
 
