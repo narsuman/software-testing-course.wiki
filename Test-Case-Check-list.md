@@ -12,10 +12,10 @@
 
 
 
-| Item to Check | Ok /Not OK |
+| Checked topic | OK /NOK |
 | :----: | :----: |
-| Test Case name is self explanatory -  all scripts use same naming convention (ex: check_search_language) | |
-| Detailed description in test case  - What is the test case supposed to check, detailed explanations for each test script | |
+| Test Case name is self explanatory -  all scripts use same naming convention (ex: check_search_language) | :-1: |
+| Detailed description in test case  - What is the test case supposed to check, detailed explanations for each test script | :-1: |
 | Test script name is self explanatory  , easy to understand what module is the test subject, Test script type is defined. | |
 | Action's are simple and clearly defined. | |
 | Expected results are simple and clearly define. | |
