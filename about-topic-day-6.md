@@ -30,7 +30,7 @@ HARJOITUS:
 
 ## Ryhmätyötehtävän palautus!
 
-[group-work-1](
+[Ryhmätyö 1](group-task-GT1-spring-spring-2015)
 
   * [Luento materiaalia](https://www.dropbox.com/s/oew481fh52pva14/Course-topic-error-management.pdf?dl=0)
 
