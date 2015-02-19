@@ -2,8 +2,8 @@
 |:-------|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | [Team 1](https://github.com/CalleJuhani/testaus/wiki) | In Progress | | | | | |
 | [Team 2](https://github.com/rasek7/ohjelmistotestaus/wiki) | In Progress | | | | | |
-| [Team 3](https://github.com/Nabixy/Team3) | :+1:   | In Progress | | | | |
-| [Team 4](https://github.com/Intru/Testaus_ryhma4/wiki) | In Progress | | | | | |
+| [Team 3](https://github.com/Nabixy/Team3) | :+1:   | | | | | |
+| [Team 4](https://github.com/Intru/Testaus_ryhma4/wiki) | :+1:  | | | | | |
 | [Team 5](https://github.com/Monttinen/Team-5/wiki) | In Progress | | | | | |
 | [Team 6](https://github.com/stteam6/st_team6/wiki) | In Progress | | | | | |
 | Team 7 | | | | | | |
