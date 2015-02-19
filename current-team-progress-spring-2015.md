@@ -5,7 +5,7 @@
 | [Team 3](https://github.com/Nabixy/Team3) | :+1:   | | | | | |
 | [Team 4](https://github.com/Intru/Testaus_ryhma4/wiki) | :+1:  | | | | | |
 | [Team 5](https://github.com/Monttinen/Team-5/wiki) | In Progress | | | | | |
-| [Team 6](https://github.com/stteam6/st_team6/wiki) | In Progress | | | | | |
+| [Team 6](https://github.com/stteam6/st_team6/wiki) | :+1:  | | | | | |
 | Team 7 | | | | | | |
 | Team 8 | | | | | | |
 
