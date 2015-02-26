@@ -1,5 +1,3 @@
-![](https://openclipart.org/image/350px/svg_to_png/169757/check-and-cross-marks.png)
-
 ## IIO12300 Kurssin status
 
   * Etätyöviikko on ohi... (kohta)
