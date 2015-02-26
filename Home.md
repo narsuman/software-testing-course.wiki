@@ -1,8 +1,5 @@
 Tervetuloa IIO12300 wikiin!
 
-![](http://www.tivix.com/uploads/blog_pics/sally-code-review.png)
-
-[RYHMÄTÖIDEN KATSELMOINTI 19.2.2015](about-testing-course-status-2015)
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
