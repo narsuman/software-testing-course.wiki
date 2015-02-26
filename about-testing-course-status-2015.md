@@ -1,7 +1,5 @@
 ## IIO12300 Kurssin status
 
-  * Etätyöviikko on ohi... (kohta)
-
   * Niko Korhonen käynnistää luennot torstaina 5.3.2014. Aiheita ovat yksikkötestaus, jatkuvaintegrointi ja myöhemmin testausautomaatio (Robot Framework)
 
 
