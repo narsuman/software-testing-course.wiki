@@ -2,15 +2,13 @@
 
 ## IIO12300 Kurssin status
 
+  * Etätyöviikko on ohi... (kohta)
 
-Agendaa:
+  * Niko Korhonen käynnistää luennot torstaina 5.3.2014. Aiheita ovat yksikkötestaus, jatkuvaintegrointi ja myöhemmin testausautomaatio (Robot Framework)
 
-Koska sairastelu siirsi hieman luentoja, niin muutamien ryhmätöiden tarkistaminen siirtyy hiihtoloman jälkeiseen aikaan...
 
-Mutta Torstaina 19.2.2015 !!!!
-
-  * Valmistautukaa esittelemään [Ryhmätyö 1](group-task-GT1-spring-spring-2015)  
-  * Esikatselmoidaan [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
+  * Valmistautukaa esittelemään [Ryhmätyö 2](group-task-GT2-spring-spring-2015)  
+  * Tarkastetaan [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
 
 ## Kysymyksiä & vastauksia:
 
