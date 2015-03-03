@@ -5,7 +5,7 @@
 
 
   * Valmistautukaa esittelemään [Ryhmätyö 2](group-task-GT2-spring-spring-2015)  
-  * Tarkastetaan [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
+  * Palauta [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
 
 ## Kysymyksiä & vastauksia:
 
