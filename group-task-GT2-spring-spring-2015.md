@@ -49,8 +49,6 @@ Huomioitavaa
 
   * Yksittäisen vikaraportin (issue) ei tarvitse linkittyä kooditasolle asti! Tavoite on siis ymmärtää miten JIRA voisi soveltaa vianhallinnassa.
 
-![](https://www.lucidchart.com/publicSegments/view/547dc4f0-5f74-4d4e-add8-48dc0a00d3e1/image.png)
-
 
 ## Palautettava tulos:
 
