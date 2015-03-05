@@ -7,6 +7,14 @@
   * Valmistautukaa esittelemään [Ryhmätyö 2](group-task-GT2-spring-spring-2015)  
   * Palauta [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
 
+Huomioita henkilökohtaisesta harjoitustyöstä:
+
+  * Testauksen yleissuunnitelman sisältö? [Tarkastele nämä kohteet](
+  * Tarkista että testeissä on mukana selkeät Pass/Fail kriteerit
+  * Kuvaa testikonfiguraatio  (tarvittavat tunnukset & salasanat) 
+  * Esitilanne ennen testin aloitusta
+
+
 ## Kysymyksiä & vastauksia:
 
 
