@@ -9,7 +9,7 @@
 
 Huomioita henkilökohtaisesta harjoitustyöstä:
 
-  * Testauksen yleissuunnitelman sisältö? [Tarkastele nämä kohteet](
+  * Testauksen yleissuunnitelman sisältö? [Tarkastele nämä kohteet](https://www.dropbox.com/s/6ccrcpfe9fguw8h/hyvaksymistestauksen_tarkistuslista.pdf?dl=0)
   * Tarkista että testeissä on mukana selkeät Pass/Fail kriteerit
   * Kuvaa testikonfiguraatio  (tarvittavat tunnukset & salasanat) 
   * Esitilanne ennen testin aloitusta
