@@ -25,7 +25,7 @@
 |:----:|:----:|:----:|:----:|:----:|
 | [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | Helmikuu | Testausjärjestelmä | Pakollinen |
 | [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | Helmikuu | JIRA | Pakollinen |
-| [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuua/Huhtikuu | Käytettävyys | Pakollinen |
+| [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu 19.3.2015 | Järjestelmätestauskierros | Pakollinen |
 | [Ryhmätyötehtävä 4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu | Robot Framework | Pakollinen |
 | [Ryhmätyötehtävä 5](group-task-GT5-spring-spring-2015) | 1-5 p | Maaliskuu | Jenkins + xUnit | Pakollinen |
 | [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu | Järjestelmätestaus | Pakollinen |
