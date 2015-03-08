@@ -11,7 +11,7 @@
 
 | Tehtävä | Arviointi | Milloin | Muuta | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | Etäviikon jälkeen | | Pakollinen |
+| [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | 10.3.2015 Klo 12:00 mennessä | | Pakollinen |
  
 
 
