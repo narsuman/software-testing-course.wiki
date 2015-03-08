@@ -31,5 +31,13 @@
 | [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu | Järjestelmätestaus | Pakollinen |
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | Huhtikuu | Testaushallinta  | Vaihtoehto 1 | 
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu | Videopohjainen testi | Vaihtoehto 2 |
+
+
+## PERUTUT TEHTÄVÄT:
+
+Näitä ei tehdä tänä vuonna...
+
+| Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
+|:----:|:----:|:----:|:----:|:----:|
 | [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | | Huhtikuu | Vaihtoehto 3 |
 
