@@ -1,6 +1,7 @@
 ## IIO12300 Kurssin status
 
-  * Varmistan, että kaikille tulee selväksi.. Eli palauttakaa tuo harjoitustyönne tiistaihin mennessä yhtenä tiedostona -> PDF!
+  * Varmistan, että kaikille tulee selväksi.. Eli palauttakaa tuo harjoitustyönne tiistaihin 10.3.20
+15 Klo 12:00 mennessä yhtenä tiedostona -> PDF! (palautuksen viivästyminen vaikuttaa arvointiin!)
   * Haluan ehdottomasti nuo palautukset kasaan ASAP! N4S-Projekti alkaa vaatimaan lisää aikaa tämän kuun aikana ja tuo Contriboard testaus pitää saada vielä kasaan :) 
   * Arvoin palautetut testisuunnitelmat ja annan niistä palautetta. 
   * Harjoitustehtävien määrään tulee myös hieman muutoksia.. Tarkistakaa tilanne!
