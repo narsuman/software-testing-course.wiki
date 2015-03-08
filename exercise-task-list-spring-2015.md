@@ -1,8 +1,4 @@
 
-:exclamation: Vielä työn alla!!!! :exclamation: 
-
-
-
 ## TUNTIHARJOITUKSET
 
 1. [Contriboard as test target](contriboard as test target)
