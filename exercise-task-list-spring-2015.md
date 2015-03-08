@@ -28,7 +28,7 @@
 | [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu 19.3.2015 | Järjestelmätestauskierros | Pakollinen |
 | [Ryhmätyötehtävä 4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | Huhtikuu | Robot Framework | Pakollinen |
 | [Ryhmätyötehtävä 5](group-task-GT5-spring-spring-2015) | 1-5 p | Maaliskuu | Jenkins + xUnit | Pakollinen |
-| [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu | Järjestelmätestaus | Pakollinen |
+
 | [Ryhmätyötehtävä 7](group-task-GT7-spring-spring-2015) | Hyväksytty/Hylätty | Huhtikuu | Testaushallinta  | Vaihtoehto 1 | 
 | [Ryhmätyötehtävä 8](group-task-GT8-spring-spring-2015) | Hyväksytty/Hylätty | Huhtikuu | Videopohjainen testi | Vaihtoehto 2 |
 
@@ -39,5 +39,6 @@ Näitä ei tehdä tänä vuonna...
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
+| [Ryhmätyötehtävä 6](group-task-GT6-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu | Järjestelmätestaus | Pakollinen |
 | [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | | Huhtikuu | Vaihtoehto 3 |
 
