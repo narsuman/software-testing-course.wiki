@@ -1,7 +1,13 @@
 ## IIO12300 Kurssin status
 
-  * Niko Korhonen käynnistää luennot torstaina 5.3.2014. Aiheita ovat yksikkötestaus, jatkuvaintegrointi ja myöhemmin testausautomaatio (Robot Framework)
-  * Tarkista [tarkempi ohjelma tästä](about-topic-day-7)
+  * Varmistan, että kaikille tulee selväksi.. Eli palauttakaa tuo harjoitustyönne tiistaihin mennessä yhtenä tiedostona -> PDF!
+  * Haluan ehdottomasti nuo palautukset kasaan ASAP! N4S-Projekti alkaa vaatimaan lisää aikaa tämän kuun aikana ja tuo Contriboard testaus pitää saada vielä kasaan :) 
+  * Arvoin palautetut testisuunnitelmat ja annan niistä palautetta. 
+  * Harjoitustehtävien määrään tulee myös hieman muutoksia.. Tarkistakaa tilanne!
+  * Torstaina tekemiänne testitapauksia aletaan siirtämään ryhmittäin virallisen testisuunnitelman alle! 
+  * 19.3.2015 Ajetaan testikierros pohjautuen tekemiinne testitapauksiin! Kohteena on siis uusi Client versio..
+  * Niko Korhonen jatkaa luennoilla torstaina 12.3.2014. Aiheita ovat yksikkötestaus, jatkuvaintegrointi
+  * Tarkista [tarkempi ohjelma tästä](about-topic-day-8)
 
 
   * Valmistautukaa esittelemään [Ryhmätyö 2](group-task-GT2-spring-spring-2015)  
