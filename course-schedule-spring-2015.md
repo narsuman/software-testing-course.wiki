@@ -9,7 +9,7 @@
 | 12 Feb 2015 :-1: | [Day 5](about-topics-day-5) | Error/Defect/Issue management and reporting | 3h |
 | 19 Feb 2015 :+1: | [Day 6](about-topic-day 6) | Error/Defect/Issue management,  Group Work Review | 3h |
 | 26 Feb 2015 :+1: | remote week | remote week | - |
-| 5 Mar 2015 | [Day 7](about-topic-day-7) | Test automation - Unit Testing & Continuous Integration 1 | 3h | 
+| 5 Mar 2015 :+1:  | [Day 7](about-topic-day-7) | Test automation - Unit Testing & Continuous Integration 1 | 3h | 
 | 12 Mar 2015 | [Day 8](about-topic-day-8) | Test automation- Unit Testing & Continuous Integration | 3h | 
 | 19 Mar 2015 | [Day 9](about-topic-day-9) | Test Automation - AATD Robot Framework 1 | 3h |  |
 | 26 Mar 2015 | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework 2 | 3h |  |
