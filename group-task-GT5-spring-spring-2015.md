@@ -1,6 +1,5 @@
 ## Ryhmätyötehtävä –  RH5 Continuous Integration Ympäristö
 
-!Tarkentuu vielä!
 
 Ryhmä asentaa CI ympäristön käyttäen oletuksena GitHub + Jenkins + JUnit + JAVA kombinaatiota.
 
