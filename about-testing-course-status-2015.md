@@ -5,16 +5,7 @@
   * Niko Korhonen jatkaa luennoilla torstaina 12.3.2014. Aiheita ovat yksikkötestaus, jatkuvaintegrointi
   * Tarkista [tarkempi ohjelma tästä](about-topic-day-8)
 
-
-  * Valmistautukaa esittelemään [Ryhmätyö 2](group-task-GT2-spring-spring-2015)  
-  * Palauta [Henkilökohtainen harjoitustyö](personal-test-case-design-exercise)
-
-Huomioita henkilökohtaisesta harjoitustyöstä:
-
-  * Testauksen yleissuunnitelman sisältö? [Tarkastele nämä kohteet](https://www.dropbox.com/s/6ccrcpfe9fguw8h/hyvaksymistestauksen_tarkistuslista.pdf?dl=0)
-  * Tarkista että testeissä on mukana selkeät Pass/Fail kriteerit
-  * Kuvaa testikonfiguraatio  (tarvittavat tunnukset & salasanat) 
-  * Esitilanne ennen testin aloitusta
+  
 
 
 ## Kysymyksiä & vastauksia:
