@@ -1,9 +1,6 @@
 ## IIO12300 Kurssin status
 
-  * Torstaina tekemiänne testitapauksia aletaan siirtämään ryhmittäin virallisen testisuunnitelman alle! 
-  * 19.3.2015 Ajetaan testikierros pohjautuen tekemiinne testitapauksiin! Kohteena on siis uusi Client versio..
-  * Niko Korhonen jatkaa luennoilla torstaina 12.3.2014. Aiheita ovat yksikkötestaus, jatkuvaintegrointi
-  * Tarkista [tarkempi ohjelma tästä](about-topic-day-8)
+  * Nyt on testisuunnitelma PDF Muodossa! [Kuka haluaa aloittaa päivittämään käsin? :)](https://www.dropbox.com/s/v6s0knhi5hkwa3w/CP_test_plan-2015-03-13.pdf?dl=0)
 
   
 
