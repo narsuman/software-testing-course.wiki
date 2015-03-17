@@ -4,7 +4,9 @@ Ryhmä osallistuu järjestelmätestaukierrokseen ja ajaa suunnittelemiaan testit
 
 ### Testisuunnitelma
 
-[Tässä Testaussuunnitelma ja testitapaukset](http://st2015.n4sjamk.org/Testlink1911/lnl.php?apikey=58d7ecf68f97a052915faccb08e296e4e757d968eae1c8366f3fc7da434dcd43&tproject_id=12849&tplan_id=14806&type=test_plan)
+[Tässä Testaussuunnitelma online](http://st2015.n4sjamk.org/Testlink1911/lnl.php?apikey=58d7ecf68f97a052915faccb08e296e4e757d968eae1c8366f3fc7da434dcd43&tproject_id=12849&tplan_id=14806&type=test_plan)
+
+[Tässä testausuunnitelma PDF muodossa](https://www.dropbox.com/s/v6s0knhi5hkwa3w/CP_test_plan-2015-03-13.pdf?dl=0)
 
 ### Testauksen tilannekuva
 
