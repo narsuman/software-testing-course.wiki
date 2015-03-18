@@ -4,7 +4,7 @@ Muistakaa huomenna Torstaina :+1:
 
 [Ryhmätyötehtävä – RHT3 – Järjestelmätestaus](group-task-GT3-spring-spring-2015). Ryhmä osallistuu järjestelmätestaukierrokseen ja ajaa suunnittelemiaan testitapauksia uudistetulle Contriboard -palvelulle
 
-
+![](http://www.weirdexperiments.com/Experiment_1_farb.jpg)
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
