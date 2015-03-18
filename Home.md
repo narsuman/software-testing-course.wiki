@@ -1,5 +1,10 @@
 Tervetuloa IIO12300 wikiin!
 
+Muistakaa huomenna Torstaina :+1: 
+
+Ryhmätyötehtävä – RHT3 – Järjestelmätestaus. Ryhmä osallistuu järjestelmätestaukierrokseen ja ajaa suunnittelemiaan testitapauksia uudistetulle Contriboard -palvelulle
+
+
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
