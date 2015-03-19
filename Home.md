@@ -2,9 +2,11 @@ Tervetuloa IIO12300 wikiin!
 
 Muistakaa huomenna Torstaina :+1: 
 
-[Ryhmätyötehtävä – RHT3 – Järjestelmätestaus](group-task-GT3-spring-spring-2015). Ryhmä osallistuu järjestelmätestaukierrokseen ja ajaa suunnittelemiaan testitapauksia uudistetulle Contriboard -palvelulle
+KIITOS PANOKSESTANNE !!
 
-![](http://www.weirdexperiments.com/Experiment_1_farb.jpg)
+[Testaus raportti 19.3.2015](https://github.com/N4SJAMK/teamboard-meta/wiki/about-system-testing)
+
+![](http://i.ytimg.com/vi/NSMJ1JzDbpI/maxresdefault.jpg)
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
