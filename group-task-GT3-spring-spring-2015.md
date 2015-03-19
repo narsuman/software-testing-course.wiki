@@ -14,6 +14,8 @@ Ryhmä osallistuu järjestelmätestaukierrokseen ja ajaa suunnittelemiaan testit
 
 [Graafisesti](http://st2015.n4sjamk.org/Testlink1911/lnl.php?apikey=58d7ecf68f97a052915faccb08e296e4e757d968eae1c8366f3fc7da434dcd43&tproject_id=12849&tplan_id=14806&type=charts_basic)
 
+[Testauspöytäkirja & huomiot](testing-notes-190302015)
+
 
 ## Vaatimukset:
 
