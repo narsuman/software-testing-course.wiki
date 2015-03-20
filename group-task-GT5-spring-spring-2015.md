@@ -16,6 +16,7 @@ Itse testattavalla koodilla ei ole merkitystä kunhan se on testattavissa, voi o
 
 Ryhmä esittelee asennetun ympäristön ja jokainen ryhmän jäsen on valmis esittämään omat testitapauksensa.
 
+Arvosanat ja vaatimukset:
 1. Jenkins toiminnassa, opiskelijalla on oma jobi joka lataa ajettaessa muutokset githubista
 2. ajastus päälle, jobi ajetaan kerran puolessa tunnissa
 3. simppeli ohjelmakikkare (luokka jolla on muutamia metodeja) jota vasten ajetaan ainakin muutama testi
