@@ -5,3 +5,6 @@ http://robotframework.googlecode.com/hg/doc/userguide/RobotFrameworkUserGuide.ht
 
 Selenium2Library keywords:
 http://rtomac.github.io/robotframework-selenium2library/doc/Selenium2Library.html
+
+Itse esitys:
+https://docs.google.com/presentation/d/1UIh1JEDvjPGBO_9z-054gYJhRYH4o3oSQEVOBmC8YRQ/edit#slide=id.gac9762e20_0_41
