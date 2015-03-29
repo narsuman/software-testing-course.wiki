@@ -1,12 +1,16 @@
 Tervetuloa IIO12300 wikiin!
 
-Muistakaa huomenna Torstaina :+1: 
+Vierailijaluennot!
 
-KIITOS PANOKSESTANNE !!
+![](http://i386.photobucket.com/albums/oo302/saulp1021/martian-alien-face-drawing.gif)
 
-[Testaus raportti 19.3.2015](https://github.com/N4SJAMK/teamboard-meta/wiki/about-system-testing)
+Torstaina 2.4.2015
 
-![](http://i.ytimg.com/vi/NSMJ1JzDbpI/maxresdefault.jpg)
+Varmistan vierailijat tämän viikon aikana. Muista ilmestyä paikalle!
+Tenttiin saattaa tulla kysymyksiä liittyen vierailuluentojen aiheisiin.
+
+
+
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
