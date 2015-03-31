@@ -6,6 +6,8 @@ Guest presentations
 
 ### 12:15 Combining functional and performance testing with model based techniques 
 
+![](https://media.licdn.com/media/p/1/000/0cb/09c/3b9b462.jpg)
+
   * [Anssi Pekkarinen](http://fi.linkedin.com/pub/anssi-pekkarinen/35/b43/353/en) Q-Factory
   
   * Links later...
