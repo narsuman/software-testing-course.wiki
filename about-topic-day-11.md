@@ -1,4 +1,4 @@
-Agenda:
+## Visitor lectures day 1 agenda:
 
 ![](http://d1zlh37f1ep3tj.cloudfront.net/wp/wblob/54592E651337D2/A20/FEC2F/WWXjqIP3kSE86xOZUCSsyQ/presentation.jpg)
 
