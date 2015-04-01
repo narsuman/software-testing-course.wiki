@@ -2,7 +2,7 @@
 
 ![](http://d1zlh37f1ep3tj.cloudfront.net/wp/wblob/54592E651337D2/A20/FEC2F/WWXjqIP3kSE86xOZUCSsyQ/presentation.jpg)
 
-Guest presentations 
+Guest presentation 
 
 ### 12:15 Combining functional and performance testing with model based techniques 
 
@@ -13,10 +13,5 @@ Guest presentations
   * Links later...
 
 
-### TBD...
-
-
-  * Who From where
-  * Links later..
 
 
