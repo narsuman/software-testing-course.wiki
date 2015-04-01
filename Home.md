@@ -1,6 +1,6 @@
 Tervetuloa IIO12300 wikiin!
 
-Vierailijaluennot! [Katso Agenda tästä](about-topic-day-11)
+Vierailijaluento 1! [Katso Agenda tästä](about-topic-day-11)
 
 ![](http://i386.photobucket.com/albums/oo302/saulp1021/martian-alien-face-drawing.gif)
 
