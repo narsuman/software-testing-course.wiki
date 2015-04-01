@@ -8,7 +8,7 @@ Guest presentation
 
 ![](https://media.licdn.com/media/p/1/000/0cb/09c/3b9b462.jpg)
 
-  * [Anssi Pekkarinen](http://fi.linkedin.com/pub/anssi-pekkarinen/35/b43/353/en) Q-Factory
+  * [Anssi Pekkarinen](http://fi.linkedin.com/pub/anssi-pekkarinen/35/b43/353/en) [Q-Factory](http://q-factory.fi/)
   
   * Links later...
 
