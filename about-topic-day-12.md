@@ -8,8 +8,8 @@ Guest presentation
 
 ![](https://media.licdn.com/mpr/mpr/shrink_200_200/p/2/000/09d/041/0f19b65.jpg)
 
-  * [Antti Kervinen](http://fi.linkedin.com/pub/antti-kervinen/3/787/246/en)
-  * [Jukka Laukkanen](http://fi.linkedin.com/in/jukkalaukkanen/en)
+  * [Antti Kervinen](http://fi.linkedin.com/pub/antti-kervinen/3/787/246/en) [Intel](http://www.intel.com/content/www/us/en/jobs/locations/finland/sites.html)
+  * [Jukka Laukkanen](http://fi.linkedin.com/in/jukkalaukkanen/en) [Intel](http://www.intel.com/content/www/us/en/jobs/locations/finland/sites.html)
   
   * https://01.org/fmbt
 
