@@ -10,7 +10,7 @@ Guest presentation
 
   * [Anssi Pekkarinen](http://fi.linkedin.com/pub/anssi-pekkarinen/35/b43/353/en) [Q-Factory](http://q-factory.fi/)
   
-  * Links later...
+  * [QAutomate](http://www.qautomate.fi/)
 
 
 
