@@ -4,7 +4,7 @@
 
 Guest presentation 
 
-### 12:15 Combining functional and performance testing with model based techniques 
+### 12:15 Mallipohjainen testaus fMBT työkalulla
 
 
 
