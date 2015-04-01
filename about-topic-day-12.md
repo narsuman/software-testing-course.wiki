@@ -6,7 +6,7 @@ Guest presentation
 
 ### 12:15 Combining functional and performance testing with model based techniques 
 
-![](https://media.licdn.com/media/p/1/000/0cb/09c/3b9b462.jpg)
+
 
   * [Antti Kervinen](http://fi.linkedin.com/pub/antti-kervinen/3/787/246/en)
   * [Jukka Laukkanen](http://fi.linkedin.com/in/jukkalaukkanen/en)
