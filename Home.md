@@ -1,6 +1,6 @@
 Tervetuloa IIO12300 wikiin!
 
-  * Toinen vierailijaluento 16.4.2015 [Agenda löytyy tästä](about-topic-day-12)
+  * Toinen vierailijaluento 9.4.2015 [Agenda löytyy tästä](about-topic-day-12)
 
 ![](http://i386.photobucket.com/albums/oo302/saulp1021/martian-alien-face-drawing.gif)
 
