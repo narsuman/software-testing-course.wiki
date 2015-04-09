@@ -21,6 +21,7 @@ Tenttiin saattaa tulla kysymyksiä liittyen vierailuluentojen aiheisiin.
 | [Kurssiharjoitukset](exercise-task-list-spring-2015) | :page_facing_up:  | TBD |
 | [Ryhmien edistyminen](current-team-progress-spring-2015) | :page_facing_up:  | TBD |
 | [Kurssipalvelimet](about-serivices-in-use)
+| [Tenttiin](course-exam-2015)
 
 
 
