@@ -15,6 +15,6 @@
 | 26 Mar 2015 :+1:  | [Day 10](about-topic-day-10) | Test Automation - AATD Robot Framework | 3h |  |
 | 2 Apr 2015 :+1:  | [Day 11](about-topic-day-11) | [Anssi Pekkarinen](https://www.linkedin.com/profile/view?id=125251119&authType=NAME_SEARCH&authToken=A72u&locale=en_US&srchid=10642691421752348547&srchindex=1&srchtotal=2&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A10642691421752348547%2CVSRPtargetId%3A125251119%2CVSRPcmpt%3Aprimary#) [Q-Factory](www.qfactory.fi) | 3h | 
 | 9 Apr 2015 :+1:  | [Day 12](about-topic-day-12) | [Jukka Laukkanen](http://fi.linkedin.com/in/jukkalaukkanen) & [Anssi Kervinen](http://fi.linkedin.com/pub/antti-kervinen/3/787/246) [Intel](http.intel.com) | 3h | 
-| 16 Apr 2015 | [Day 13](about-topic-day-13)  | [Tentti materiaalia](course-exam-2015)Exam + Group Work Review| 3h | 
+| 16 Apr 2015 | [Day 13](about-topic-day-13)  | [Tentti materiaalit](course-exam-2015) Exam + Group Work Review| 3h | 
 | 23 Apr 2015 | [Day 14](about-topic-day-14) | Exam results Group work review | 2h |
 | 30 Apr 2015 | [Day 15](about-topic-day-15) | Retry Exam / Return | 2h |
