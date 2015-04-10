@@ -1,13 +1,8 @@
 Tervetuloa IIO12300 wikiin!
 
-  * Toinen vierailijaluento 9.4.2015 [Agenda löytyy tästä](about-topic-day-12)
+Tentti Torstaina 16.4.2015
 
-![](http://i386.photobucket.com/albums/oo302/saulp1021/martian-alien-face-drawing.gif)
-
-Torstaina 2.4.2015
-
-Varmistan vierailijat tämän viikon aikana. Muista ilmestyä paikalle!
-Tenttiin saattaa tulla kysymyksiä liittyen vierailuluentojen aiheisiin.
+Muista ilmestyä paikalle!
 
 
 
