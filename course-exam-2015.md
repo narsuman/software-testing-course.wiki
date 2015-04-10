@@ -8,4 +8,4 @@ Tärkeimmät asiat:
   * Toiminnallinen ja Ei-toiminnallinen testaus? (Functional & Non-Functional testing)
   * ISTQB , Fistb, TestausOSY 
 
-[Tentittävä materiaali](https://www.dropbox.com/sh/w534yrcysjgjnhu/AAAYYAs0blg15N_Ozk--rAA5a?dl=0)
+[Tenttimateriaali Dropbox jaossa](https://www.dropbox.com/sh/w534yrcysjgjnhu/AAAYYAs0blg15N_Ozk--rAA5a?dl=0)
