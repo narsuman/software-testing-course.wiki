@@ -1,4 +1,4 @@
-Tärkeimmät osattavat asiat:
+Tärkeimmät osattavat asiat kokeessa 16.4.2015 Klo 12:15 -14:15
 
   * Testaustasot (Testing Levels)
   * Testauksen eri suoritustavat Manuaalinen, automatisoitu (skriptattu) ja mallipohjainen testaus (MBT)
