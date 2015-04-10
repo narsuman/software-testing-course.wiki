@@ -2,6 +2,7 @@ Tervetuloa IIO12300 wikiin!
 
 Tentti Torstaina 16.4.2015
 
+[Tutustu aineistoon](course-exam-2015)
 Muista ilmestyä paikalle!
 
 
