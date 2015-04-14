@@ -13,7 +13,7 @@ Tärkeimmät osattavat asiat kokeessa 16.4.2015 Klo 12:15 -14:15
 
 Esitelmät: 
 
-  * [fMBT kalvot](https://www.dropbox.com/sh/w534yrcysjgjnhu/AACGvT7I_VDQ0vvRP7Qivv4Ra/2014-fmbt-tut.pdf?dl=0)
+  * [fMBT kalvot](https://www.dropbox.com/sh/w534yrcysjgjnhu/AADFSkB2_nMnA0l2v5NjRa0Pa/2015-jamk-fmbt-tutorial.pdf?dl=0)
   * [QAutomate kalvot](https://www.dropbox.com/sh/w534yrcysjgjnhu/AABWbTho-EDeC1ZvO2AGQaKda/Model_based_test_automation_with_QAutomate.pdf?dl=0)
 
  
