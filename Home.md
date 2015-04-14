@@ -2,6 +2,8 @@ Tervetuloa IIO12300 wikiin!
 
 Tentti Torstaina 16.4.2015
 
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXsCxQ7tAj8UqvAGi9MLzdKOZRv2Evq0_m162OcGW8s81-p-ca)
+
 [Tutustu aineistoon](course-exam-2015)
 Muista ilmestyä paikalle!
 
