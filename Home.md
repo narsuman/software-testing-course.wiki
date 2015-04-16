@@ -6,8 +6,10 @@ Kurssin arvosanan määrittyminen:
 
 Eli Introkalvoista löytyy seuraavaa:
 
-Arvosana määritetään yleisesti painottaen 60% (koe + henkilökohtaisen tehtävä HT1) ja 40% (ryhmätehtävien pohjalta RT1-5).
+Arvosana määritetään yleisesti painottuen 60% (koe + henkilökohtaisen tehtävä HT1) ja 40% (ryhmätehtävien pohjalta RT1-5).
 
+esim. Koe (3) + HT1 (4) + harjoitukset (2,5p ja 3,5p)
+0.6 X (3.5) + 0.4 X (3) = arvosana 3
 tv:Narsu
 
 
