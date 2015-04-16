@@ -13,6 +13,8 @@ Huom! Koe täytyy läpäistä !!!
 esim. Koearvosana (3) + HT1 arvosana (4) + harjoitusarvosana (RT5 3p)
 
   * 0.6 X (3.5) + 0.4 X (3) = arvosana 3
+
+
 tv:Narsu
 
 
