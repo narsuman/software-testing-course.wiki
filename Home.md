@@ -3,7 +3,7 @@ Tervetuloa IIO12300 wikiin!
 
 Kokeen palautus huomenna torstaina!
 
-![](http://991.com/newGallery/Tom-Jones-20-Greatest-Hits-229281.jpg)
+![http://www.lippupalvelu.fi/event/tom-jones-sataman-yo-perjantai-lippuja/153259](http://991.com/newGallery/Tom-Jones-20-Greatest-Hits-229281.jpg)
 
 
 
