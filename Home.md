@@ -6,21 +6,7 @@ Kokeen palautus huomenna torstaina!
 ![](http://991.com/newGallery/Tom-Jones-20-Greatest-Hits-229281.jpg)
 
 
-Kurssin arvosanan määrittyminen:
-================================
 
-Eli Introkalvoista löytyy seuraavaa:
-
-Arvosana määritetään yleisesti painottuen 60% (koe + henkilökohtaisen tehtävä HT1) ja 40% (ryhmätehtävän pohjalta RT5).
-
-Huom! Koe täytyy läpäistä !!!
-
-esim. Koearvosana (3) + HT1 arvosana (4) + harjoitusarvosana (RT5 3p)
-
-  * 0.6 X (3.5) + 0.4 X (3) = arvosana 3
-
-
-tv:Narsu
 
 
 | Aihe | muoto |  Kommentti  |
