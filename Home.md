@@ -17,9 +17,9 @@ Kokeen palautus huomenna torstaina!
 | [Kurssimateriaali] (course-materials-2015) | :file_folder: | TBD |
 | [Kurssiharjoitukset](exercise-task-list-spring-2015) | :page_facing_up:  | TBD |
 | [Ryhmien edistyminen](current-team-progress-spring-2015) | :page_facing_up:  | TBD |
-| [Kurssipalvelimet](about-serivices-in-use)
-| [Tenttiin](course-exam-2015)
-
+| [Kurssipalvelimet](about-serivices-in-use) | - |
+| [Tenttiin](course-exam-2015) | - |
+| [Kurssin arvoinnista](about-evaluation-criterias)
 
 
 Yleiset tärkeät materiaalit:
