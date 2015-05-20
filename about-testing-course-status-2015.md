@@ -1,6 +1,6 @@
 ## IIO12300 Kurssin status
 
-  * Nyt on testisuunnitelma PDF Muodossa! [Kuka haluaa aloittaa päivittämään käsin? :)](https://www.dropbox.com/s/v6s0knhi5hkwa3w/CP_test_plan-2015-03-13.pdf?dl=0)
+ Kurssi on ohi!
 
   
 
