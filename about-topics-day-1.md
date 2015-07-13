@@ -1,19 +1,20 @@
 ## Agenda:
 
- * Johdatus kurssille :+1: 
- * Osallistujalista :+1:  
- * GitHub -tunnukset :+1: 
- * Ryhmäjako :+1: 
 
-
-
+ * Johdatus kurssille 
+ * Osallistujalista   
+ * GitHub -tunnukset 
+ * Ryhmäjako 
  * Johdanto peruskäsitteisiin
- * Testaus työnä?
  
-[Päivän valitut](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0) 
+
+## Aiheesta: 
 
 
-## Gurujen juttuja
+  * [Päivän valittu](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0) 
+
+
+## Testaus Gurujen juttuja
 
  * [James Bach - Who want's to be a tester!](http://www.youtube.com/watch?v=3FTwaojNkXw) 
  * [James Bach Buccaneer-Tester: Winning your reputation](https://www.youtube.com/watch?v=MKFqwKSon-E)
