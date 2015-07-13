@@ -2,7 +2,7 @@
 
 | date | done | Topics | Timing | Misc |
 |--------------|:------------|:------------|:------------|:------------|
-| 7 Sep 2015 | :-1: | [Day 1](about-topics-day-1) | Course Introduction | 3h |
+| 7 Sep 2015 | :-1:  | [Day 1](about-topics-day-1) | Course Introduction | 3h |
 | 14 Sep 2015 | :-1: | [Day 2](about-topics-day-2) | Testing levels, design and Planning  | 3h |
 | 21 Sep 2015 | :-1: | [Day 3](about-topics-day-3) | Design, planning and management | 3h |
 | 28 Sep 2015 | :-1: | [Day 4](about-topics-day-4) | Test Execution and error reporting | 3h |
