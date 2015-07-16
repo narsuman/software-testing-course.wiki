@@ -19,11 +19,11 @@
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [Ryhmätyötehtävä 1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | Helmikuu | Testausjärjestelmä | Pakollinen |
-| [Ryhmätyötehtävä 2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | Helmikuu | JIRA | Pakollinen |
-| [Ryhmätyötehtävä 3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | Maaliskuu 19.3.2015 | Järjestelmätestauskierros | Pakollinen |
-| [Ryhmätyötehtävä 4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | Huhtikuu | Robot Framework | Pakollinen |
-| [Ryhmätyötehtävä 5](group-task-GT5-spring-spring-2015) | 1-5 p | Huhtikuu | Jenkins + xUnit | Pakollinen |
+| [RT-1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | - | Testausjärjestelmä | Pakollinen |
+| [RT-2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | - | JIRA | Pakollinen |
+| [RT-3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | - | Järjestelmätestauskierros | Pakollinen |
+| [RT-4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | - | Robot Framework | Pakollinen |
+| [RT-5](group-task-GT5-spring-spring-2015) | 1-5 p | - | Yksikkötestas | Pakollinen |
 
 
 ## PERUTUT TEHTÄVÄT:
