@@ -13,8 +13,8 @@
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [HT-1](personal-test-case-design-exercise) | 1-5 p | - | | Pakollinen |
-| [HT-2](group-task-rt2) | 1-5 p | - | Yksikkötestauskehikko | Pakollinen |
+| [HT-1](personal-task-ht1) | 1-5 p | - | | Pakollinen |
+| [HT-2](personal-task-ht2) | 1-5 p | - | Yksikkötestauskehikko | Pakollinen |
 | [RT-1](group-task-rt1) | Hyväksytty/Hylätty | - | Testlink + JIRA  | Pakollinen |
 | [RT-2](group-task-rt2) | Hyväksytty/Hylätty | - | CI - Jenkins  | Pakollinen |
 | [RT-3](group-task-rt3) | Hyväksytty/Hylätty | - | fMBT - MBT | Pakollinen |
