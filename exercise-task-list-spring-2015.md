@@ -15,7 +15,7 @@
 |:----:|:----:|:----:|:----:|:----:|
 | [HT-1](personal-test-case-design-exercise) | 1-5 p | - | | Pakollinen |
 | [HT-2](group-task-GT5-spring-spring-2015) | 1-5 p | - | Yksikkötestauskehikko | Pakollinen |
-| [RT-1](group task rt1) | Hyväksytty/Hylätty | - | Testlink + JIRA  | Pakollinen |
+| [RT-1](group-task-rt1) | Hyväksytty/Hylätty | - | Testlink + JIRA  | Pakollinen |
 | [RT-2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | - | CI - Jenkins  | Pakollinen |
 | [RT-3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | - | fMBT - MBT | Pakollinen |
 | [RT-4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | - | Robot Framework | Pakollinen |
