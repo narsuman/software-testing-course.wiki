@@ -16,7 +16,7 @@
 | [HT-1](personal-test-case-design-exercise) | 1-5 p | 10.3.2015 Klo 12:00 mennessä | | Pakollinen |
 | [RT-1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | - | Testausjärjestelmä | Pakollinen |
 | [RT-2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | - | JIRA | Pakollinen |
-| [RT-3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | - | Järjestelmätestauskierros | Pakollinen |
+| [RT-3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | - | MBT | Pakollinen |
 | [RT-4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | - | Robot Framework | Pakollinen |
 | [RT-5](group-task-GT5-spring-spring-2015) | 1-5 p | - | Yksikkötestas | Pakollinen |
 
