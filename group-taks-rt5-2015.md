@@ -1,4 +1,4 @@
-### Ryhmätyötehtävä –  RHT3 – Järjestelmätestaus
+### Ryhmätyötehtävä – Järjestelmätestauskierros
 
 Ryhmä osallistuu järjestelmätestaukierrokseen ja ajaa suunnittelemiaan testitapauksia uudistetulle Contriboard -palvelulle
 
