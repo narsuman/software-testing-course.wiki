@@ -19,6 +19,7 @@
 | [RT-2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | - | CI - Jenkins  | Pakollinen |
 | [RT-3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | - | fMBT - MBT | Pakollinen |
 | [RT-4](group-task-GT4-spring-spring-2015) | Hyväksytty/Hylätty | - | Robot Framework | Pakollinen |
+| [RT-5](group-taks-rt5-2015) |
 
 
 
