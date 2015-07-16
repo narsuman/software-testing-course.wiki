@@ -13,7 +13,7 @@
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [HT-1](personal-test-case-design-exercise) | 1-5 p | 10.3.2015 Klo 12:00 mennessä | | Pakollinen |
+| [HT-1](personal-test-case-design-exercise) | 1-5 p | - | | Pakollinen |
 | [HT-2](group-task-GT5-spring-spring-2015) | 1-5 p | - | Yksikkötestauskehikko | Pakollinen |
 | [RT-1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | - | Testlink + JIRA  | Pakollinen |
 | [RT-2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | - | CI - Jenkins  | Pakollinen |
