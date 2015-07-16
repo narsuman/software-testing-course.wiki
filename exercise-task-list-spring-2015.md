@@ -7,18 +7,13 @@
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
 1. Lisää tulee myöhemmin....
 
-## Henkilökohtainen tehtävä
-
-| Tehtävä | Arviointi | Milloin | Muuta | Palautettava ? | 
-|:----:|:----:|:----:|:----:|:----:|
-| [Henkilökohtainen tehtävä](personal-test-case-design-exercise) | 1-5 p | 10.3.2015 Klo 12:00 mennessä | | Pakollinen |
- 
 
 
 ## RYHMÄTYÖTEHTÄVÄT:
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
+| [HT-1](personal-test-case-design-exercise) | 1-5 p | 10.3.2015 Klo 12:00 mennessä | | Pakollinen |
 | [RT-1](group-task-GT1-spring-spring-2015) | Hyväksytty/Hylätty | - | Testausjärjestelmä | Pakollinen |
 | [RT-2](group-task-GT2-spring-spring-2015) | Hyväksytty/Hylätty | - | JIRA | Pakollinen |
 | [RT-3](group-task-GT3-spring-spring-2015) | Hyväksytty/Hylätty | - | Järjestelmätestauskierros | Pakollinen |
