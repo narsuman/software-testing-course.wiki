@@ -1,4 +1,4 @@
-### RHT4 – Testausautomaatio Robot Framework
+#Testausautomaatio Robot Framework
 
 Ryhmän jäsenet rakentavat Robot Framework testiympäristön ja luovat ajettavan testidokumentin valitsemaansa kohteeseen. Testien suunnittelu on ryhmän vastuulla.
 
