@@ -3,6 +3,22 @@
 Asenna Testlink 1.9.11 testaushallintatyökalu sovittuun palvelin ympäristöön (Ubuntu 14.04)
 Samaan koneeseen asennetaan myös valinnainen Open Source pohjainen "Bugi Tracker" -työkalu.  Ohjelmistot liitetään yhteen soveltaen tähän Testlinkin "Issue Tracker" -integraatio ominaisuutta. Testlink kantaan luodaan kokoelma pseudo-testitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
 
+Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä. 
+
+  * https://www.atlassian.com/software/jira 
+
+
+![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
+Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
+
+![](https://www.lucidchart.com/publicSegments/view/54e46062-6640-4973-a19e-350e0a00d44e/image.png)
+
+Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
+
+Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallintaa käyttäen apuna JIRA:a 
+
+Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
+
   * JIRA 
   * Bugzilla www.
   * Mantis
@@ -28,11 +44,6 @@ Samaan koneeseen asennetaan myös valinnainen Open Source pohjainen "Bugi Tracke
 
 Arviointi: Hyväksytty / Hylätty
 
-### RTH2 - Vianhallintaprosessi ja vikatietokanta
-
-Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä. 
-
-  * https://www.atlassian.com/software/jira 
 
 
 
@@ -43,16 +54,7 @@ Tutustukaa seuraaviin palveluihin (tarvittaessa kokeilkaa)
   * Zapier
 
 
-![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
-Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
 
-![](https://www.lucidchart.com/publicSegments/view/54e46062-6640-4973-a19e-350e0a00d44e/image.png)
-
-Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
-
-Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallintaa käyttäen apuna JIRA:a 
-
-Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
 
 
 
