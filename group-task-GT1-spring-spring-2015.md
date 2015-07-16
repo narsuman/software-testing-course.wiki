@@ -3,6 +3,7 @@
 Asenna Testlink 1.9.11 testaushallintatyökalu sovittuun palvelin ympäristöön (Ubuntu 14.04)
 Samaan koneeseen asennetaan myös valinnainen Open Source pohjainen "Bugi Tracker" -työkalu.  Ohjelmistot liitetään yhteen soveltaen tähän Testlinkin "Issue Tracker" -integraatio ominaisuutta. Testlink kantaan luodaan kokoelma pseudo-testitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
 
+  * JIRA 
   * Bugzilla www.
   * Mantis
   * Trac
