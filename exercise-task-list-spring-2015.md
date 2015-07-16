@@ -29,7 +29,7 @@ Näitä ei tehdä tänä vuonna...
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [Ryhmätyötehtävä 6](group-task-rt6) | Hyväksytty/Hylätty | Maaliskuu | Järjestelmätestaus | Pakollinen |
-| [Ryhmätyötehtävä 9](group-task-GT9-spring-spring-2015) | Hyväksytty/Hylätty | Huhtikuu | Vaihtoehto 3 |
+| [RT-6](group-task-gt6) | Hyväksytty/Hylätty | Huhtikuu | Vaihtoehto 3 |
 | [RT-7](group-task-rt7) | Hyväksytty/Hylätty | Huhtikuu | Testaushallinta  | Vaihtoehto 1 | 
 | [RT-8](group-task-rt8) | Hyväksytty/Hylätty | Huhtikuu | Videopohjainen testi | Vaihtoehto 2 |
+
