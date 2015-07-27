@@ -4,7 +4,7 @@ Tässä kokoelma materiaalieja, joita voit tutkia kurssin ohessa. Dropbox -jaost
 
 ## Dropbox
 
-[Täältä löytyy kaikki materiaali Dropbox jakona](https://www.dropbox.com/sh/x3066nqiqur14dj/AACAjpAoV_l_6eLYHxDbAjMha?dl=1)
+[Täältä löytyy kaikki materiaali Dropbox jakona](https://www.dropbox.com/sh/x3066nqiqur14dj/AACAjpAoV_l_6eLYHxDbAjMha?dl=0)
 
 
 ## Wikipedia 
@@ -13,7 +13,7 @@ http://en.wikipedia.org/wiki/Software_testing
 
 ## Tenttiin
 
-[Materiaalia Tenttiin](https://www.dropbox.com/home/Teaching/iio12300-k14%20-%20ohjelmistotestaus/Jaettava%20Materiaali/Tenttiin)
+[Materiaalia Tenttiin](https://www.dropbox.com/sh/y3wtoorstkvmiva/AABIjlnNLAfvuP3KbPDwxBwsa?dl=0)
 
 ## Suomenkielistä kirjallisuutta:
 
