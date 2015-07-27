@@ -2,18 +2,12 @@
 
 Tässä kokoelma materiaalieja, joita voit tutkia kurssin ohessa. Dropbox -jaosta löytyvät kaikki tunnilla käydyt esitykset. 
 
-## Dropbox
+| Sijainti | Mitä | Miksi |
+|:--------:|:--------:|:--------:|
+| Dropbox | [Materiaalit](https://www.dropbox.com/sh/x3066nqiqur14dj/AACAjpAoV_l_6eLYHxDbAjMha?dl=0) | - |
+| Wikipedia | http://en.wikipedia.org/wiki/Software_testing | |
+| Tentti materiaali | [Tulee kokeeseen](https://www.dropbox.com/sh/y3wtoorstkvmiva/AABIjlnNLAfvuP3KbPDwxBwsa?dl=0) | |
 
-[Täältä löytyy kaikki materiaali Dropbox jakona](https://www.dropbox.com/sh/x3066nqiqur14dj/AACAjpAoV_l_6eLYHxDbAjMha?dl=0)
-
-
-## Wikipedia 
-
-http://en.wikipedia.org/wiki/Software_testing
-
-## Tenttiin
-
-[Materiaalia Tenttiin](https://www.dropbox.com/sh/y3wtoorstkvmiva/AABIjlnNLAfvuP3KbPDwxBwsa?dl=0)
 
 ## Suomenkielistä kirjallisuutta:
 
