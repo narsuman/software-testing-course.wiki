@@ -1,9 +1,9 @@
 ### Contriboard System Testing  
 
 
-**Date: ___________ **
+**Date: ___________**
 
-**SUT -Versions Client: ________ IO: ______ API:______ Othjer: ________**
+**SUT -Versions Client: ________ IO: ______ API:______ Other: ________**
 
 ###Testers
 
