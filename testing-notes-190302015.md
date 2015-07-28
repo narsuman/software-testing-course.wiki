@@ -1,7 +1,7 @@
-### Group Task 3 - Contriboard System Testing 19.03.2015
+### Contriboard System Testing  
 
 
-## Your Group___________
+## Date: ___________ ### SUT -Version:
 
 Signatures
 
