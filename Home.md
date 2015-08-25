@@ -1,4 +1,4 @@
-Tervetuloa IIO12300 wikiin!
+Tervetuloa testauskurssi(IIO12300) wikiin!
 
 Palataan asiaan syksyllä 2015....
 
