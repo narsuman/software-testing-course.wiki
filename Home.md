@@ -1,8 +1,10 @@
-Tervetuloa testauskurssi(IIO12300) wikiin!
-
-Palataan asiaan syksyllä 2015....
+## JAMK Testauskurssi(IIO12300) wiki
 
 
+### Kurssi alkaa 7.9.2015 Klo 12:15 Luokassa D334
+
+
+### Linkit
 
 | Aihe | muoto |  Kommentti  |
 | ------------- |:-------------:| -----:|
