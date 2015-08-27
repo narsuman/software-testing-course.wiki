@@ -7,7 +7,7 @@
 ### Linkit
 
 | Aihe | Kommentti  | Muuta |
-| ------------- |:-------------:| -----:|
+| ------------- |-------------|-----|
 | [opintojakson intro 2015](https://www.dropbox.com/s/rwhelyxnhefwogk/IIO12300-opintojakson-Intro-2015.pdf?dl=0) |  | TBD |
 | [kysymyksiä&vastauksia](about-questions-and-answers) | Kurssin suorittamiseen liittyviä kysymyksiä | - | 
 | [kurssitilanne 2015](about-testing-course-status-2015) | kurssin tilanne | TBD |
