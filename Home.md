@@ -15,7 +15,7 @@
 | [materiaalit] (course-materials-2015) | materiaaleja, joihin kannattaa tutustua | - |
 | [harjoitukset](exercise-task-list-spring-2015) | kurssin harjoitustehtävät  | - |
 | [ryhmäkohtainen tilanne](current-team-progress-spring-2015) | ryhmäkohtainen status  | - |
-| [kurssilla käytettävät palvelut](about-serivices-in-use) | - |
+| [kurssilla käytettävät palvelut ja työkalut](about-serivices-in-use) | kurssilla käytetyt työvälineet | - |
 | [tenttimateriaali](course-exam-2015) | nämä materiaalit tulevat tenttiin |
 | [arvointiperusteet](about-evaluation-criterias) | - | - |
 
