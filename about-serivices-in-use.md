@@ -27,6 +27,25 @@ Koneet on nimetty seuraavasti.
 | Team5 | ewok5.vm | x.x.x.x |
 | Team6 | ewok6.vm | x.x.x.x |
 
+## Työkalut
+
+### Testlink
+
+http://testlink.org/
+
+### Robot Framework
+
+### fMBT
+
+https://01.org/fmbt
+
+### Jenkins
+
+https://jenkins-ci.org/
+
+### XUnit
+
+https://en.wikipedia.org/wiki/XUnit
 
 
 
