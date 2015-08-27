@@ -6,7 +6,7 @@
 | 14 Sep 2015 | :-1: | [Day 2](about-topics-day-2) | Testing levels, design and Planning  | -| 3h |
 | 21 Sep 2015 | :-1: | [Day 3](about-topics-day-3) | Design, planning and management | HT-1 | 3h |
 | 28 Sep 2015 | :-1: | [Day 4](about-topics-day-4) | Test Execution and error reporting | HT-1, RT-1| 3h |
-| 5 Oct 2015 | :-1: | [Day 5](about-topics-day-5) | Error/Defect/Issue management and reporting | HT-1, RT-1 | 3h |
+| 5 Oct 2015 | :-1: | [Day 5](about-topics-day-5) | Visitor Lecture | HT-1, RT-1 | 3h |
 | 12 Oct 2015 | :-1: | remote week | remote week | HT-1, RT-1 | 3h |
 | 19 Oct 2015 | :-1: | [Day 6](about-topic-day 6) | Error/Defect/Issue management,  Group Work Review | -| 3h |
 | 26 Oct 2015 | :-1: | [Day 7](about-topic-day-7) | Unit Testing & Continuous Integration 1 | HT-2, RT-2 | 3h | 
