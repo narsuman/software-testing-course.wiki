@@ -6,7 +6,7 @@
 
 ### Linkit
 
-| Aihe | Linkkejä |  Kommentti  |
+| Aihe | Kommentti  | Muuta |
 | ------------- |:-------------:| -----:|
 | [opintojakson intro 2015](https://www.dropbox.com/s/rwhelyxnhefwogk/IIO12300-opintojakson-Intro-2015.pdf?dl=0) |  | TBD |
 | [kysymyksiä&vastauksia](about-questions-and-answers)
