@@ -3,6 +3,7 @@
 
 1. [Contriboard as test target](contriboard as test target)
 1. [Testlink Työkaluun tutustuminen](about-test-management-using-testlink-1)
+1. [Erilaiset näkökulmat testikohteeseen](test-target-from-several-perspectives)
 1. [Testauksen hallinta](about-test-management-using-testlink-2)
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
 1. Lisää tulee myöhemmin....
