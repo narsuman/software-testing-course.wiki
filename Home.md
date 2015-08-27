@@ -8,7 +8,7 @@
 
 | linkki | kuvaus  | huomioita |
 | ------------- |-------------|-----|
-| [opintojakson intro 2015](https://www.dropbox.com/s/rwhelyxnhefwogk/IIO12300-opintojakson-Intro-2015.pdf?dl=0) | opintojaksokuvaus | - |
+| [opintojakson intro 2015](https://jamkstudent-my.sharepoint.com/personal/marko_rintamaki_jamk_fi/_layouts/15/guestaccess.aspx?guestaccesstoken=anze%2fwb4j%2bcRDoWH8x0wn7JeG9RsnEWMPoVdMtyY%2bXk%3d&docid=0a53c522b0af44da099ef6baa31c8bf39) | opintojaksokuvaus | - |
 | [kysymyksiä&vastauksia](about-questions-and-answers) | Kurssin suorittamiseen liittyviä kysymyksiä | - | 
 | [kurssitilanne 2015](about-testing-course-status-2015) | kurssin tilanne | - |
 | [aikataulu](course-schedule-spring-2015) | kurssin aikataulut  | - |
