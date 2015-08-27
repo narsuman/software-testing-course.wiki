@@ -1,11 +1,9 @@
 Kurssin arvosanan määrittyminen:
 ================================
 
-Eli Introkalvoista löytyy seuraavaa:
+Arvosana määritetään yleisesti painottuen 60% (koe + henkilökohtaisen tehtävä HT1) ja 40% (arvosanallisten ryhmätehtävien pohjalta RT5).
 
-Arvosana määritetään yleisesti painottuen 60% (koe + henkilökohtaisen tehtävä HT1) ja 40% (ryhmätehtävän pohjalta RT5).
-
-Huom! Koe täytyy läpäistä !!!
+Koe täytyy läpäistä !!!
 
 esim. Koearvosana (3) + HT1 arvosana (4) + harjoitusarvosana (RT5 3p)
 
