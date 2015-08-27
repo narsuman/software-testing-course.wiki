@@ -13,10 +13,9 @@
 | [kurssitilanne 2015](about-testing-course-status-2015) | kurssin tilanne | - |
 | [aikataulu](course-schedule-spring-2015) | kurssin aikataulut  | - |
 | [materiaalit] (course-materials-2015) | materiaaleja, joihin kannattaa tutustua | - |
-| [harjoitukset](exercise-task-list-2015) | kurssin harjoitustehtävät  | - |
+| [harjoitukset](course-exercise-tasks-2015) | kurssin harjoitustehtävät  | - |
 | [ryhmäkohtainen tilanne](current-team-progress-spring-2015) | ryhmäkohtainen status  | - |
 | [kurssilla käytettävät palvelut ja työkalut](about-serivices-in-use) | kurssilla käytetyt työvälineet | - |
 | [tenttimateriaali](course-exam-2015) | nämä materiaalit tulevat tenttiin |
 | [arvointiperusteet](about-evaluation-criterias) | - | - |
-
 
