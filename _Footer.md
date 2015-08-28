@@ -1,2 +1,2 @@
 ***
-Software Testing Course 2015 [Home]
+Software Testing Course 2015 [Back to main page](wiki)
