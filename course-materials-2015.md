@@ -4,7 +4,7 @@ Tässä kokoelma materiaalieja, joita voit tutkia kurssin ohessa. Dropbox -jaost
 
 | Sijainti | Mitä | Miksi |
 |:--------:|:--------:|:--------:|
-| Dropbox | [Kurssimateriaalia](https://www.dropbox.com/sh/x3066nqiqur14dj/AACAjpAoV_l_6eLYHxDbAjMha?dl=0) | Mietippä sitä! |
+| Dropbox | [Kurssimateriaalia](https://drive.google.com/folderview?id=0B-hPgXTXfK9EfnVoNVJlZlFGSXVIeUptVUx0SmNMdHRVYm80VnV2dTNkSHJjaU1wRURkRXM&usp=sharing) | Mietippä sitä! |
 | Tenttimateriaali | [Tulee siis kokeeseen](https://www.dropbox.com/sh/y3wtoorstkvmiva/AABIjlnNLAfvuP3KbPDwxBwsa?dl=0) ja [Wikipedia](http://en.wikipedia.org/wiki/Software_testing) | :+1: |
 
 
