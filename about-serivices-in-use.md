@@ -2,7 +2,7 @@
 
 Kurssin aikana tehtävät testisuunnittelun harjoitukset tehdää hyödyntäen apuna Testlink -työkalua (testlink.org) 
 
-Kurssille varattu palvelin löytyy osoitteesta: [testlink-instanssi](http://st2015.n4sjamk.org/Testlink1911/login.php)
+Kurssille varattu palvelin löytyy osoitteesta: [testlink-instanssi](http://stc2015.n4sjamk.org/testlink/)
 
 Ryhmäkohtaiset Testlink-pääkäyttäjät löytyvät täältä: [Lead Users for Testlink](testlink-course-user-accounts)
 
