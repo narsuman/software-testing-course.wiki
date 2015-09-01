@@ -21,6 +21,7 @@
 | [RT-3](group-task-rt3) | Hyväksytty/Hylätty |  fMBT - MBT | Vaihtoehto 1 |
 | [RT-4](group-task-rt4) | Hyväksytty/Hylätty |  Robot Framework | Pakollinen |
 | [RT-5](group-task-rt5) | Hyväksytty/Hylätty | Esitelmä | Vaihtoehto 2 |
+| [RT-6](group-task-rt6) | Hyväksytty/Hylätty | Github + CircleCi + Heroku | Vaihtoehto 3 |
 
 
 
@@ -33,4 +34,3 @@ Näitä ei tehdä tänä vuonna...
 | [RT-6](group-task-gt6) | Hyväksytty/Hylätty | Huhtikuu | Vaihtoehto 3 |
 | [RT-7](group-task-rt7) | Hyväksytty/Hylätty | Huhtikuu | Testaushallinta  | Vaihtoehto 1 | 
 | [RT-8](group-task-rt8) | Hyväksytty/Hylätty | Huhtikuu | Videopohjainen testi | Vaihtoehto 2 |
-
