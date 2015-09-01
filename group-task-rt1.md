@@ -1,25 +1,41 @@
 ###  Testausjärjestelmän asentaminen ja käyttöönotto
 
-Ryhmä tutustuu Contriboard tuotteen vianhallinta prosessiin ja pyrkii kehittämään eteenpäin nykyistä ketjua soveltaen Attlassian JIRA -työkalua.
+Ryhmä tutustuu Contriboard -palvelun palaute/vianhallintaprosessiin ja pyrkii kehittämään eteenpäin nykyistä ketjua soveltaen Attlassian JIRA -työkalua. Samalla pysytytetään Testlink -työkalu, joka integroidaan JIRA:an. 
+
+Tarvittavat komponentit:
+
+  * Testlink ?
+  * JIRA ?
+  * Ubuntu 14.04 ?
+
+Ratkaistava ongelma:
+
+Tutustukaa allaolevaan kuvaukseen Contriboard -palveluun liittyvästä palaute/vianhallintaketjusta (Error management Process flow). Ohjaaja antaa lisätietoja tarvittaessa. Tutustukaa JIRA -työkaluun ja miettikää miten sen avulla voisi kehittää em. prosessia.
+
+Tarkastelukohteet:
+
+  * Mitä palveluita voidaan poistaa ?
+  * Miten voidaan hoitaa toisin asiakaspalautteen kerääminen
+  * Vikaraportin kohdentaminen oikealle henkilölle
+  * Contriboard -palvelun osa-komponenttien vianhallinta 
+  * Testitulosten ja vikaraporttien kirjaus (integraatio)
+
+Oletuksia:
+
+  * Jokaisella komponentilla on oma vastuullinen kehittäjänsä. 
+  * Asiakasta kiinnostaa milloin vika on korjattu.
+  * Kehitysryhmä soveltaa ketterää kehitystä (Kanban) työn organisoinnissa
+  * Hyväksyntätestausryhmä (Acceptance Testing) on opiskelija joukko, joita hallitaan Testlink -työvälineen avulla.  
 
 
-   * Testlink
-   * JIRA 
+Mitä pitää tehdä?
 
-Mitä tehdään:
-
-Tutustu allaolevaan kuvaukseen nykyisestä palaute/vianhallinta ketjusta. 
-
-
-Ryhmä asentaa Testlink 1.9.13 testaushallintatyökalun sovitulle palvelimelle (Ubuntu 14.04)
-Samaan palvelimeen asennetaan Jira palvelu
-
-Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä. 
+Ryhmä asentaa Testlink 1.9.x testaushallintatyökalun sovitulle palvelimelle (Ubuntu 14.04)
+Samaan palvelimeen asennetaan JIRA. JIRA -työkalun lisenssinä käytetään 1kk evaluaatiolisenssiä. 
 
   * https://www.atlassian.com/software/jira 
 
-Testlink kantaan luodaan kokoelma pseudo-testitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
-
+Testlink kantaan luodaan kokoelma pseudo-hyväksyntätestitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
 
 
 ![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
@@ -29,7 +45,6 @@ Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
 
 Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
 
-Pyrkikää ratkaisemaan (yksinkertaistamaan) vianhallintaa käyttäen apuna JIRA:a 
 
 Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
 
