@@ -1,11 +1,25 @@
 ###  Testausjärjestelmän asentaminen ja käyttöönotto
 
-Asenna Testlink 1.9.11 testaushallintatyökalu sovittuun palvelin ympäristöön (Ubuntu 14.04)
-Samaan koneeseen asennetaan myös valinnainen Open Source pohjainen "Bugi Tracker" -työkalu.  Ohjelmistot liitetään yhteen soveltaen tähän Testlinkin "Issue Tracker" -integraatio ominaisuutta. Testlink kantaan luodaan kokoelma pseudo-testitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
+Ryhmä tutustuu Contriboard tuotteen vianhallinta prosessiin ja pyrkii kehittämään eteenpäin nykyistä ketjua soveltaen Attlassian JIRA -työkalua.
+
+
+   * Testlink
+   * JIRA 
+
+Mitä tehdään:
+
+Tutustu allaolevaan kuvaukseen nykyisestä palaute/vianhallinta ketjusta. 
+
+
+Ryhmä asentaa Testlink 1.9.13 testaushallintatyökalun sovitulle palvelimelle (Ubuntu 14.04)
+Samaan palvelimeen asennetaan Jira palvelu
 
 Ryhmä asentaa Atlassian JIRA -työkalun käyttäen 1kk evaluaatiolisenssiä. 
 
   * https://www.atlassian.com/software/jira 
+
+Testlink kantaan luodaan kokoelma pseudo-testitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
+
 
 
 ![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
