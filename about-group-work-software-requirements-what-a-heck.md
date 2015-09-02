@@ -1,6 +1,12 @@
 Tehtävä:
 
-Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset. Täältä voitte kerrata [
+Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset???
+
+
+![](http://www.bpminstitute.org/sites/default/files//Adams_BPMreqsFig1.jpg)
+
+
+Google on ystäväsi: 
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 
