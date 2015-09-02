@@ -2,10 +2,10 @@
 
 ![](https://openclipart.org/image/400px/svg_to_png/406/johnny-automatic-hare-and-tabor.png)
 
-### Kurssi alkaa 7.9.2015 Klo 12:15 Luokassa D334
+### STATUS: Aloitamme 7.9.2015 Klo 12:15 Luokassa D334
 
 
-### Linkit
+
 
 | linkki | kuvaus  | huomioita |
 | ------------- |-------------|-----|
