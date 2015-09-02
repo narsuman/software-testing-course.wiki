@@ -1,8 +1,8 @@
-Taustaa:
+## Taustaa:
 
 Testisuunnitelman ja testitapausten tuottaminen on testaajan perustaitoja.
 
-Tehtävä:
+## Tehtävä:
 
 Kurssin opiskelija tuottaa henkilökohtaisena harjoituksen testisuunnitelman (Test Plan) käyttäen apuna Testlink työkalua. Testisuunnitelmaan liittyy 15 kpl testitapauksia (Test Cases) joista kymmenen testitapausta liittyy toiminnallisiin testeihin ja viisi kappaletta ei-toiminnallisiin testeihin. 
 Testisuunnitelmaan liitetään yleissuunnitelma (Master Test Plan)
@@ -11,12 +11,12 @@ Testisuunnitelmaan liitetään yleissuunnitelma (Master Test Plan)
   * Testitapaukset (10 + 5)
   * Testi Suunnitelma (Test Plan)
 
-Testauskohde (Test Target):
+## Testauskohde (Test Target):
 
 Testauskohteena käytetään kurssilaisten omaa projektia, jos vain mahdollista. Kaikki testitapaukset ovat osa 
 
 
-Palautettava kokonaisuus:
+## Palautettava kokonaisuus:
 
 Formaatti: Palautus PDF muodossa. Yksi (1) Dokumentti 
 
