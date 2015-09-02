@@ -13,8 +13,10 @@ Testisuunnitelmaan liitetään yleissuunnitelma (Master Test Plan)
 
 ## Testauskohde (Test Target):
 
-Testauskohteena käytetään kurssilaisten omaa projektia, jos vain mahdollista. Kaikki testitapaukset ovat osa 
+  * Ohjelmistoprojektikurssin työ (Ryhmä muodostetaan tarpeen mukaan)
+  * Contriboardin valitut ominaisuudet
 
+Määritetään ryhmäkohtaisesti. 
 
 ## Palautettava kokonaisuus:
 
