@@ -5,9 +5,16 @@
  * Osallistujalista   
  * GitHub -tunnukset 
  * Ryhmäjako 
- * Johdanto peruskäsitteisiin
 
- * Mitä olivat ohjelmiston vaatimukset?
+ * Ryhmätyöskentelyä Contriboardilla: (Mitä tarkoittaa testaus?) 
+ * Kertaus viime keväästä mitä olivat ohjelmiston vaatimukset? 
+   (Requirements)
+
+ 
+
+
+
+
   
  
 
