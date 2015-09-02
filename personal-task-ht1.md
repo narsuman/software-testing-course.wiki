@@ -4,7 +4,7 @@ Testisuunnitelman ja testitapausten tuottaminen on testaajan perustaitoja.
 
 ## Tehtävä:
 
-Kurssin opiskelija tuottaa henkilökohtaisena harjoituksen testisuunnitelman (Test Plan) käyttäen apuna Testlink työkalua. Testisuunnitelmaan liittyy 15 kpl testitapauksia (Test Cases) joista kymmenen testitapausta liittyy toiminnallisiin testeihin ja viisi kappaletta ei-toiminnallisiin testeihin. 
+Kurssin opiskelija tuottaa henkilökohtaisena tehtävänä testisuunnitelman (Test Suite) käyttäen apuna Testlink työkalua. Testisuunnitelmaan liittyy 15 kpl testitapauksia (Test Cases) joista kymmenen testitapausta liittyy toiminnallisiin testeihin ja viisi kappaletta ei-toiminnallisiin testeihin. 
 Testisuunnitelmaan liitetään yleissuunnitelma (Master Test Plan)
 
   * Yleissuunnitelma osuus
