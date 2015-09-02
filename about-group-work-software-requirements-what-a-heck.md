@@ -17,5 +17,11 @@ Miettikää seuraavaksi pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liit
 
 [Linkki alkuperäiseen lähteeseen](https://fi.wikipedia.org/wiki/Steam)
 
-ja kerätkää ne jaetulle [Contriboard laudalle](http://contriboard.n4sjamk.org/boards/55e47370717e1723000b1ec4/access/d9377a4f).
+Palautettava kokonaisuus:
+
+Kerätkää vaatimukset yhteiselle [Contriboard laudalle](http://contriboard.n4sjamk.org/boards/55e47370717e1723000b1ec4/access/d9377a4f).
+
+
+
+Tulokset tarkastellaan päivän lopussa
 
