@@ -29,7 +29,3 @@ Links:
   * http://ohjelmistotestaus.fi/
   * http://prove.fi/
 
-
-![](https://raw.githubusercontent.com/narsuman/software-testing-course/master/all-slides-as-images/Course-topic-support-materials/Slide2.JPG)
-
-![](https://raw.githubusercontent.com/narsuman/software-testing-course/master/all-slides-as-images/Course-topic-support-materials/Slide3.JPG)
