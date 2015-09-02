@@ -11,6 +11,11 @@ Google on ystäväsi:
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 
 
-Miettikää seuraavaksi pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liittyviä toiminnallisia ja ei toiminnallisia vaatimuksia ja kerätkää ne jaetulle [Contriboard laudalle](http://contriboard.n4sjamk.org/boards/55e47370717e1723000b1ec4/access/d9377a4f).
+Miettikää seuraavaksi pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liittyviä toiminnallisia ja ei toiminnallisia vaatimuksia 
 
+![](https://upload.wikimedia.org/wikipedia/fi/e/e6/Steam-FIN.PNG)
+
+[Linkki alkuperäiseen lähteeseen](https://fi.wikipedia.org/wiki/Steam)
+
+ja kerätkää ne jaetulle [Contriboard laudalle](http://contriboard.n4sjamk.org/boards/55e47370717e1723000b1ec4/access/d9377a4f).
 
