@@ -1,4 +1,4 @@
-Taustaa:
+### Taustaa:
 
 Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset??? Kiinnittäkää huomiota erityisesti tunnistamaan toiminnalliset (Functional) ja ei-toiminnalliset (Non Functional) vaatimukset.
 
@@ -9,7 +9,7 @@ Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset??? Kiinnittäk�
 
   * [Wikipedia](https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely)
 
-Tehtävä:
+### Tehtävä:
 
 Miettikää seuraavaksi pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liittyviä toiminnallisia ja ei toiminnallisia vaatimuksia 
 
@@ -17,7 +17,7 @@ Miettikää seuraavaksi pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liit
 
 [Linkki alkuperäiseen lähteeseen](https://fi.wikipedia.org/wiki/Steam)
 
-Palautettava kokonaisuus:
+### Palautettava kokonaisuus:
 
 Kerätkää vaatimukset yhteiselle [Contriboard laudalle](http://contriboard.n4sjamk.org/boards/55e47370717e1723000b1ec4/access/d9377a4f).
 
