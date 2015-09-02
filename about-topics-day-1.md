@@ -6,6 +6,8 @@
  * GitHub -tunnukset 
  * Ryhmäjako 
 
+### Ryhmä työt käyntiin...
+
 1. [Ryhmätyö: "mitä ymmärrät sanalla tarkoittaa testaus?"](about-group-work-what-means-testing)
 1. [Ryhmätyö: Ohjelmiston vaatimukset, mitä hä?](about-group-work-software-requirements-what-a-heck)
  
