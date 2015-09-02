@@ -1,4 +1,4 @@
-Ryhmätyö:
+## Ryhmätyö: "Mitä tarkoittaa ohjelmistotestaus?"
 
 Kirjaudu Contriboardille osoitteessa http://contriboard.n4sjamk.org/boards/55b8fe95717e1723000b15c3/access/f33aa529
 
