@@ -1,6 +1,6 @@
 Taustaa:
 
-Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset??? Erityisesti toiminnalliset (Functional) ja ei-toiminnalliset (Non Functional) vaatimukset.
+Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset??? Kiinnittäkää huomiota erityisesti tunnistamaan toiminnalliset (Functional) ja ei-toiminnalliset (Non Functional) vaatimukset.
 
 
 ![](http://www.bpminstitute.org/sites/default/files//Adams_BPMreqsFig1.jpg)
