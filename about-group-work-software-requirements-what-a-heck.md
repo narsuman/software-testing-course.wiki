@@ -11,7 +11,7 @@ Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset??? Kiinnittäk�
 
 ### Tehtävä:
 
-Miettikää seuraavaksi pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liittyviä toiminnallisia ja ei toiminnallisia vaatimuksia 
+Miettikää yhdessä pelipalvelu Steam:ia ja kirjatkaa ryhmässä siihen liittyviä toiminnallisia ja ei toiminnallisia vaatimuksia 
 
 ![](https://upload.wikimedia.org/wikipedia/fi/e/e6/Steam-FIN.PNG)
 
