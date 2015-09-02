@@ -6,6 +6,9 @@
  * GitHub -tunnukset 
  * Ryhmäjako 
  * Johdanto peruskäsitteisiin
+
+ * Mitä olivat ohjelmiston vaatimukset?
+  
  
 
 ## Aiheesta: 
