@@ -1,6 +1,9 @@
 
 ## TUNTIHARJOITUKSET
 
+
+1. [Ryhmätyö: "mitä ymmärrät sanalla tarkoittaa testaus?"](about-group-work-what-means-testing)
+1. [Ryhmätyö: Ohjelmiston vaatimukset, mitä hä?](about-group-work-software-requirements-what-a-heck)
 1. [Contriboard as test target](contriboard as test target)
 1. [Testlink Työkaluun tutustuminen](about-test-management-using-testlink-1)
 1. [Erilaiset näkökulmat testikohteeseen](test-target-from-several-perspectives)
