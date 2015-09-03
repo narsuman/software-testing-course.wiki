@@ -7,7 +7,8 @@ Muistelkaa ryhm채ss채 mit채 tarkoittivat ohjelmiston vaatimukset??? Kiinnitt채k�
 
 
 
-  * [Wikipedia](https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely)
+  * [Vaatimuksista Wikipediassa](https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely)
+  * [Asiakas/Sidosryhm채n vaatimukset?]()
 
 ### Teht채v채:
 
