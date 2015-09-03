@@ -8,7 +8,8 @@ Muistelkaa ryhmässä mitä tarkoittivat ohjelmiston vaatimukset??? Kiinnittäk�
 
 
   * [Vaatimuksista Wikipediassa](https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely)
-  * [Asiakas/Sidosryhmän vaatimukset?]()
+  * [Sidosryhmä (Stake Holder) vaatimukset](https://en.wikipedia.org/wiki/Stakeholder_(corporate))
+  * [Vaatimusten tunnistaminen](https://en.wikipedia.org/wiki/Requirements_analysis)
 
 ### Tehtävä:
 
@@ -25,4 +26,3 @@ Kerätkää vaatimukset yhteiselle [Contriboard laudalle](http://contriboard.n4s
 
 
 Tulokset tarkastellaan päivän lopussa
-
