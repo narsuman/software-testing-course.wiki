@@ -8,7 +8,7 @@ Opiskelija tuottaa henkilökohtaisena tehtävänä testisuunnitelman (Test Suite
 työkalua. Testisuunnitelmaan liittetään testitapauksia (Test Cases) allaolevan listan mukaisesti. 
 
 
- Testisuunnitelmaan sisältyy yleissuunnitelma osuus (Master Test Plan). 
+ ### Testisuunnitelmaan sisältyy yleissuunnitelma osuus (Master Test Plan). 
   
   * Yleissuunnitelma + testisuunnitelma
   * Testisuunnitelmalla on hierarkia jossa on eroteltu eri testitasot omiin kansioihin (Test Suite)
@@ -16,11 +16,11 @@ työkalua. Testisuunnitelmaan liittetään testitapauksia (Test Cases) allaoleva
   * Testisuunnitelma (Test Plan)
 
 
-(Acceptance Testing) Hyväksyntätestejä:
+### (Acceptance Testing) Hyväksyntätestejä:
 
   * 2 kpl (Use Case) Käyttötapauksiin (Use Case Scenario) pohjautuvaa hyväksyntätestiä
 
-(System Testing) Järjestelmätestejä:
+### (System Testing) Järjestelmätestejä:
 
   * 6 kpl (Functional) toiminnallisia testejä
   * 2 kpl (Non Functional) ei-toiminnallisia testejä 
