@@ -13,7 +13,7 @@
 
 | Tehtävä | Arviointi | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [HT-1](HT1) | 1-5 p |  Testaussuunnitelma | Pakollinen |
+| (HT1) | 1-5 p |  Testaussuunnitelma | Pakollinen |
 | [HT-2](HT2) | 1-5 p |  Yksikkötestauskehikko | Pakollinen |
 | [RT-1](RT1) | Hyväksytty/Hylätty |  Testlink + JIRA  | Pakollinen |
 | [RT-2](RT2) | Hyväksytty/Hylätty |  CI - Jenkins  | Pakollinen |
