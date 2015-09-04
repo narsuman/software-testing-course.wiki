@@ -11,7 +11,7 @@ Agenda:
 
 Harjoitustehtävä: 
 
-[Testitapauksen suunnittelu](about-test-case-desing)
+[Testitapauksen suunnittelu](about-test-case-design)
 
 
 
