@@ -15,6 +15,6 @@
 | 16 Nov 2015 | :-1: | [Day 10](about-topic-day-10) | AATD Robot Framework 1 | HT-2, RT-2 | 3h |
 | 23 Nov 2015 | :-1: | [Day 11](about-topic-day-11) | AATD Robot Framework 2 | - | 3h |
 | 30 Nov 2015 | :-1: | [Day 12](about-topic-day-12) | MBT  3 | HT-1,   | 3h |
-| 7 Dec 2015 | :-1: | [Day 13](about-topic-day-13)  | Exam, Group work review |  | 3h |
-| 14 Dec 2015 | :-1: | [Day 14](about-topic-day-14) | Exam results, Group work review  |  | 3h |
-| 21 Dec 2015 | :-1: | [Day 15](about-topic-day-15) | Retry Exam / Return | HT-2, RT-2 | 3h |
+| 7 Dec 2015 | :-1: | [Day 13](about-topic-day-13)  | Exam, Group work review | - | 3h |
+| 14 Dec 2015 | :-1: | [Day 14](about-topic-day-14) | Exam results, Group work review  | RT-3, RT-5, RT-6 | 3h |
+| 21 Dec 2015 | :-1: | [Day 15](about-topic-day-15) | Retry Exam / Return | - | 3h |
