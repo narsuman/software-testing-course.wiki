@@ -6,11 +6,11 @@ Testisuunnitelman ja testitapausten tuottaminen on testaajan perustaitoja.
 
 Opiskelija tuottaa henkilökohtaisena tehtävänä testisuunnitelman (Test Suite) käyttäen apuna Testlink työkalua. Testisuunnitelmaan liittetään testitapauksia (Test Cases) allaolevan listan mukaisesti. 
 
-(Acceptance Testing) Hyväksyntätestejä:
+###(Acceptance Testing) Hyväksyntätestejä:
 
   * 2 kpl (Use Case) Käyttötapauksiin (Use Case) pohjautuvaa hyväksyntätestiä 
 
-(System Testing) Järjestelmätestejä:
+###(System Testing) Järjestelmätestejä:
 
   * 8 kpl (Functional) toiminnallisia testejä
   * 2 kpl (Non Functional) ei-toiminnallisia testejä 
