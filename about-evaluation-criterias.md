@@ -1,7 +1,7 @@
 Kurssin arvosanan määrittyminen:
 ================================
 
-Arvosana määritetään yleisesti painottuen 50% koe + 50 % (henkilökohtaiset tehtävät HT1 + HT2) .
+Arvosana määritetään yleisesti painottuen 50% koe + 50 % (Henk. koht. tehtävät HT1 + HT2) .
 
   * Ryhmätyöt arvostellaan hyväksytty/hylätty periaatteella (Jokainen osallistuu palautukseen)
   * Kokeesta on päästävä läpi  
