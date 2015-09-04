@@ -8,14 +8,14 @@ Opiskelija tuottaa henkilökohtaisena tehtävänä testaussuunnitelman (Test Sui
 työkalua. Testisuunnitelmaan liittetään testitapauksia (Test Cases) allaolevan listan mukaisesti. 
 
 
-(Master Test Plan) Testauksen yleissuunnitelmaosuus
+Testauksen yleissuunnitelmaosuus (Master Test Plan)
 
 
-(Acceptance Testing) Hyväksyntätestejä:
+Hyväksyntätestejä (Acceptance Testing) 
 
   * 2 kpl (Use Case) Käyttötapauksiin (Use Case Scenario) pohjautuvaa hyväksyntätestiä
 
-(System Testing) Järjestelmätestejä:
+Järjestelmätestejä (System Testing) 
 
   * 6 kpl (Functional) toiminnallisia testejä
   * 2 kpl (Non Functional) ei-toiminnallisia testejä 
@@ -39,7 +39,6 @@ Jokainen opiskelija valitsee oman kohteen. Ohjelmistoprojektiryhmät tuottavat s
 ## Arviointi
 
 Arvosana 1-5
-
 
 
 
