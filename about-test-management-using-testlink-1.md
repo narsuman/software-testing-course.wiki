@@ -2,7 +2,7 @@
 
 Kurssin testlink -palvelin lötyy osoitteesta: 
 
-http://st2015.n4sjamk.org/Testlink1911/
+http://stc2015.n4sjamk.org/testlink
 
 
 Yksi ryhmän jäsenistä saa vastuulleen testlink admin tunnukset. Tehtävänään on luoda tarvittavat tunnukset ryhmälle.
