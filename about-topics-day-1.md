@@ -1,28 +1,15 @@
 ## Agenda:
 
-
  * Johdatus kurssille 
  * Osallistujalista   
  * GitHub -tunnukset 
  * Ryhmäjako 
 
-### Ryhmä työt käyntiin...
+### Ryhmätyöt...
 
 1. [Ryhmätyö: "mitä ymmärrät sanalla tarkoittaa testaus?"](about-group-work-what-means-testing)
 1. [Ryhmätyö: Ohjelmiston vaatimukset, mitä hä?](about-group-work-software-requirements-what-a-heck)
  
-
-
-
-
-  
- 
-
-## Aiheesta: 
-
-
-  * [Päivän valittu](https://www.dropbox.com/sh/jvdz3v24yfgfhjp/AABCBaU7knyhxK_tX2_9BPjWa?dl=0) 
-
 
 ## Testaus Gurujen juttuja
 
