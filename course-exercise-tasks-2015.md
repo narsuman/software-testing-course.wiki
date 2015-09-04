@@ -13,12 +13,12 @@
 
 | Tehtävä | Arviointi | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| (HT1) | 1-5 p |  Testaussuunnitelma | Pakollinen |
+| [HT-1](HT1) | 1-5 p |  Testaussuunnitelma | Pakollinen |
 | [HT-2](HT2) | 1-5 p |  Yksikkötestauskehikko | Pakollinen |
-| [RT-1](RT1) | Hyväksytty/Hylätty |  Testlink + JIRA  | Pakollinen |
-| [RT-2](RT2) | Hyväksytty/Hylätty |  CI - Jenkins  | Pakollinen |
-| [RT-3](RT3) | Hyväksytty/Hylätty |  fMBT - MBT | Vaihtoehto 1 |
-| [RT-4](RT4) | Hyväksytty/Hylätty |  Robot Framework | Pakollinen |
+| [RT-1](RT1) | Hyväksytty/Hylätty | Testlink + JIRA  | Pakollinen |
+| [RT-2](RT2) | Hyväksytty/Hylätty | CI - Jenkins  | Pakollinen |
+| [RT-3](RT3) | Hyväksytty/Hylätty | fMBT - MBT | Vaihtoehto 1 |
+| [RT-4](RT4) | Hyväksytty/Hylätty | Robot Framework | Pakollinen |
 | [RT-5](RT5) | Hyväksytty/Hylätty | Esitelmä | Vaihtoehto 2 |
 | [RT-6](RT6) | Hyväksytty/Hylätty | Github + CircleCi + Heroku | Vaihtoehto 3 |
 
