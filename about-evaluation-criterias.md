@@ -1,13 +1,15 @@
 Kurssin arvosanan määrittyminen:
 ================================
 
-Arvosana määritetään yleisesti painottuen 60% (koe + henkilökohtaisen tehtävä HT1) ja 40% (arvosanallisten ryhmätehtävien pohjalta RT5).
+Arvosana määritetään yleisesti painottuen 50% koe + 50 % (henkilökohtaiset tehtävät HT1 + HT2) .
 
-Koe täytyy läpäistä !!!
+  * Ryhmätyöt ovat pakollisia.
+  * Kokeesta on päästävä läpi  
 
-esim. Koearvosana (3) + HT1 arvosana (4) + harjoitusarvosana (RT5 3p)
+esim. Koearvosana (3) + HT1 arvosana (4) + HT2 arvosana (2)
 
-  * 0.6 X (3.5) + 0.4 X (3) = arvosana 3
+0.5 X (3) + 0.5 ((4+2)/2)
 
+Arvosana = 3 
 
 tv:Narsu
