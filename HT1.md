@@ -18,7 +18,7 @@ Testisuunnitelmaan sisältyy yleissuunnitelma osuus (Master Test Plan).
 
 (Acceptance Testing) Hyväksyntätestejä:
 
-  * 2 kpl (Use Case) Käyttötapauksiin (Use Case) pohjautuvaa hyväksyntätestiä
+  * 2 kpl (Use Case) Käyttötapauksiin (Use Case Scenario) pohjautuvaa hyväksyntätestiä
 
 (System Testing) Järjestelmätestejä:
 
