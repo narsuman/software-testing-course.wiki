@@ -5,8 +5,7 @@ Ryhmä tutustuu erilaisiin testauksen hallinta (Test Management), ja vertailee n
 
 Tutkimuskohteet:
 
-  * Meliora Lab
-  * Quality Center
+https://en.wikipedia.org/wiki/Test_management_tools
 
 
 
