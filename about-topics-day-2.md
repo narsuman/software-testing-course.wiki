@@ -1,5 +1,6 @@
 Agenda:
 
+
  * Testisuunnittelu
  * Testaustasot - Testing Levels
  * Tarkistus & Validointi (Verification & Validation)
@@ -7,6 +8,10 @@ Agenda:
  * Lasilaatikko ?
  * Testitapaus ? 
  * Testauksen hallinta ?
+
+Harjoitustehtävä: 
+
+[Testitapauksen suunnittelu](about-test-case-desing)
 
 
 
