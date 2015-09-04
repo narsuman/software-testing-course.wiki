@@ -12,4 +12,4 @@ Tutkimuskohteet:
 
 Palautettava tuotos:
 
-Powerpoint muotoinen kooste tuloksista ja esitelmä
+Power point muotoinen raportti tutkituista kohteista ja havaituista eroista
