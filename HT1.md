@@ -2,7 +2,7 @@
 
 Testisuunnitelman ja testitapausten tuottaminen on testaajan perustaitoja.
 
-### Tehtävä:
+## Tehtävä:
 
 Opiskelija tuottaa henkilökohtaisena tehtävänä testisuunnitelman (Test Suite) käyttäen apuna Testlink 
 työkalua. Testisuunnitelmaan liittetään testitapauksia (Test Cases) allaolevan listan mukaisesti. 
