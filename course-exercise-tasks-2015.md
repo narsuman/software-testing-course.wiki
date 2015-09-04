@@ -30,6 +30,5 @@ Näitä ei tehdä tänä vuonna...
 
 | Tehtävä | Arviointi | Milloin | Aihe | Palautettava ? | 
 |:----:|:----:|:----:|:----:|:----:|
-| [RT-6](group-task-gt6) | Hyväksytty/Hylätty | Huhtikuu | Vaihtoehto 3 |
 | [RT-7](group-task-rt7) | Hyväksytty/Hylätty | Huhtikuu | Testaushallinta  | Vaihtoehto 1 | 
 | [RT-8](group-task-rt8) | Hyväksytty/Hylätty | Huhtikuu | Videopohjainen testi | Vaihtoehto 2 |
