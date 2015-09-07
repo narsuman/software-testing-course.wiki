@@ -33,7 +33,8 @@ Mitä pitää tehdä?
 Ryhmä asentaa Testlink 1.9.x testaushallintatyökalun sovitulle palvelimelle (Ubuntu 14.04)
 Samaan palvelimeen asennetaan JIRA. JIRA -työkalun lisenssinä käytetään 1kk evaluaatiolisenssiä. 
 
-  * https://www.atlassian.com/software/jira 
+  *  https://www.atlassian.com/software/jira 
+  * https://www.atlassian.com/pt/software/jira/download?b=j 
 
 Testlink kantaan luodaan kokoelma pseudo-hyväksyntätestitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
 
