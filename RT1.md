@@ -4,9 +4,9 @@ Ryhmä tutustuu Contriboard -palvelun palaute/vianhallintaprosessiin ja pyrkii k
 
 Tarvittavat komponentit:
 
-  * Testlink ?
-  * JIRA ?
-  * Ubuntu 14.04 ?
+  * Testlink 1.9.x
+  * JIRA 6.x 
+  * Ubuntu 14.04 server
 
 Ratkaistava ongelma:
 
