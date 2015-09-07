@@ -36,6 +36,10 @@ Jokainen opiskelija valitsee oman kohteen. Ohjelmistoprojektiryhmät tuottavat s
   * Testitapaukset testisuunnitelman (Test Plan) muodossa
   * Kokonaisuus koostettu yhteen (1) dokumenttiin! PDF muodossa
 
+Esimerkki hierarkia:
+
+![](https://drive.google.com/file/d/0B-hPgXTXfK9EaW9wenBGVUJnREk/view?usp=sharing)
+
 ## Arviointi
 
 Arvosana 1-5
