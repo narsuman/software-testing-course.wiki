@@ -38,7 +38,7 @@ Jokainen opiskelija valitsee oman kohteen. Ohjelmistoprojektiryhmät tuottavat s
 
 Esimerkki hierarkia:
 
-![](https://drive.google.com/file/d/0B-hPgXTXfK9EaW9wenBGVUJnREk/view?usp=sharing)
+![](https://lh4.googleusercontent.com/YMDBgZomLoRM6XfPXo17Jqitjpv7sAvNRUUYPWl3YPROZmumSw3dXE36Sb0x3KrlNhOrCNKPsT3bMKA=w1656-h869)
 
 ## Arviointi
 
