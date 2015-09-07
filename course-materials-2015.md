@@ -17,6 +17,7 @@ Tässä kokoelma materiaalieja, joita voit tutkia kurssin ohessa. Dropbox -jaost
 | Material | Format | Comment |
 |:-----------|:------------------|:-------------------| 
 | [Testing Tools](http://en.wikipedia.org/wiki/Category:Software_testing_tools) | web | |
+| [Test Management Tools](https://en.wikipedia.org/wiki/Test_management_tools) | web | |
 
 ## Järjestöt & Yhteisöt
 
