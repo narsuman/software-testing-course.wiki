@@ -26,6 +26,7 @@ Koneet on nimetty seuraavasti.
 | Team4 | ewok4.vm | x.x.x.x |
 | Team5 | ewok5.vm | x.x.x.x |
 | Team6 | ewok6.vm | x.x.x.x |
+| Team7 | ewok7.vm | x.x.x.x |
 
 ## Työkalut
 
