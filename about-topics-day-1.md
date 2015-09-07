@@ -21,6 +21,8 @@ Links:
 
   * [ISTQB](http://www.istqb.org/) 
   * [FISTB](http://www.fistb.fi/)
+  * [ISTQB-testauskäsitteet](http://www.fistb.fi/sites/fistb.ttlry.mearra.com/files/istqb_sanasto.pdf)
+
   * http://www.stickyminds.com/
   * [Testaus OSY](https://www.linkedin.com/groups?gid=1812274&mostPopular=&trk=tyah&trkInfo=tarId%3A1410106737672%2Ctas%3Atestausosy%2Cidx%3A1-1-1)
   * http://ohjelmistotestaus.fi/
