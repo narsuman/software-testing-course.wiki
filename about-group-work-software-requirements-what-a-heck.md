@@ -25,4 +25,4 @@ Kerätkää vaatimukset yhteiselle [Contriboard laudalle](http://contriboard.n4s
 
 
 
-Tulokset tarkastellaan päivän lopussa
+Tulokset tarkastellaan seuraavan tunnin alussa
