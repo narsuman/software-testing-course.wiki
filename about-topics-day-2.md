@@ -11,11 +11,10 @@ Peruskäsitteitä
 
 Testisuunnittelu:
 
- *  [TestitapaustenSuunnittelu](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
 
-
- * Testitapaus ? 
- * Testauksen hallinta ?
+ * [TestitapaustenSuunnittelu](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
+ * [Ajatuksia testitapauksista](https://drive.google.com/file/d/0B-hPgXTXfK9EbnNHODZsczR5NzQ/view)
+ * [Your are not done yet!](http://www.thebraidytester.com/downloads/YouAreNotDoneYet.pdf)
 
 Harjoitustehtävä: 
 
@@ -27,5 +26,5 @@ Harjoitustehtävä:
 
 Links:
 
-  * http://www.thebraidytester.com/downloads/YouAreNotDoneYet.pdf
+
   * https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view
