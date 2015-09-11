@@ -11,7 +11,7 @@ Peruskäsitteitä
 
 Testisuunnittelu:
 
- *  https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view
+ *  [TestitapaustenSuunnittelu](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
 
 
  * Testitapaus ? 
