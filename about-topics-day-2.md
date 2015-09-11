@@ -1,6 +1,11 @@
 Agenda:
 
 
+  * Ryhmät kasaan!
+  * Github sivut näkyviin
+  * 
+
+
 Peruskäsitteitä
 
  * Testisuunnittelu
