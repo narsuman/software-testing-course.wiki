@@ -4,6 +4,7 @@
 
 1. [Ryhmätyö: "mitä ymmärrät sanalla tarkoittaa testaus?"](about-group-work-what-means-testing)
 1. [Ryhmätyö: Ohjelmiston vaatimukset, mitä hä?](about-group-work-software-requirements-what-a-heck)
+1. [Tehtävää: Testitapauksen suunnittelua](about-test-case-design)
 1. [Testlink Työkaluun tutustuminen](about-test-management-using-testlink-1)
 1. [Testauksen hallinta](about-test-management-using-testlink-2)
 1. [Testauksen yleissuunnitelma - Master Test Plan](about-master-test-plan-using-testlink-3)
