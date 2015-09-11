@@ -5,11 +5,11 @@
 #Example 1
 
 
-### Test Case ID
-### Created by
-### Date
-### Test Case Name/Topic
-### Background
+### Test Case ID  : TCID1234
+### Created by: NarsuMan
+### Date : 26.06.2015
+### Test Case Name/Topic: Verify login process during 50 % of service load 
+### Requirement: There should be no slowdown existing in normal service load   
 ### Pre Condition
 ### Test Case Steps
 
