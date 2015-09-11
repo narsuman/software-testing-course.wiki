@@ -3,7 +3,7 @@
 Tutustu alla oleviin materiaaleihin 
 
   * [Cem Kaner: What is a good test case](http://www.kaner.com/pdfs/GoodTest.pdf)
-  * [Matti Vuori: ](https://drive.google.com/file/d/0B-hPgXTXfK9EbnNHODZsczR5NzQ/view)
+  * [Matti Vuori: Ajatuksia testitapauksista ](https://drive.google.com/file/d/0B-hPgXTXfK9EbnNHODZsczR5NzQ/view)
 
 
 Laadi paperille 3 kpl testitapauksia, jossa otat lähtökohdaksi jonkin Kanerin ehdottaman lähestymistavan. 
