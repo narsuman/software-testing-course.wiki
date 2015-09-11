@@ -16,7 +16,7 @@ Peruskäsitteitä
 
 Testisuunnittelu:
 
- * [Maaret Pyhäjärvi, Matti Vuori: Testitapausten Suunnittelusta](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
+ * [Maaret Pyhäjärvi, Matti Vuori: Testitapausten Suunnittelusta](https://drive.google.com/file/d/0B-hPgXTXfK9EdUllRGxVUW92X3c/view)
  * [Matti Vuori, Ajatuksia testitapauksista](https://drive.google.com/file/d/0B-hPgXTXfK9EbnNHODZsczR5NzQ/view)
  * [Michael Hunter's Your are not done yet!](http://www.thebraidytester.com/downloads/YouAreNotDoneYet.pdf)
 
