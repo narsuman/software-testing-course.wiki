@@ -1,11 +1,19 @@
 Agenda:
 
 
+Peruskäsitteitä
+
  * Testisuunnittelu
  * Testaustasot - Testing Levels
  * Tarkistus & Validointi (Verification & Validation)
  * V -malli
  * Lasilaatikko ?
+
+Testisuunnittelu:
+
+ *  https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view
+
+
  * Testitapaus ? 
  * Testauksen hallinta ?
 
@@ -18,5 +26,6 @@ Harjoitustehtävä:
 
 
 Links:
-  * [Course-topic-general-concepts-related-to-testing](https://github.com/narsuman/software-testing-course/blob/master/material/Course-topic-general-concepts-related-to-testing.pdf)
-  * [Päivän valitut](https://www.dropbox.com/sh/iezprtmsz8ci84n/AACM86J0MYGha7U_2tg0oXoOa?dl=0)
+
+  * http://www.thebraidytester.com/downloads/YouAreNotDoneYet.pdf
+  * https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view
