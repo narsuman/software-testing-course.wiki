@@ -17,8 +17,8 @@
 1. Kirjaa aika
 
 
-*Huomioi:* Tarkaista kulunut aika (< 5 sekuntia)
-*Huomioi:* Lokalisaatio ja kellon aika ovat ok?
+  * *Huomioi:* Tarkaista kulunut aika (< 5 sekuntia)
+  * *Huomioi:* Lokalisaatio ja kellon aika ovat ok?
 
   * Test Case End State: 
 
