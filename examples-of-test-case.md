@@ -14,13 +14,18 @@
   * Test Case Steps
 
 1. Step 1
-1. Step 1
-1. Step 1
-1. Step 1
-1. Step 1
-1. Step 1v
-### Test Case End State:
-### Test Case Verdict:
+1. Step 2
+1. Step 3
+1. Step 4
+1. Step 5
+1. Step 6
+
+  * Verify:
+
+  * Test Case End State:
+  * Test Case Verdict/ (Pass/Fail Criteria):
+ 
+
 
 # Example 2
 
