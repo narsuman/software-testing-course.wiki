@@ -1,20 +1,20 @@
 ## Esimerkki perinteisestä testitapauksesta:
 
-
   * Testitapaus ID  : TCID1234
   * Testitapauksen suunnittelija: NarsuMan
   * Date : 26.06.2015
-  * Testitapauksen kuvaus:  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
-  * Lähtökohta: (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun voi kestää normaalisti korkeintaan (5) sekuntia   
+  * Testin kuvaus (Topic):  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
+  * Lähtökohta (Reason) : (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun voi kestää normaalisti korkeintaan (5) sekuntia   
   * Alkutilanne (Pre-state): Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
-  * Testin askeleet (Test Case Steps)
+  * Testin askeleet (Test Steps)
 
 1. Avaa palvelun verkko sivu
 1. Nollaa ajanotto (kello)
 1. Kirjaudu sisään ja paina enter (käynnistä ajanotto)
 1. Odota kunnes palvelun etusivu aukeaa ja näet "Willkommeniah" viestin
 1. Pysäytä kello
-1. Kirjaa aika
+1. Kirjaa kulunut aika
+1. Kirjaudu ulos palvelusta
 
 
   * *Huomioi:* Kirjautumisen aikana näyttö ei välky
@@ -23,9 +23,11 @@
 
 Testin lopputilanne (End-State)
 
-1. Näytöllä pääikkuna ja tervehdys
+1. Kirjatumissivu näkyvissä
 
-  * Test Case Verdict/ (Pass/Fail Criteria):
+
+
+Test Case Verdict/ (Pass/Fail Criteria):
 
 
 PASS Aikaa kului < 5 sekuntia
