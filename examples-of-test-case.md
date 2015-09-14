@@ -41,32 +41,3 @@ FAIL Aika > 5 sekuntia
  
 
 
-
-#Example 1
-
-
-  * Test Case ID  : TCID1234
-  * Created by: NarsuMan
-  * Date : 26.06.2015
-  * Test Case Name/Topic: Verify login process during 50 % of service load 
-  * Requirement: There should be no slowdown existing in normal service load   
-  * Pre Condition
-  * Test Case Steps
-
-1. Step 1
-1. Step 2
-1. Step 3
-1. Step 4
-1. Step 5
-1. Step 6
-
-  * Verify:
-  * Test Case End State:
-  * Test Case Verdict/ (Pass/Fail Criteria):
- 
-
-
-# Example 2
-
-
-
