@@ -29,14 +29,11 @@
 1. *Huomioi:* Tervetuloviesti ilmestyy välittömästi
 
 
-Testin lopputilanne (End-State)
+## Testin lopputilanne (End-State)
 
-1. Kirjatumissivu näkyvissä
-
-
+1. Kirjatumissivu näkyvissä ja uusi käyttäjä voi kirjautua palveluun.
 
 ### Test Case Verdict/ (Pass/Fail Criteria):
-
 
 PASS Aikaa kului < 5 sekuntia
 FAIL Aika > 5 sekuntia
