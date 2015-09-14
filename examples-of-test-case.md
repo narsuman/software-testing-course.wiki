@@ -14,10 +14,11 @@
 1. Kirjaudu sisään ja paina enter (käynnistä ajanotto)
 1. Odota kunnes palvelun etusivu aukeaa ja näet "Willkommeniah" viestin
 1. Pysäytä kello
-1. tarkista ika
+1. Kirjaa aika
 
-  * Huomioi: Tarkaista kulunut aika (< 5 sekuntia)
-  * Huomioi: Lokalisaatio ja kellon aika ovat ok?
+
+*Huomioi:* Tarkaista kulunut aika (< 5 sekuntia)
+*Huomioi:* Lokalisaatio ja kellon aika ovat ok?
 
   * Test Case End State: 
 
