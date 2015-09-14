@@ -3,10 +3,12 @@ Agenda:
 
   * Ryhmät kasaan!
   * Github sivut näkyviin
-  * 
+  * kirjautuminen Slack kanavaan https://iio123000.slack.com/messages/@nikokorhonen/
 
 
 Peruskäsitteitä
+
+KALVOJA.....
 
  * Testisuunnittelu
  * Testaustasot - Testing Levels
