@@ -3,7 +3,7 @@
 | date | done | Topics | Timing | Tasks | time |
 |--------------|:------------|:------------|:------------|:------------| :----- |
 | 7 Sep 2015 | :+1:  | [Day 1](about-topics-day-1) | Course Introduction, Alustava ryhmien muodostus. Ryhmätyötehtäviä: [tehtävä1](about-group-work-what-means-testing) ja [tehtävä 2](about-group-work-software-requirements-what-a-heck)  | -| 3h |
-| 14 Sep 2015 | :-1: | [Day 2](about-topics-day-2) | Ryhmät kasaan!, Testing levels, design and Planning  | -| 3h |
+| 14 Sep 2015 | :+1: | [Day 2](about-topics-day-2) | Ryhmät kasaan!, Testing levels, design and Planning  | -| 3h |
 | 21 Sep 2015 | :-1: | [Day 3](about-topics-day-3) | Design, planning and management | - | 3h |
 | 28 Sep 2015 | :-1: | [Day 4](about-topics-day-4) | Error/Defect/Issue management | - | 3h |
 | 5 Oct 2015 | :-1: | [Day 5](about-topics-day-5) | Visitor Lecture | - | 3h |
