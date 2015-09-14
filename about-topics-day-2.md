@@ -8,7 +8,7 @@ Agenda:
 
 Peruskäsitteitä
 
-KALVOJA.....
+[KALVOJA](https://drive.google.com/file/d/0B-hPgXTXfK9EdUllRGxVUW92X3c/view).....
 
  * Testisuunnittelu
  * Testaustasot - Testing Levels
