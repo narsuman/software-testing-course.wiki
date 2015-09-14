@@ -14,6 +14,7 @@ Laadi Githubin wiki sivulle 3 kpl testitapauksia, jossa otat lähtökohdaksi jon
   * Toiminnallinen
   * Ei-Toiminnallinen (valitse)
   * Riskipohjainen
+  * Bugiin pohjautuvat testi (Regressio-testi?)
 
 Tausta tietoa:
 
