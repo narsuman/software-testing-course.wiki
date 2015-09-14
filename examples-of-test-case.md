@@ -9,12 +9,12 @@
   * Lähtökohta (Reason) : (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun voi kestää normaalisti korkeintaan (5) sekuntia   
   * Alkutilanne (Pre-state): Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
 
-### Testin askeleet (Test Steps)
+### askeleet (Test Steps)
 
-1. Avaa palvelun verkko sivu
+1. Avaa palvelun verkkosivu
 1. Nollaa ajanotto (kello)
-1. Kirjaudu sisään ja paina enter (käynnistä ajanotto)
-1. Odota kunnes palvelun etusivu aukeaa ja näet "Willkommeniah" viestin
+1. Kirjaudu sisään ja paina enter (käynnistä samalla ajanotto)
+1. Odota kunnes palvelun etusivu aukeaa ja näet "Willkommeniah"-viestin
 1. Pysäytä kello
 1. Kirjaa kulunut aika
 1. Kirjaudu ulos palvelusta
