@@ -9,9 +9,9 @@
 
 ### Testin kuvaus(Topic):  Tarkista kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
   * Vaatimus/Syy: (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (5) sekuntia   
-  * Alkutilanne (Pre-state): Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
+  * Alkutilanne (Pre-state): Palvelu saavutettavissa, Kuormitusgeneraattori asetettu 50 %iin. Testaajalla käytössä kello ajanottoa varten. 
 
-### Askeleet (Test Steps)
+### Testiaskeleet (Test Steps)
 
 1. Avaa palvelun verkkosivu
 1. Nollaa ajanotto (kello)
