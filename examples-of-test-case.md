@@ -1,6 +1,8 @@
 ## Esimerkki perinteisestä testitapauksesta:
 
-  * Testitapaus ID  : TCID1234
+
+
+### Testitapaus ID  : TCID1234
   * Testitapauksen suunnittelija: NarsuMan
   * Date : 26.06.2015
   * Testin kuvaus (Topic):  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
@@ -27,7 +29,7 @@ Testin lopputilanne (End-State)
 
 
 
-Test Case Verdict/ (Pass/Fail Criteria):
+### Test Case Verdict/ (Pass/Fail Criteria):
 
 
 PASS Aikaa kului < 5 sekuntia
