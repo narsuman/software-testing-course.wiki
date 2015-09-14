@@ -3,7 +3,7 @@ Agenda:
 
   * Ryhmät kasaan!
   * Github sivut näkyviin
-  * kirjautuminen Slack kanavaan https://iio123000.slack.com/messages/@nikokorhonen/
+  * kirjautuminen Slack kanavaan https://iio123000.slack.com/
 
 
 Peruskäsitteitä
