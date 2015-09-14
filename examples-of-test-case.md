@@ -1,4 +1,4 @@
-##This page contains some examples of test cases:
+## Esimerkki perinteisestä testitapauksesta:
 
 
   * Testitapaus ID  : TCID1234
