@@ -20,8 +20,10 @@
 1. Kirjaudu ulos palvelusta
 
 
-  * *Huomioi:* Kirjautumisen aikana näyttö ei välky
-  * *Huomioi:* Lokalisaatio ja kellon aika ovat ok?
+## Huomioitavaa testin aikana
+
+1. *Huomioi:* Kirjautumisen aikana näyttö ei välky
+1. *Huomioi:* Lokalisaatio ja kellon aika ovat ok?
 
 
 Testin lopputilanne (End-State)
