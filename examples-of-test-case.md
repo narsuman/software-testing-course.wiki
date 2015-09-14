@@ -8,7 +8,8 @@
   * Testin kuvaus (Topic):  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
   * Lähtökohta (Reason) : (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun voi kestää normaalisti korkeintaan (5) sekuntia   
   * Alkutilanne (Pre-state): Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
-  * Testin askeleet (Test Steps)
+
+### Testin askeleet (Test Steps)
 
 1. Avaa palvelun verkko sivu
 1. Nollaa ajanotto (kello)
