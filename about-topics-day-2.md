@@ -24,6 +24,7 @@ Testisuunnittelu:
 
 Harjoitustehtävä: 
 
+[Testisuunnitteluharjoitus 3 casea](about-test-case-design)
 
 
 
