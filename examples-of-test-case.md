@@ -1,6 +1,29 @@
 ##This page contains some examples of test cases:
 
 
+  * Testitapaus ID  : TCID1234
+  * Testitapauksen suunnittelija: NarsuMan
+  * Date : 26.06.2015
+  * Testitapauksen kuvaus:  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
+  * Lähtökohta: (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun voi kestää normaalisti korkeintaan (5) sekuntia   
+  * Alkutilanne: Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
+
+  * Test Case Steps
+
+1. Avaa palvelun verkko sivu
+1. 
+Nollaa ajanotto
+1. 
+1. Step 4
+1. Step 5
+1. Step 6
+
+  * Verify:
+  * Test Case End State:
+  * Test Case Verdict/ (Pass/Fail Criteria):
+ 
+
+
 
 #Example 1
 
