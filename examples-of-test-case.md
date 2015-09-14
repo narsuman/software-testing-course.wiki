@@ -33,7 +33,7 @@
 
 1. Kirjatumissivu näkyvissä ja uusi käyttäjä voi kirjautua palveluun.
 
-### Test Case Verdict/ (Pass/Fail Criteria):
+### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Aikaa kului < 5 sekuntia
 FAIL Aika > 5 sekuntia
