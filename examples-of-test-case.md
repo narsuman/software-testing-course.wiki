@@ -7,8 +7,8 @@
   * Testitapauksen suunnittelija: NarsuMan
   * Date : 26.06.2015
 
-### Testin kuvaus(Topic):  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
-  * Lähtökohta (reason) : (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (5) sekuntia   
+### Testin kuvaus(Topic):  Tarkista kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
+  * Vaatimus/Syy: (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (5) sekuntia   
   * Alkutilanne (Pre-state): Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
 
 ### Askeleet (Test Steps)
