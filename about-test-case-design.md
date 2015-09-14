@@ -6,7 +6,14 @@ Tutustu alla oleviin materiaaleihin
   * [Matti Vuori: Ajatuksia testitapauksista ](https://drive.google.com/file/d/0B-hPgXTXfK9EbnNHODZsczR5NzQ/view)
 
 
-Laadi paperille 3 kpl testitapauksia, jossa otat lähtökohdaksi jonkin Kanerin ehdottaman lähestymistavan. 
+Laadi Githubin wiki sivulle 3 kpl testitapauksia, jossa otat lähtökohdaksi jonkin Kanerin käsittelemän lähestymistavan. Määrittele lähtökohta testille ja kirjoita testi käyttäen perinteistä testitapaus rakennetta (
+
+
+  * Vaatimuspohjainen
+  * Negaatio
+  * Toiminnallinen
+  * Ei-Toiminnallinen (valitse)
+  * Riskipohjainen
 
 Tausta tietoa:
 
