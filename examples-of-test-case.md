@@ -22,7 +22,7 @@
 1. Kirjaudu ulos palvelusta
 
 
-## Huomioitavaa testin aikana
+## Huomioitava testin aikana
 
 1. *Huomioi:* Kirjautumisen aikana näyttö ei välky
 1. *Huomioi:* Lokalisaatio ja kellon aika ovat ok?
