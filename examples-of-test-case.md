@@ -25,7 +25,8 @@
 ## Huomioitava testin aikana
 
 1. *Huomioi:* Kirjautumisen aikana näyttö ei välky
-1. *Huomioi:* Lokalisaatio ja kellon aika ovat ok?
+1. *Huomioi:* Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
+1. *Huomioi:* Tervetuloviesti ilmestyy välittömästi
 
 
 Testin lopputilanne (End-State)
