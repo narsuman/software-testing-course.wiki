@@ -1,4 +1,4 @@
-| Task| Team 1 | Team 2| Team 3| Team 4 | Team 5 | Team 6 | Team 7|
+| Task| [Juuson Enkelit](https://github.com/Juuso-O/Juusonenkelit/wiki/Juuson-Enkelit) | Team 2| Team 3| Team 4 | Team 5 | Team 6 | Team 7|
 |:-------|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | [RHT1](group task GT1 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
 | [RHT2](group task GT2 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
