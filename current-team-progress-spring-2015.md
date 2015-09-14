@@ -1,4 +1,4 @@
-| Task| [Juuson Enkelit](https://github.com/Juuso-O/Juusonenkelit/wiki/Juuson-Enkelit) | [Project Ass](https://github.com/mitaholo/projectass/wiki)| [Infinite Delirium](https://github.com/g8605/IIO12300/wiki/INFINITE-DELIRIUM)| [HHA Testing](https://github.com/mattijarvensivu/HHS-testaus/wiki) | [Koodirotat](https://github.com/KoJootti/Koodirotat/wiki) | Team 6 | Team 7|
+| Task| [Juuson Enkelit](https://github.com/Juuso-O/Juusonenkelit/wiki/Juuson-Enkelit) | [Project Ass](https://github.com/mitaholo/projectass/wiki)| [Infinite Delirium](https://github.com/g8605/IIO12300/wiki/INFINITE-DELIRIUM)| [HHA Testing](https://github.com/mattijarvensivu/HHS-testaus/wiki) | [Koodirotat](https://github.com/KoJootti/Koodirotat/wiki) | [Digital Temple](https://github.com/alppu/Digital-Temple/wiki) | Team 7|
 |:-------|:----|:----|:----|:----|:----|:----|:----|:----|:----|
 | [RHT1](group task GT1 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
 | [RHT2](group task GT2 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
