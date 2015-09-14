@@ -6,8 +6,8 @@
   * Date : 26.06.2015
   * Testitapauksen kuvaus:  Validoi kirjautumiseen kuluva aika palvelun ollessa kuormitettu 50 % 
   * Lähtökohta: (VaatimusREQID10202)- Asiakkaan kirjautumispyyntö palveluun voi kestää normaalisti korkeintaan (5) sekuntia   
-  * Alkutilanne: Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
-  * Test Case Steps
+  * Alkutilanne (Pre-state): Palvelu saavutettavissa, kuormitus säädetty 50 % testaajalla kello ajanottoa varten. 
+  * Testin askeleet (Test Case Steps)
 
 1. Avaa palvelun verkko sivu
 1. Nollaa ajanotto (kello)
@@ -17,10 +17,11 @@
 1. Kirjaa aika
 
 
-  * *Huomioi:* Tarkaista kulunut aika (< 5 sekuntia)
+  * *Huomioi:* Kirjautumisen aikana näyttö ei välky
   * *Huomioi:* Lokalisaatio ja kellon aika ovat ok?
 
-  * Test Case End State: 
+
+Testin lopputilanne (End-State)
 
 1. Näytöllä pääikkuna ja tervehdys
 
