@@ -3,16 +3,13 @@ Agenda:
 
   * Testausuunnittelu jatkuu....  
   * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
-  * Yleistestisuunnitelma (Master Test Plan)
-  * Mitä on testaushallinta, miksi sitä tarvitaan?
- 
-Yleistestisuunnitelma:
-
-  * Tutustu standardiin IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829)
- ja [Matti Vuoren listaan](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf)
+  * Yleistestaussuunnitelma (Master Test Plan)
+  * Tutustutaan IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829), sekä  ja [Matti Vuoren tarkistus listaan](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf)
+  * Testauksenhallinta ? Miksi sitä tarvitaan?
 
 Linkit:
 
+  * [Testlink Youtubessa](https://www.youtube.com/results?search_query=testlink) 
   * [Feature Oriented Testing](https://www.dropbox.com/s/dndvmb4qqjr9e4n/Course-topic-feature-oriented-development.pdf?dl=0)
 
   * Kurssin [testlink-instanssi](http://stc2015.n4sjamk.org/testlink/login.php)
