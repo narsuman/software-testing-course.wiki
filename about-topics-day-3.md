@@ -12,7 +12,7 @@ Linkit:
 
   * [Testlink Youtubessa](https://www.youtube.com/results?search_query=testlink) 
   * Kurssin [testlink-instanssi](http://stc2015.n4sjamk.org/testlink/login.php)
-  * Testlink esimerkkiprojekti : [First Encounter Export](https://www.dropbox.com/s/5muj8ke3rzsifjl/First%20Encounter.testproject-deep.xml?dl=0)
+  * Testlink esimerkkiprojekti : [FreeNest 1.4 -testausuunnitelma + caset](https://dl.dropboxusercontent.com/u/14115930/FreeNest%201.4%20Official.testproject-deep.xml)
 
 
 
