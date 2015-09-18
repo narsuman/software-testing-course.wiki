@@ -1,5 +1,6 @@
 Agenda:
 
+  * Ewok-harjoituskoneiden jakaminen ryhmille...
 
   * Testausuunnittelu jatkuu....  
   * Yleistestaussuunnitelma (Master Test Plan)
