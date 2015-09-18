@@ -2,10 +2,11 @@ Agenda:
 
 
   * Testausuunnittelu jatkuu....  
-  * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
   * Yleistestaussuunnitelma (Master Test Plan)
   * Tutustutaan IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829), sekä  ja [Matti Vuoren tarkistus listaan](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf)
   * Testauksenhallinta ? Miksi sitä tarvitaan?
+
+  * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
 
 Linkit:
 
