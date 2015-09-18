@@ -10,7 +10,7 @@ Agenda:
   * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
 
 Linkit:
-
+  * [Maaret Pyhäjärven materiaali](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
   * [Testlink Youtubessa](https://www.youtube.com/results?search_query=testlink) 
   * Kurssin [testlink-instanssi](http://stc2015.n4sjamk.org/testlink/login.php)
   * Testlink esimerkkiprojekti : [FreeNest 1.4 -testausuunnitelma + caset](https://dl.dropboxusercontent.com/u/14115930/FreeNest%201.4%20Official.testproject-deep.xml)
