@@ -14,7 +14,7 @@ Jokaiselle ryhmälle on varattu labranetissä Ubuntu 14.04 -virtuaalikone, jonka
 Koneet ovat sisäverkossa: ewok1.vm - ewok9.vm ajossa.
 
 Tunnus: administrator
-Salasana: root66
+Salasana: ----
 
 Koneet on nimetty seuraavasti.
 
