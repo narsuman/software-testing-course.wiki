@@ -7,9 +7,11 @@ Käsitteet..
   * Testausuunnittelu jatkuu. [Maaret Pyhäjärven materiaali sivulta 48->](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
   * Testauksenhallinta ? Miksi sitä tarvitaan?
   * Yleistestaussuunnitelma (Master Test Plan)
-  * Tutustutaan IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829), sekä  ja [Matti Vuoren tarkistus listaan](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf)
+  * Tutustutaan IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829), sekä  ja 
   
-  * Contriboard-palvelun [yleistestaussuunnitelma](https://github.com/N4SJAMK/teamboard-meta/wiki/master-test-plan)
+Ryhmäharjoitus:
+
+  * Vertaa [Matti Vuoren tarkistus listaa](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf) Contriboard-palvelun [yleistestaussuunnitelmaa](https://github.com/N4SJAMK/teamboard-meta/wiki/master-test-plan) vasten
 
   * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
 
