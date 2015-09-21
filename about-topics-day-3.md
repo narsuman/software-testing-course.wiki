@@ -1,6 +1,6 @@
 Agenda:
 
-  * Ewok-harjoituskoneiden jakaminen ryhmille...
+  * Ewok-harjoituskoneiden jakaminen ryhmille. [Täältä löytyvät Ewok-palvelimet](about-serivices-in-use)
 
 Käsitteet..
  * Testisuunnitelma  (Test Plan) ? [Narsun materiaalia](https://drive.google.com/file/d/0B-hPgXTXfK9ET0puUFB2amZsNW8/view)
