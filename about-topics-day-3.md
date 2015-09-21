@@ -3,11 +3,11 @@ Agenda:
   * Ewok-harjoituskoneiden jakaminen ryhmille...
 
 Käsitteet..
- * Testisuunnitelma ? https://drive.google.com/file/d/0B-hPgXTXfK9ET0puUFB2amZsNW8/view  
- * Testauksenhallinta ? Miksi sitä tarvitaan?
+ * Testisuunnitelma  (Test Plan) ? [Narsun materiaalia](https://drive.google.com/file/d/0B-hPgXTXfK9ET0puUFB2amZsNW8/view)
+ * Testauksenhallinta (Test Management)? Miksi sitä tarvitaan?
+ * Yleistestaussuunnitelma (Master Test Plan) ? Standardi IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829)
  * Testien suunnittelu jatkuu. [Maaret Pyhäjärven materiaali sivulta 48->](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
- * Yleistestaussuunnitelma (Master Test Plan)
- * Tutustutaan IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829), sekä  ja 
+
   
 Ryhmäharjoitus:
 
