@@ -2,10 +2,14 @@ Agenda:
 
   * Ewok-harjoituskoneiden jakaminen ryhmille...
 
-  * Testausuunnittelu jatkuu....  
+Käsitteet..
+
+  * Testausuunnittelu jatkuu. [Maaret Pyhäjärven materiaali sivulta 48->](https://drive.google.com/file/d/0B-hPgXTXfK9ES0h3Vm90UVQ2Ykk/view)
+  * Testauksenhallinta ? Miksi sitä tarvitaan?
   * Yleistestaussuunnitelma (Master Test Plan)
   * Tutustutaan IEEE 829 (http://en.wikipedia.org/wiki/IEEE_829), sekä  ja [Matti Vuoren tarkistus listaan](http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf)
-  * Testauksenhallinta ? Miksi sitä tarvitaan?
+  
+  
 
   * Perehtyminen [Testlink](http://testlink.org/)-testaushallinnan työkaluun
 
