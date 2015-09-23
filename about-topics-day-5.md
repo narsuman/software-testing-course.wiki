@@ -10,25 +10,22 @@
   * Aloitamme järjestelyillä ~12:15 Tilassa D404-D405
   * Kaikkien kurssilaisten on osallistuttava tapahtumaan (Jollei löydy erityisen hyvää syytä)
 
-### Mitä tapahtuu ?
-=======================
+### Mitä oikeastaan tapahtuu ?
 
 Maaret Pyhäjärvi on tulossa pitämään testaus Mob tapahtuman meillä JAMK:illa 5.10.2015
 
-https://www.linkedin.com/in/maaret
+  * https://www.linkedin.com/in/maaret
+  * http://testausyhdistys.fi/events/jyvaskyla-taydellinen-automaatio-ja-tutkiva-testaus-5-10-2015/
 
-http://testausyhdistys.fi/events/jyvaskyla-taydellinen-automaatio-ja-tutkiva-testaus-5-10-2015/
+Sain tänään tiedon, että em. tapahtumaan on ilmoittautunut jo noin 30 henkilöä eri yrityksistä :)
+Lisäksi tapahtumaan osallistuvat kaikki testauskurssilaiset, eli porukkaa tulee olemaan sessiossa aika joukko..
 
-Sain tänään tietoa, että tapahtumaan on ilmoittautunut jo noin 30 henkilöä eri yrityksistä :)
-Lisäksi tapahtumaan osallistuu ~30 testauskurssilaista, eli porukkaa tulee olemaan sessiossa aika joukko..
-
-Voit tulla tarvittaessa tutustumaan tai ilmoittaudu mukaan!
-
-Tilaksi on varattu tilat D404-405 jotka yhdistetään session ajaksi..
+  * Tilaksi on varattu tilat D404-405 jotka yhdistetään session ajaksi..
+  * Aikataulu: 13:00 -> 16:00 (Opiskelijat auttavat tilan muokkauksessa 12:15 -> )
 
 Mitä tämä käytännössä tarkoittaa:
 
--Maaret ohjaa tiimejä tutkivan testauksen metodilla (Exploratory Testing)
+-Maaret tulee ohjaamaan tiimejä tutkivan testauksen metodilla (Exploratory Testing)
 -N4S@JAMK tiimi tarjoaa testikohteen (Contriboard) ja pyrkii pitämään sitä hengissä testauksen ajan 
 -Yritysvieraat ovat pääsääntöisesti ammattitestaajia ja heitä kiinnostaa millä tavoin muut testaavat tuntematonta kohdetta, joka on tässä tapauksessa Contriboard! 
 -Testauskurssilaiset osallistuvat työpajaan tilanteen mukaan
