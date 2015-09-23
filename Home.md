@@ -2,8 +2,7 @@
 
 ![](https://openclipart.org/image/400px/svg_to_png/406/johnny-automatic-hare-and-tabor.png)
 
-### STATUS: Aloitamme 7.9.2015 Klo 12:15 Luokassa D334
-
+### STATUS: Muistakaa tulla paikalle 5.10.2015 Klo 12:15 Luokkaan D404, jossa on [Testing Mob](about-topics-day-5) työpaja.
 
 
 
