@@ -1,17 +1,41 @@
 # Agenda:
 
-##Testitapauksien katselmointi ?
 
-[Tutustu Matti Vuoren ajatuksiin katselmoinnista](http://www.mattivuori.net/julkaisuluettelo/liitteet/katselmointi_ja_tarkastaminen.pdf)
 
-Ja vastaikkaisia mielipiteitä
-http://www.testthisblog.com/2009/09/test-case-reviews-can-be-harmful.html
+5.10.2015 tunnit poikkeavat normaalista ohjelmasta seuraavasti!
 
-HARJOITUS: Anna aiemmin suunnittelemasi testitapaus (> 2 kpl) katselmoitavaksi toiselle henkilölle. Käyttäkää palautteen antoon tunnilla jaettua tarkistuslistaa. 
+### "Testing Mob"-TYÖPAJA! Kaikki paikalle!
+=============================
 
-Esimerkkejä tarkistuslistoista
+  * Aloitamme järjestelyillä ~12:15 Tilassa D404-D405
+  * Kaikkien kurssilaisten on osallistuttava tapahtumaan (Jollei löydy erityisen hyvää syytä)
 
-  * http://www2.cdc.gov/cdcup/library/hhs_eplc/39%20-%20Test%20Plan/EPLC_Test_Plan_Checklist.pdf
-  * http://www.vietnamesetestingboard.org/zbxe/?document_srl=450067
+### Mitä tapahtuu ?
+=======================
+
+Maaret Pyhäjärvi on tulossa pitämään testaus Mob tapahtuman meillä JAMK:illa 5.10.2015
+
+https://www.linkedin.com/in/maaret
+
+http://testausyhdistys.fi/events/jyvaskyla-taydellinen-automaatio-ja-tutkiva-testaus-5-10-2015/
+
+Sain tänään tietoa, että tapahtumaan on ilmoittautunut jo noin 30 henkilöä eri yrityksistä :)
+Lisäksi tapahtumaan osallistuu ~30 testauskurssilaista, eli porukkaa tulee olemaan sessiossa aika joukko..
+
+Voit tulla tarvittaessa tutustumaan tai ilmoittaudu mukaan!
+
+Tilaksi on varattu tilat D404-405 jotka yhdistetään session ajaksi..
+
+Mitä tämä käytännössä tarkoittaa:
+
+-Maaret ohjaa tiimejä tutkivan testauksen metodilla (Exploratory Testing)
+-N4S@JAMK tiimi tarjoaa testikohteen (Contriboard) ja pyrkii pitämään sitä hengissä testauksen ajan 
+-Yritysvieraat ovat pääsääntöisesti ammattitestaajia ja heitä kiinnostaa millä tavoin muut testaavat tuntematonta kohdetta, joka on tässä tapauksessa Contriboard! 
+-Testauskurssilaiset osallistuvat työpajaan tilanteen mukaan
+-Opiskelijat pääsevät esittelemäään tekemiään testausratkaisuja yrityksille
+
+- Mikä on Contriboard!? http://contriboard.n4sjamk.org/login
+- Contriboard ja testaus ? https://github.com/N4SJAMK/teamboard-meta/wiki/master-test-plan
+
 
 
