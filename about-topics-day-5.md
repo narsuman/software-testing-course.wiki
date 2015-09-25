@@ -9,6 +9,7 @@
 
 Tutustu ennakkoon käsitteeseen: Exploratory Testing!!
 
+[KATSO AINAKIN TÄMÄ VILIMI](https://www.youtube.com/watch?v=I-ItEKt_N_s)
 
   * Aloitamme järjestelyillä ~12:15 Tilassa D404-D405
   * Kaikkien kurssilaisten on osallistuttava tapahtumaan (Jollei löydy erityisen hyvää syytä)
