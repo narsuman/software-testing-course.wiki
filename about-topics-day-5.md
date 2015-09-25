@@ -7,6 +7,9 @@
 ### "Testing Mob"-TYÖPAJA! Kaikki paikalle!
 =============================
 
+Tutustu ennakkoon käsitteeseen: Exploratory Testing!!
+
+
   * Aloitamme järjestelyillä ~12:15 Tilassa D404-D405
   * Kaikkien kurssilaisten on osallistuttava tapahtumaan (Jollei löydy erityisen hyvää syytä)
 
