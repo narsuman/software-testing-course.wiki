@@ -9,7 +9,7 @@ Agenda:
   * Esimerkkejä vianhallinnan prosesseista 
     * [JIRA]  
     * [Bugzilla]
-    * [Mantis](http://www.mantisbt.org/bugs/file_download.php?file_id=2992&type=bug)
+    * [Mantis](https://www.google.fi/search?q=mantis+workflow&espv=2&biw=1920&bih=973&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMInu2Pg5GXyAIVRtcsCh0wQQtX)
   * Vikatietokanta ja sen yleinen käyttö
     * Haku
     * Raportointi
@@ -23,7 +23,6 @@ Agenda:
 
   * [Vian ja palautteiden hallinta QT ekosysteemissä, Lopputyö Mika Holm](https://www.theseus.fi/handle/10024/96188)
   * [Testaus ja vianhallinta FreeNest. Lopputyö Tero Meuronen](https://www.theseus.fi/handle/10024/68637)
-
 
 
 
