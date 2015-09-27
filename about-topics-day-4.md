@@ -21,8 +21,15 @@ Agenda:
     * Raportointi
     * Komponentti/ominaisuuksiin -jako
     * Julkaisut/käännökset (Build)  
-    * 
 
+
+Tutkimuskohteena Mozilla Bugzilla:
+  * https://bugzilla.mozilla.org/ 
+
+
+
+
+Linkkejä:
 
 
   * [Vian ja palautteiden hallinta QT ekosysteemissä, Lopputyö Mika Holm](https://www.theseus.fi/handle/10024/96188)
