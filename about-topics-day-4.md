@@ -1,6 +1,7 @@
 Agenda:
 
 
+  * Testauksen yleissuunnitelma ?
   * Testaus ja vianhallita
   * Mikä on bugi ?
   * Mikä on vikatietokanta ? 
@@ -26,7 +27,7 @@ Agenda:
 Tutkimuskohteena Mozilla Bugzilla:
   * https://bugzilla.mozilla.org/ 
 
-
+  * [Ryhmätyötehtävä 1 alkaa tänään](RT1)
 
 
 Linkkejä:
