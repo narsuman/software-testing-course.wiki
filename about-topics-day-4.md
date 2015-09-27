@@ -4,8 +4,9 @@ Agenda:
   * Testaus ja vianhallita
   * Mikä on bugi ?
   * Mikä on vikatietokanta ? 
-    * Issue/Bug/Problem/Incident/Task Tracker
- 
+    * Issue- Bug - Problem - Incident - Task ??
+    * Hyvä vikaraportti ?
+    * Jäljitettävyys (Traceability) ?
   * Esimerkkejä vianhallinnan prosesseista 
     * [JIRA](https://confluence.atlassian.com/display/JIRA052/Configuring+Workflow)  
     * [Bugzilla](https://www.bugzilla.org/docs/4.0/en/html/lifecycle.html)
