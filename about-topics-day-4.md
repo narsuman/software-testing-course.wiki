@@ -8,7 +8,7 @@ Agenda:
   * Asiakaspalaute ? (Service Desk?)
   * Esimerkkejä vianhallinnan prosesseista 
     * [JIRA]  
-    * [Bugzilla]
+    * [Bugzilla](https://www.bugzilla.org/docs/4.0/en/html/lifecycle.html)
     * [Mantis](https://www.google.fi/search?q=mantis+workflow&espv=2&biw=1920&bih=973&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMInu2Pg5GXyAIVRtcsCh0wQQtX)
   * Vikatietokanta ja sen yleinen käyttö
     * Haku
@@ -23,6 +23,5 @@ Agenda:
 
   * [Vian ja palautteiden hallinta QT ekosysteemissä, Lopputyö Mika Holm](https://www.theseus.fi/handle/10024/96188)
   * [Testaus ja vianhallinta FreeNest. Lopputyö Tero Meuronen](https://www.theseus.fi/handle/10024/68637)
-
 
 
