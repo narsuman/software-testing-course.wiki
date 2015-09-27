@@ -12,9 +12,8 @@ Agenda:
     * [Bugzilla](https://www.bugzilla.org/docs/4.0/en/html/lifecycle.html)
     * [Mantis](https://www.google.fi/search? q=mantis+workflow&espv=2&biw=1920&bih=973&source=lnms&tbm=isch&sa=X&ved=0CAYQ_AUoAWoVChMInu2Pg5GXyAIVRtcsCh0wQQtX)
     * [GitHub](https://guides.github.com/features/issues/)
- * Asiakaspalaute ? (Service Desk?)
- 
- * Vikatietokanta ja sen yleinen käyttö
+  * Asiakaspalaute ? (Service Desk?)
+  * Vikatietokanta ja sen yleinen käyttö
     * Haku
     * Raportointi
     * Linkittäminen
