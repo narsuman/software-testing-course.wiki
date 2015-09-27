@@ -53,15 +53,17 @@ JIRA -työkalun lisenssinä käytetään 1kk evaluaatiolisenssiä.
 ### Nykyinen vianhallintaketju
 
 
+Asiakkaan palaute ja sen siirtäminen github issueksi
 
 ![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
 Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
 
+Issuen kohdistaminen eri komponenteille (Repository)
+
 ![](https://www.lucidchart.com/publicSegments/view/54e46062-6640-4973-a19e-350e0a00d44e/image.png)
 
-Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
+Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Tuotteen koostuessa useista komponenteista ei vianhallintaprosessin pyörittäminen ole yksinkertaista. Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
 
-Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
 
 
 ## Palautettava tulos:
