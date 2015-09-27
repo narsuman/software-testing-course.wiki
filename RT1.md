@@ -10,33 +10,48 @@ Tarvittavat komponentit:
 
 Ratkaistava ongelma:
 
-Tutustukaa allaolevaan kuvaukseen Contriboard -palveluun liittyvästä palaute/vianhallintaketjusta (Error management Process flow). Ohjaaja antaa lisätietoja tarvittaessa. Tutustukaa JIRA -työkaluun ja miettikää miten sen avulla voisi kehittää em. prosessia.
+Tutustukaa allaolevaan kuvaukseen Contriboard -palveluun liittyvästä palaute/vianhallintaketjusta (Error management Process flow). Ohjaaja antaa lisätietoja tarvittaessa. Tutustukaa JIRA -työkaluun ja miettikää miten sen avulla voisi kehittää em. prosessia. Kuvitelkaa, että Contriboard kehityksessä on > 15 henkilöä. Eli vianhallinnalle on todellinen tarve. 
 
-Tarkastelukohteet:
+  * Käyttäjäpalaute
+  * Contriboard -yhteisön tekemät vikaraportit 
+  * Tuotekehitystiimin sisäiset vikaraportit
 
-  * Mitä palveluita voidaan poistaa ?
-  * Miten voidaan hoitaa toisin asiakaspalautteen kerääminen
-  * Vikaraportin kohdentaminen oikealle henkilölle
-  * Contriboard -palvelun osa-komponenttien vianhallinta 
-  * Testitulosten ja vikaraporttien kirjaus (integraatio)
+Tarkastelukohteita, joihin on tehtävän palautuksessa kyettävä vastaamaan:
+
+  * Mitä huomaatte ongelmia huomaatte nykyisessä GitHub -mallissa?
+  * Mitä aiemmin käytettyjä palveluita voidaan poistaa ?
+  * Miten voidaan hoitaa toisin asiakaspalautteen kerääminen (Voidaanko esim. User Voice korvata?)
+  * Miten vianhallinta prosessi muuttuu ? Esim. Contriboard -palvelun osa-komponenttien (api,io,client etc) kohdalla
+  * Miten voimme yksinkertaistaa vianhallintaa käyttäen JIRA:a ?
+  * Jos vikaraportti tulee käyttäjäpalauteen muodossa (User Voice), niin miten vianhallintaa voidaan ohjataan (esim. Kuka päättää mitä korjataa ja kuka korjaa?) Miten tämä tapahtuu) ?
+  * Korjaus "taskin" ohjaus oikeaan komponenttiin?
+  * Koko tuotteen vikatilanne, miten kasataan raportti?
+  * Mikä on vikaantunein komponentti ? 
 
 Oletuksia:
 
   * Jokaisella komponentilla on oma vastuullinen kehittäjänsä. 
-  * Asiakasta kiinnostaa milloin vika on korjattu.
   * Kehitysryhmä soveltaa ketterää kehitystä (Kanban) työn organisoinnissa
   * Hyväksyntätestausryhmä (Acceptance Testing) on opiskelija joukko, joita hallitaan Testlink -työvälineen avulla.  
+  * Yksittäisen vikaraportin (issue) ei tarvitse linkittyä kooditasolle asti! Tavoite on siis ymmärtää miten JIRA voisi soveltaa vianhallinnassa.
 
 
 Mitä pitää tehdä?
 
-Ryhmä asentaa Testlink 1.9.x testaushallintatyökalun sovitulle palvelimelle (Ubuntu 14.04)
-Samaan palvelimeen asennetaan JIRA. JIRA -työkalun lisenssinä käytetään 1kk evaluaatiolisenssiä. 
+Ryhmä asentaa JIRA 6.x vikakannan ja Testlink 1.9.x testaushallintatyökalun ryhmän EWOK-palvelimelle
+JIRA -työkalun lisenssinä käytetään 1kk evaluaatiolisenssiä. 
 
-  *  https://www.atlassian.com/software/jira 
+  * https://www.atlassian.com/software/jira 
   * https://www.atlassian.com/pt/software/jira/download?b=j 
+  * Testlink kantaan tuodaan (Import-toiminto) aiemmin suunnitellut testitapaukset [XML tiedosto löytyy täältä](https://drive.google.com/file/d/0B-hPgXTXfK9ER3NlMFV5aENzaGM/view?usp=sharing). 
+  * Testlink integroidaan JIRAn kanssa käytteän issue tracker integration toimintoa. 
+  * Muista aktivoida JIRAn  "SOAP/API"-rajapinta
+  * Testlink-issue tracker integraatio tarvitsee määrittelytiedoston: [Esimerkki configuraatio]()
 
-Testlink kantaan luodaan kokoelma pseudo-hyväksyntätestitapauksia ( ~50 kpl) käyttäen apuna export/import -toimintoja. 
+
+
+### Nykyinen vianhallintaketju
+
 
 
 ![]( https://www.lucidchart.com/publicSegments/view/54e1eca2-5418-4b3e-a447-03930a009737/image.png)
@@ -46,70 +61,17 @@ Tutkikaa näiden pohjalta miten Contriboard-tuotteen github issuet on hallittu.
 
 Kuten ehkä huomataan github ei taivu helposti laajemman tuotteen vianhallintaan. Kun tuote koostuu useista erillisistä komponenteista ei vianhallinta prosessin pyörittäminen ole yksinkertaista.
 
-
 Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-komponentit](https://github.com/N4SJAMK/teamboard-meta/wiki/about-architecture)
 
-  * JIRA 
-  * Bugzilla www.
-  * Mantis
-  * Trac
 
-## Vaatimukset:
+## Palautettava tulos:
 
-  * Testlink 1.9.x asennettuna
-  * Vikakanta (Bugzilla 4.x, Trac 12.x etc Mantis 1.x) asennettuna
-  * Testlink “Issue Tracker” -integraatio toiminnassa
-  * Käyttäjätunnukset kaikilla ryhmän jäsenillä
-  * Testplan ~50 testitapausta, josta suoritettuna 100 %
-  * 10 kpl vikaraportteja, jotka näkyvät Testlink -raporteissa (
-
-## Aikataulu:
-
-  * Tarkastetaan Helmikuun aikana  
-  * Palautettava tulos:
-  * Ryhmä esittelee toimintaympäristön ja pystyy esittelemään kurssilla tehtyjä 
-  * harjoituksia ympäristön avulla. Esim. testitapauksia ja suunnitelmia. Jokainen ryhmän jäsen kykenee esittelemään tuloksia.
+  * Ryhmä esittelee asennetut ohjelmistot toimivana kokonaisuutena 
+  * Ryhmä kykenee osoittamaan tehdyt muutokset 
 
 ## Palautustilanne: Tuotos tarkistetaan tunnilla
 
 Arviointi: Hyväksytty / Hylätty
-
-
-
-
-Tutustukaa seuraaviin palveluihin (tarvittaessa kokeilkaa)
-
-  * User Voice  
-  * Github Issue Mover 
-  * Zapier
-
-
-
-
-
-
-
-
-
-Kuvitelkaa, että Contriboard kehityksessä on > 15 henkilöä. Eli vianhallinnalle on tarve..
-Määritelkää tämän seurauksena JIRAn varaan vianhallinta prosessi ottaen huomioon seuraavat asiat:
-
-  * Käyttäjäpalaute
-  * Contriboard -yhteisön tekemät vikaraportit 
-  * Tuotekehitystiimin sisäiset vikaraportit
-
-Miettikää ratkaisu ja käykää läpi seuraavat tilanteet:
-
-  * Mitä huomaatte ongelmia huomaatte nykyisessä GitHub -mallissa?
-  * Miten voimme yksinkertaistaa vianhallintaa käyttäen JIRA:a ?
-  * Jos vikaraportti tulee käyttäjäpalauteen muodossa (User Voice), niin miten vianhallintaa voidaan ohjataan (esim. Kuka päättää mitä korjataa ja kuka korjaa?) Miten tämä tapahtuu) ?
-  * Korjaus "taskin" ohjaus oikeaan komponenttiin?
-  * Koko tuotteen vikatilanne, miten kasataan raportti?
-  * Mikä on vikaantunein komponentti ? 
-
-Huomioitavaa
-
-  * Yksittäisen vikaraportin (issue) ei tarvitse linkittyä kooditasolle asti! Tavoite on siis ymmärtää miten JIRA voisi soveltaa vianhallinnassa.
 
 
 ## Palautettava tulos:
