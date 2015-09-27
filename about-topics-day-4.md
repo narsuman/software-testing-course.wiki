@@ -3,8 +3,9 @@ Agenda:
 
   * Testaus ja vianhallita
   * Mikä on bugi ?
-  * Issue/Bug/Task Tracker
+  * Vikatietokanta ? ( Issue/Bug/Problem Tracker )
   * IMS ? (Incident Management System)
+  * Asiakaspalaute kerääminen ? 
   * Vikatietokanta ja sen käyttö
   * Testauksenhallinta ja vikatietokanta
   * Asiakaspalaute ja testaus
@@ -12,6 +13,7 @@ Agenda:
 
 [Erilaisia vikatietokantoja](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
 
+  * [Esimerkki QT ekosysteemistä](https://www.theseus.fi/handle/10024/96188)
 
 
 
