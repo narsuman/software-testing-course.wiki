@@ -9,7 +9,7 @@ Agenda:
   * Esimerkkejä vianhallinnan prosesseista 
     * [JIRA]  
     * [Bugzilla]
-    * [Mantis]
+    * [Mantis](http://www.mantisbt.org/bugs/file_download.php?file_id=2992&type=bug)
   * Vikatietokanta ja sen yleinen käyttö
     * Haku
     * Raportointi
