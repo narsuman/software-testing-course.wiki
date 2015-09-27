@@ -29,3 +29,4 @@ Agenda:
   * [Testaus ja vianhallinta FreeNest. Lopputyö Tero Meuronen](https://www.theseus.fi/handle/10024/68637)
   * Miten tehdä hyvä vikaraportti [Youtube](https://www.youtube.com/results?search_query=how+to+make+a+good+bug+report)
   * [raportointi esimerkki 2](https://musescore.org/en/developers-handbook/how-write-good-bug-report-step-step-instructions)
+  * [esimerkki 3](https://viget.com/extend/tips-for-writing-better-bug-reports)
