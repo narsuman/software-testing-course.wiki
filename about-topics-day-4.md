@@ -6,7 +6,7 @@ Agenda:
   * Mikä on vikatietokanta ? 
     * [Erilaisia vikatietokantoja](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
     * (Issue- Bug - Problem - Incident - Task) ?
-    * Hyvä vikaraportti ? [Ohjeita löytyy](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
+    * Hyvä vikaraportti ? [Esimerkkinä Mozilla](https://developer.mozilla.org/en-US/docs/Mozilla/QA/Bug_writing_guidelines)
     * Jäljitettävyys (Traceability) ?
   * Esimerkkejä vianhallinnan prosesseista 
     * [JIRA](https://confluence.atlassian.com/display/JIRA052/Configuring+Workflow)  
