@@ -66,20 +66,12 @@ Tässä [arkkitehtuuri-kuvaus, josta löytyvät tärkeimmät Contriboard-kompone
 
 ## Palautettava tulos:
 
+  * JIRA instanssi esitellään virtuaalikoneena. JIRAan on luotu Contriboard tuotteelle vianhallinta ratkaisu  
+  * Vikakantaan on syötetty esimerkejä vikaraporteista, joita on siirretty eri komponenttien välillä.  
+  * Uusi vianhallintaprosessi (Workflow) on dokumentoitu kuva muotoon
   * Ryhmä esittelee asennetut ohjelmistot toimivana kokonaisuutena 
   * Ryhmä kykenee osoittamaan tehdyt muutokset 
 
 ## Palautustilanne: Tuotos tarkistetaan tunnilla
 
 Arviointi: Hyväksytty / Hylätty
-
-
-## Palautettava tulos:
-
-JIRA instanssi esitellään virtuaalikoneena. JIRAan on luotu Contriboard tuotteelle vianhallinta ratkaisu, joka ottaa huomioon eri lähteet (ks. yläpuolella)
-Vikakantaan on syötetty esimerkejä vikaraporteista, joita on siirretty eri komponenttien välillä. Vianhallintaprosessi on dokumentoitu kuvan muotoon!
-
-
-Palautustilanne: Tarkistetaan tunnilla/ sähköposti
-
-## Arviointi: Hyväksytty / Hylätty
