@@ -1,6 +1,6 @@
 ###  Testausjärjestelmän asentaminen ja käyttöönotto
 
-Ryhmä tutustuu Contriboard -palvelun palaute/vianhallintaprosessiin ja pyrkii kehittämään eteenpäin nykyistä ketjua soveltaen Attlassian JIRA -työkalua. Samalla pysytytetään Testlink -työkalu, joka integroidaan JIRA:an. 
+Ryhmä tutustuu Contriboard -palvelun GitHub-pohjaiseen palaute/vianhallintaprosessiin ja pyrkii kehittämään eteenpäin nykyistä ratkaisua yksinkertaisemmaksi soveltaen Atlassian JIRA -työkalua. Testaushallinnan tueksi pysytytetään, myös Testlink -työkalu, joka integroidaan JIRAn kanssa käyttäen "Issue Tracker integration"-ominaisuutta. 
 
 Tarvittavat komponentit:
 
