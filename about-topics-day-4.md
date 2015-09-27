@@ -3,13 +3,21 @@ Agenda:
 
   * Testaus ja vianhallita
   * Mikä on bugi ?
-  * Vikatietokanta ? ( Issue/Bug/Problem Tracker )
-  * IMS ? (Incident Management System)
-  * Asiakaspalaute kerääminen ? 
-  * Vikatietokanta ja sen käyttö
-  * Testauksenhallinta ja vikatietokanta
-  * Asiakaspalaute ja testaus
-  * 
+  * Mikä on vikatietokanta ? 
+    * Issue/Bug/Problem/Incident/Task Tracker
+  * Asiakaspalaute ? (Service Desk?)
+  * Esimerkkejä vianhallinnan prosesseista 
+    * [JIRA]  
+    * [Bugzilla]
+    * [Mantis]
+  * Vikatietokanta ja sen yleinen käyttö
+    * Haku
+    * Raportointi
+    * Linkittäminen
+    * Raportointi
+    * Komponentti/ominaisuuksiin -jako
+    * Julkaisut/käännökset (Build)  
+    * 
 
 [Erilaisia vikatietokantoja](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
 
