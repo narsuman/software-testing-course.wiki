@@ -4,7 +4,7 @@ Agenda:
   * Testaus ja vianhallita
   * Mikä on bugi ?
   * Mikä on vikatietokanta ? 
-    * Issue- Bug - Problem - Incident - Task ??
+    * (Issue- Bug - Problem - Incident - Task) ?
     * Hyvä vikaraportti ?
     * Jäljitettävyys (Traceability) ?
   * Esimerkkejä vianhallinnan prosesseista 
