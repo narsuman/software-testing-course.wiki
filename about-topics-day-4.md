@@ -6,7 +6,7 @@ Agenda:
   * Mikä on vikatietokanta ? 
     * [Erilaisia vikatietokantoja](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
     * (Issue- Bug - Problem - Incident - Task) ?
-    * Hyvä vikaraportti ?
+    * Hyvä vikaraportti ? [Ohjeita löytyy](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
     * Jäljitettävyys (Traceability) ?
   * Esimerkkejä vianhallinnan prosesseista 
     * [JIRA](https://confluence.atlassian.com/display/JIRA052/Configuring+Workflow)  
@@ -27,3 +27,4 @@ Agenda:
 
   * [Vian ja palautteiden hallinta QT ekosysteemissä, Lopputyö Mika Holm](https://www.theseus.fi/handle/10024/96188)
   * [Testaus ja vianhallinta FreeNest. Lopputyö Tero Meuronen](https://www.theseus.fi/handle/10024/68637)
+  * Miten tehdä hyvä vikaraportti [Youtube](https://www.youtube.com/results?search_query=how+to+make+a+good+bug+report)
