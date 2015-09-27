@@ -13,7 +13,7 @@ Agenda:
 
 [Erilaisia vikatietokantoja](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
 
-  * [Esimerkki QT ekosysteemistä](https://www.theseus.fi/handle/10024/96188)
+  * [Vian ja palautteiden hallinta QT ekosysteemissä, Lopputyö Mika Holm](https://www.theseus.fi/handle/10024/96188)
 
 
 
