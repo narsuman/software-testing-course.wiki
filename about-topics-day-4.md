@@ -2,7 +2,8 @@ Agenda:
 
 
   * Testauksen yleissuunnitelma ?
-  * Testaus ja vianhallita
+
+  * [Testaus ja vianhallita](https://drive.google.com/file/d/0B-hPgXTXfK9EMlN1MW1yNlpQY2c/view)
   * Mikä on bugi ?
   * Mikä on vikatietokanta ? 
     * [Erilaisia vikatietokantoja](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
