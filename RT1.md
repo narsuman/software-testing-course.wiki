@@ -10,7 +10,7 @@ Tarvittavat komponentit:
 
 Ratkaistava ongelma:
 
-Tutustukaa allaolevaan kuvaukseen Contriboard -palveluun liittyvästä palaute/vianhallintaketjusta (Error management Process flow). Ohjaaja antaa lisätietoja tarvittaessa. Tutustukaa JIRA -työkaluun ja miettikää miten sen avulla voisi kehittää em. prosessia. Kuvitelkaa, että Contriboard kehityksessä on > 15 henkilöä. Eli vianhallinnalle on todellinen tarve. 
+Tutustukaa tehtävän lopussa oleviin kuvauksiin Contriboard -palvelun palaute/vianhallintaketjusta (Feedback & error management process). Ohjaaja antaa lisätietoja tarvittaessa. Tutustukaa JIRA -työkaluun ja miettikää miten sen avulla voisi kehittää em. prosessia. Kuvitelkaa, että Contriboard kehityksessä on > 15 henkilöä. Eli vianhallinnalle on todellinen tarve. 
 
   * Käyttäjäpalaute
   * Contriboard -yhteisön tekemät vikaraportit 
@@ -18,21 +18,20 @@ Tutustukaa allaolevaan kuvaukseen Contriboard -palveluun liittyvästä palaute/v
 
 Tarkastelukohteita, joihin on tehtävän palautuksessa kyettävä vastaamaan:
 
-  * Mitä huomaatte ongelmia huomaatte nykyisessä GitHub -mallissa?
+  * Mitä ongelmia huomaatte nykyisessä GitHub -mallissa?
   * Mitä aiemmin käytettyjä palveluita voidaan poistaa ?
   * Miten voidaan hoitaa toisin asiakaspalautteen kerääminen (Voidaanko esim. User Voice korvata?)
-  * Miten vianhallinta prosessi muuttuu ? Esim. Contriboard -palvelun osa-komponenttien (api,io,client etc) kohdalla
+  * Miten komponentti kohtainen vianhallinta muuttuu ? (Contriboard -palvelu koostuu useammasta palvelukomponentista, kuten api,io,client ja db)
   * Miten voimme yksinkertaistaa vianhallintaa käyttäen JIRA:a ?
-  * Jos vikaraportti tulee käyttäjäpalauteen muodossa (User Voice), niin miten vianhallintaa voidaan ohjataan (esim. Kuka päättää mitä korjataa ja kuka korjaa?) Miten tämä tapahtuu) ?
-  * Korjaus "taskin" ohjaus oikeaan komponenttiin?
-  * Koko tuotteen vikatilanne, miten kasataan raportti?
-  * Mikä on vikaantunein komponentti ? 
+  * Jos vikaraportti tulee käyttäjäpalauteen muodossa (User Voice), niin miten vianhallinnan avuulla ohjataan korjaus oikeaan komponenttiin ? Miten tämä käytännössä onnistuu?
+  * JIRA Agile & Kanban taulun hyödyntäminen ?
+  * Tee JIRAan raportti, jolla voidaan osoittaa helposti vikaantunein komponentti ? 
 
 Oletuksia:
 
   * Jokaisella komponentilla on oma vastuullinen kehittäjänsä. 
   * Kehitysryhmä soveltaa ketterää kehitystä (Kanban) työn organisoinnissa
-  * Hyväksyntätestausryhmä (Acceptance Testing) on opiskelija joukko, joita hallitaan Testlink -työvälineen avulla.  
+  * Hyväksyntätestausryhmä (Acceptance Testing) on opiskelija joukko, jotka käyttävät Testlink -työvälinettä oman työnsä apuna.  
   * Yksittäisen vikaraportin (issue) ei tarvitse linkittyä kooditasolle asti! Tavoite on siis ymmärtää miten JIRA voisi soveltaa vianhallinnassa.
 
 
@@ -44,9 +43,8 @@ JIRA -työkalun lisenssinä käytetään 1kk evaluaatiolisenssiä.
   * https://www.atlassian.com/software/jira 
   * https://www.atlassian.com/pt/software/jira/download?b=j 
   * Testlink kantaan tuodaan (Import-toiminto) aiemmin suunnitellut testitapaukset [XML tiedosto löytyy täältä](https://drive.google.com/file/d/0B-hPgXTXfK9ER3NlMFV5aENzaGM/view?usp=sharing). 
-  * Testlink integroidaan JIRAn kanssa käytteän issue tracker integration toimintoa. 
-  * Muista aktivoida JIRAn  "SOAP/API"-rajapinta
-  * Testlink-issue tracker integraatio tarvitsee määrittelytiedoston: [Esimerkki configuraatio]()
+  * Testlink integroidaan JIRAn kanssa käyttäen TL:n "Issue Tracker Integration"-toimintoa. JIRAan pitää aktivoida tätä ennen "SOAP/API"-integraatiorajapinta
+  * Testlink "Issue Tracker Integration"-ominaisuus tarvitsee XML-muotoisen konfiguraatiotiedoston: [Esimerkki configuraatio löytyy täältä]()
 
 
 
