@@ -2,7 +2,7 @@
 
 ![](https://openclipart.org/image/400px/svg_to_png/406/johnny-automatic-hare-and-tabor.png)
 
-[Testing MOB -päivän tuloksia](https://github.com/N4SJAMK/teamboard-test/wiki/expoloratory-testing-session)
+[HUOMIO! Testing 5. lokakuuta pidetyn MOB -päivän tuloksia löytyy täältä](https://github.com/N4SJAMK/teamboard-test/wiki/expoloratory-testing-session)
 
 
 
