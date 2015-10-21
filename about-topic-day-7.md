@@ -1,6 +1,6 @@
 Testing Automation & Unit testing 
 
-http://yx.fi/7jh [contriboard.n4sjamk.org]
+[Välipalaute!](http://contriboard.n4sjamk.org/boards/5624d9dc717e1723000b5302)
 
 * What is Testing automation
 * What is Unit testing
