@@ -1,13 +1,13 @@
-Taustaa: Yksikkötestejä tehdessä aloitus on usein vaikein vaihe, varsinkin jos niitä lähtee tekemään jälkikäteen. 
+**Taustaa:** Yksikkötestejä tehdessä aloitus on usein vaikein vaihe, varsinkin jos niitä lähtee tekemään jälkikäteen. Parempi kuitenkin myöhään kuin ei milloinkaan :)
 
 
-Tehtävä: Opiskelijat asentavat JUnitin käyttämäänsä kehitysympäristöön (Eclipse tai NetBeans) ja kirjoittavat valitsemaansa ohjelmakikkareeseen yksikkötestejä. Ohjeet: http://www.tutorialspoint.com/junit/junit_plug_with_eclipse.htm
+**Tehtävä:** Opiskelijat asentavat JUnitin käyttämäänsä kehitysympäristöön (Eclipse tai NetBeans) ja kirjoittavat valitsemaansa ohjelmakikkareeseen yksikkötestejä. Ohjeet: http://www.tutorialspoint.com/junit/junit_plug_with_eclipse.htm
 
 
-Palautettava tuotos: Kuvakaappaus ajettujen testien tuloksista esityksessä olevan kuvan tavalla, sekä itse koodit GitHubissa. Tehtäviä tarkistetaan tunnilla ja lopullinen palautus tapahtuu sähköpostilla, mukana kuva liitteenä ja linkki repositorioon.
+**Palautettava tuotos:** Kuvakaappaus ajettujen testien tuloksista esityksessä olevan kuvan tavalla, sekä itse koodit GitHubissa. Tehtäviä tarkistetaan tunnilla ja lopullinen palautus tapahtuu sähköpostilla, mukana kuva liitteenä ja linkki repositorioon.
 
 
-Arvostelu:
+**Arvostelu:**
 
 1 = JUnit asennettu ja ohjeissa tehty testi ajettu.
 
