@@ -3,6 +3,8 @@
 
 **Tehtävä:** Opiskelijat asentavat JUnitin käyttämäänsä kehitysympäristöön (Eclipse tai NetBeans) ja kirjoittavat valitsemaansa ohjelmakikkareeseen yksikkötestejä. Ohjeet: http://www.tutorialspoint.com/junit/junit_plug_with_eclipse.htm
 
+http://oopbook.com/junit-testing/junit-testing-in-netbeans/
+
 
 **Palautettava tuotos:** Kuvakaappaus ajettujen testien tuloksista esityksessä olevan kuvan tavalla, sekä itse koodit GitHubissa. Tehtäviä tarkistetaan tunnilla ja lopullinen palautus tapahtuu sähköpostilla, mukana kuva liitteenä ja linkki repositorioon.
 
