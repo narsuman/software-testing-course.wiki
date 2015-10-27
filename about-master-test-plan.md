@@ -1,11 +1,9 @@
 ## Mikä on testauksen yleissuunnitelma?
 
 
+Pelkkä kokoelma testitapauksia ei välttämättä riitä, vaan tarvitaan myös suunnitelma siitä miten testaus tullaan suorittamaan. (vrt. Projektisuunnitelma)
 
-
-Vastaa kysymyksiin
-
-Kuka/Mitä/Millon/Miten/Missä?
+Tätä suunnitelmaa kutsutaan useilla nimilla, kuten yleistestaussuunnitelma, testauksen pääsunnitelma, master test plan etc. 
 
 Tutki standardia [IEEE 20829-2008](https://www.dropbox.com/s/cuov23w4cfetna5/IEEE%20829-2008.pdf?dl=0) ja rakentaa sitä mukaellen oman versionsa yleissuunnitelmasta (MTP - Master Test Plan). 
 
