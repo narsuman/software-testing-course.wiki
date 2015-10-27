@@ -21,6 +21,8 @@ Palautettava kokonaisuus sisältää seuraavat asiat:
   * 6 kpl (Functional) toiminnallisia testejä
   * 2 kpl (Non Functional) ei-toiminnallisia testejä 
 
+ :+1: TÄRKEÄÄ! On hyvä kaselmoida tekemäsi testit jonkun muun toimesta ennen luovutusta ! ??? :+1: 
+
 
 ## Testauskohde (Test Target):
 
