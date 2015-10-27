@@ -1,4 +1,4 @@
-## Tutustuminen Testlink -työkaluun osa 3.
+## Testauksen yleissuunnitelma mikä se on ?
 
 
 Aiemmilla kerroilla kirjoitettuja testitapauksia ja niistä koostettua testisuunnitelmaa (Test Suite) laajennetaan sisällyttämällä siihen mukaan testauksen yleissuunnitelma.
