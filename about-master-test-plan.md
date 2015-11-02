@@ -7,6 +7,8 @@ Tätä suunnitelmaa kutsutaan useilla nimilla, kuten yleistestaussuunnitelma, te
 
 Tutki standardia [IEEE 20829-2008](https://drive.google.com/file/d/0B-hPgXTXfK9ERmFtbTZ5VzJlX3c/view?usp=sharing) ja kirjoita sitä mukaellen oman testauksen yleissuunnitelmasta (MTP - Master Test Plan). 
 
+[Tässä esimerkkin Contriboard-palvelun MTP:stä](https://github.com/N4SJAMK/teamboard-meta/wiki/master-test-plan)
+ 
 Käytä myös apuna Matti Vuoren tekemää tarkistuslistaa: 
 
 http://www.mattivuori.net/extra/testauksen_paasuunnitelman_tarkistuslista.pdf
