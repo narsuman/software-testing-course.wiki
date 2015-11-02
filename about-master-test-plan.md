@@ -5,7 +5,7 @@ Pelkkä kokoelma testitapauksia ei välttämättä riitä, vaan tarvitaan myös 
 
 Tätä suunnitelmaa kutsutaan useilla nimilla, kuten yleistestaussuunnitelma, testauksen pääsunnitelma tai yleisesti MTP (Master test plan). 
 
-  * Tutki standardia [IEEE 20829-2008](https://drive.google.com/file/d/0B-hPgXTXfK9ERmFtbTZ5VzJlX3c/view?usp=sharing) ja kirjoita sitä mukaellen oman testauksen yleissuunnitelmasta (MTP - Master Test Plan). 
+  * Tutki standardia [IEEE 20829-2008](https://drive.google.com/file/d/0B-hPgXTXfK9ERmFtbTZ5VzJlX3c/view?usp=sharing) ja tutustu (MTP - Master Test Plan) osioon. 
   * [Tässä esimerkkinä Contriboard-palvelun MTP:stä](https://github.com/N4SJAMK/teamboard-meta/wiki/master-test-plan)
   * [Joku muu.. ](http://dicom.nema.org/dicom/geninfo/guidelin/tpmv1l3.htm
 )
