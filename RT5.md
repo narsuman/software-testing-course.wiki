@@ -2,6 +2,7 @@ Taustaa:
 
 Ryhmä tutustuu erilaisiin testauksen hallinta (Test Management), ja vertailee niitä Testlink:iin
 
+Esitelmään valitaan tutustumiskohteeksi kolme (3) kappaletta. 
 
 Tutkimuskohteet:
 
