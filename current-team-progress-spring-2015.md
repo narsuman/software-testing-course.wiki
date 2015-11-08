@@ -6,6 +6,3 @@
 | [RHT4](group task GT4 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
 | [RHT5](group task GT5 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
 | [RHT6](group task GT6 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
-| [RHT7](group task GT7 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
-| [RHT8](group task GT8 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
-| [RHT9](group task GT9 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
