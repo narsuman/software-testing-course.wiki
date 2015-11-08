@@ -4,7 +4,7 @@
 
 
 [Muista tarkistaa ryhmän palautukset!!!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
-[Anna palautetta kurssista!](http://contriboard.n4sjamk.org/boards/5624d9dc717e1723000b5302/access/5f306b4c)
+
 
 | linkki | kuvaus  | huomioita |
 | ------------- |-------------|-----|
