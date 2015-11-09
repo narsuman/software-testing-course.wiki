@@ -1,4 +1,4 @@
-Taustaa:
+## Ryhmätyötehtävä – Github- Circle CI - Heroku -ketjun pystytys
 
 Ryhmä tutustuu erilaisiin testauksen hallinta (Test Management), ja vertailee niitä Testlink:iin
 
@@ -9,7 +9,29 @@ Tutkimuskohteet:
 https://en.wikipedia.org/wiki/Test_management_tools
 
 
+Esitelmän aihe: Testlink ja muut testaushallinnan ratkaisut. 
+
+-Esittely vertailtavista tuotteista.
+-Tärkeimmät ominaisuudet (Näytetään kuvina!)
+-Miten Testlink eroaa valittuista tuotteista?
+-Mitä kyseiset ohjelmistot/palvelut maksavat ?
+
+
+
+
+
+## Vaatimukset:
 
 Palautettava tuotos:
 
-Power point muotoinen raportti tutkituista kohteista ja havaituista eroista
+Power Point esitelmä PDF-muodossa tutkituista kohteista ja havaituista eroista.
+Esitelmä pidetään luokalle viimeistään 7.12.2015 (kokeen jälkeen)
+
+Palautustilanne: Tarkistetaan tunnilla/sähköposti
+
+
+
+
+
+
+
