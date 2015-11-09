@@ -5,4 +5,4 @@
 | [RHT3](https://github.com/narsuman/software-testing-course/wiki/RT3) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
 | [RHT4](https://github.com/narsuman/software-testing-course/wiki/RT4) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
 | [RHT5](https://github.com/narsuman/software-testing-course/wiki/RT5) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
-| [RHT6](group task GT6 spring spring 2015) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
+| [RHT6](https://github.com/narsuman/software-testing-course/wiki/RT6) | :-1: | :-1: | :-1: | :-1: | :-1: | :-1: |
