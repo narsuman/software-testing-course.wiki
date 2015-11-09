@@ -3,9 +3,9 @@
 Ryhmä asentaa CI-kehitysympäristön hyödyntäen nykypäivän sähköisiä tuotekehityspalveluita :) 
 Tavoitteena on tutustua varsin uuteen työkaluketjuun, jossa voidaan ajaa jatkuvan integroinnin prosessia
 
-  * github
-  * CircleCI
-  * Heroku
+  * [Github](http://github.com)
+  * [CircleCI](https://circleci.com/)
+  * [Heroku](https://www.heroku.com/)
 
 Ryhmä luo palveluihin tarvittavat käyttäjätunnukset ja tuottaa tarvittavan esimerkki koodin, jolla  todennetaan ketjun toimivuus. 
 
