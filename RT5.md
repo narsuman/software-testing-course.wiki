@@ -11,14 +11,10 @@ https://en.wikipedia.org/wiki/Test_management_tools
 
 Esitelmän aihe: Testlink ja muut testaushallinnan ratkaisut. 
 
--Esittely vertailtavista tuotteista.
--Tärkeimmät ominaisuudet (Näytetään kuvina!)
--Miten Testlink eroaa valittuista tuotteista?
--Mitä kyseiset ohjelmistot/palvelut maksavat ?
-
-
-
-
+  * Esittely vertailtavista tuotteista.
+  * Tärkeimmät ominaisuudet (Näytetään kuvina!)
+  * Miten Testlink eroaa valittuista tuotteista?
+  * Mitä kyseiset ohjelmistot/palvelut maksavat ?
 
 ## Vaatimukset:
 
