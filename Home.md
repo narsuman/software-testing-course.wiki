@@ -3,7 +3,7 @@
 ![](https://openclipart.org/image/2400px/svg_to_png/231946/1446980456.png)
 
 
-[Muista tarkistaa ryhmän palautukset!!!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
+[Muista tarkistaa ryhmäsi kohdalta palautukset!!!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
 
 
 | linkki | kuvaus  | huomioita |
