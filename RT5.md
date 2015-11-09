@@ -1,4 +1,4 @@
-## Ryhmätyötehtävä – Github- Circle CI - Heroku -ketjun pystytys
+## Ryhmätyötehtävä RT5 - Testaushallinta tuotteiden vertailua 
 
 Ryhmä tutustuu erilaisiin testauksen hallinta (Test Management), ja vertailee niitä Testlink:iin
 
