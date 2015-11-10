@@ -1,9 +1,9 @@
 ## JAMK Testauskurssi(IIO12300) wiki
 
-![](https://openclipart.org/image/2400px/svg_to_png/231946/1446980456.png)
+![](http://img1.wikia.nocookie.net/__cb20140219081356/theflophouse/images/2/29/Sarlacc.jpg)
 
+HT1 & HT2 palautuskansiot löytyvät nyt optimasta!
 
-[Muista tarkistaa ryhmäsi kohdalta palautukset!!!](https://github.com/narsuman/software-testing-course/wiki/current-team-progress-spring-2015)
 
 
 | linkki | kuvaus  | huomioita |
