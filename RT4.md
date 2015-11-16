@@ -13,4 +13,5 @@ Omalle koneelle asennettaessa testit voi ajaa suoraan, työpöydättömälle vir
 ## Palautettava tulos:
 
 Palautustilanne: Tarkistetaan tunnilla/ sähköposti
+
 Arviointi: Hyväksytty / Hylätty
