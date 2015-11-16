@@ -8,8 +8,7 @@ Esimerkki:
 ## Vaatimukset:
 Ryhmä valitsee testikohteekseen haluamansa nettisivun ja jokainen jäsen kirjoittaa testiscenaarion johon sisältyy muutamia testitapauksia. Testidokumenttien on oltava RST -formaatissa ja ajettavissa Robot Frameworkillä. Testien jakaminen ja suunnittelu tapahtuu ryhmän kesken.
 
-## Aikataulu:
-Huhtikuun alku 2015
+Omalle koneelle asennettaessa testit voi ajaa suoraan, työpöydättömälle virtuaalikoneelle asennettaessa vaaditaan vnc4server virtuaaliseksi näytöksi ja VNC Viewer näytön tarkasteluun.
 
 ## Palautettava tulos:
 
