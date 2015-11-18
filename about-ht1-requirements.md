@@ -1,8 +1,7 @@
 # OPETTAJA SÖSSI palautuslaatikon kanssa..
 
-Käykää ryhmissä läpi alla oleva palaute ja tehkää tarvittaessa korjauksia HT1-palautukseenne! Tämä koskee aika monia teistä! Palauttakaa korjattu versio HT1-palautuslaatikoon! HUOM! tuo alkuperäinen palautuskansio ei ole enää käytössä.
-
-Siinä ei voi antaa kommentteja!! MEIKSIN MOKA! TV:Narsu
+Käykää ryhmissä läpi alla oleva palaute ja tehkää tarvittaessa korjauksia HT1-palautukseenne! Tämä koskee aika monia teistä! Palauttakaa korjattu versio HT1-palautuslaatikoon! HUOM! tuo alkuperäinen palautuskansio ei ole enää käytössä. Siinä ei voi antaa kommentteja!! 
+MEIKSIN MOKA! TV:Narsu
 
 
 *Lisäsin esimerkin testisuunnitelmasta PDF-muodossa tämä sivun loppuun. Tutkikaa sitä!*
