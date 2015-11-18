@@ -16,34 +16,33 @@
 
 ###Äkkiseltään helpon kuuloinen testi: 
 
-  * TESTI: Testaa toimiiko palvelu uloskirjatuminen, eli logout?
-  * ASKELEET: Step 1 Paina logout  ->   
-  * KRITEERI: PASS -> jos homma toimii, Muuten FAIL
+  * TESTI: Testaa toimiiko palvelusta uloskirjatuminen, eli logout?
+  * Step 1 Paina "logout"-nappulaa    
+  * Step 2 Tarkista että ruudulla näkyy "Bye Bye"-viesti
+  * KRITEERI: PASS "Bye Bye"-viesti näkyy, Muuten FAIL
 
 ###Tähän voisi lisätä muutaman lisätarkistuksen.... 
 
   * Mitä jos käyttäjä on kirjatunut usealla clientillä ja painaa logout yhdessä niistä ?
-  * Mitä tapahtuu, jos verkkoyhteys katkeaa (tai muodostetaan uudestaan) ennen log out tilannetta
+  * Mitä tapahtuu, jos verkkoyhteys katkeaa (tai muodostetaan uudestaan) ennen logout tilannetta
   * Jos painaa "back" jatkuuko istunto?
 
-### Tuloksena voi olla testi
+### Tuloksena voi olla testit
 
   * TESTI: Testaa toimiiko palvelu uloskirjatuminen, eli logout?
   * Step 1 Paina logout nappulaa
-    
+  * Step 2 Tarkista että ruudulla näkyy "Bye Bye"-viesti    
   * HUOMIOI: Kirjautuminen tapahtunut samaan aikaan useammalla clientillä. Tarkista myös huonon verkon vaihdon jälkeen (WLAN->3G)
 
-  * KRITEERI: PASS -> jos homma toimii, Muuten FAIL
+  * KRITEERI: "Bye Bye"-viesti näkyy -> PASS, Muuten FAIL
 
-### Määritellään myös uusi testi
+### Määritellään lisäksi myös uusi testi
 
   * TESTI: Testaa toimiiko palvelu vielä uloskirjatumisenkin jälkeen
   * Step 1 Paina logout
   * Step 2 Paina Back
   * Step 3 Kokeile avata "kauppanäkymä"
-     
   * HUOMIOI: Tarkasta sama useammalla clientillä
-
   * KRITEERI: PASS -> jos käyttäjä joutuu login ikkunaan, Muuten FAIL
 
 
@@ -51,8 +50,9 @@ Eli miettikää laajemmin mitä testataan!!! ja tehkää tarvittaessa uusia test
 
 Toinen Testiesimerkki:
 
-  * TESTI: "Tarkista löytyvätkö kaupat lähialueelta painamalla etsi lähikauppa hakua"
-  * ASKELEET: Paina karttapohjalla "hae lähikauppa"-nappulaa ja katso, että kaupat löytyvät"
+  * TESTI: "Tarkista löytyvätkö kaupat lähialueelta painamalla "etsi lähikauppa"-nappulaa"
+  Step 1: Avaa kauppakartta
+  Step 1: Paina karttapohjalla näkyvää "hae lähikauppa"-nappulaa ja katso, että kaupat löytyvät"
 
 Voisi olla aiheellista tehdä tarkistuksia esim. seuraavista asioista?
 
