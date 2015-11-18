@@ -2,7 +2,9 @@
 
 ![](http://img1.wikia.nocookie.net/__cb20140219081356/theflophouse/images/2/29/Sarlacc.jpg)
 
-# HUOMIO! HT1 palautuskansio löytyy nyt optimasta!
+# HUOMIO! [HT1-valikatselmointi tuloksia!](about-ht1-requirements)
+
+
 
 
 
