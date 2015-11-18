@@ -1,15 +1,18 @@
 # Huomioita liittyen HT1 palautuksiin!
 
 
--Selkeyttäkää dokumentti!! Turhat roska otsikot pois!
--esim. Testlink-roska pois dokumentin alusta..
--Tee siisti etulehti ja johdatus asiaan 
--Testeissä kannattaa huomioida muitakin asioita, kuin pelkästään perus toiminnallisuus.
--Jos määrittelet toiminnalisen testin, niin kannattaa lisätä siihen rinnalle muutamia hyviä tarkistuskohteita. 
--Tee tarvittaessa erilliset testit, jos näet ne tarpeellisiksi!
+  * Selkeyttäkää dokumentti!! 
+  * Turhat roska otsikot pois!
+  * esim. Testlink-roska pois dokumentin alusta..
+  * Tee siisti etulehti ja lyhyt johdatus aiheeseen (Osa on hoitanut tämän jo hyvin!)
+  * Testeissä kannattaa huomioida muitakin asioita, kuin pelkästään perustoiminnallisuus (ks. alla).
+  * Jos määrittelet toiminnallisen testin, niin kirjaa sen osaksi muitakin hyviä tarkistuskohteita. 
+  * Tee tarvittaessa uusia testejä, jos näet ne tarpeellisiksi!
+  * Koeista toiminnallisuutta työkalun avulla esim. BUG-MAGNET työkalu Chrome  
+  * Kirjaa testiin esim. tarkistuslista, joihin kannattaa kiinnittää huomiota testin aikana
 
 
-###Esim. 
+###Testitapauksen laajentaminen Esim. 
 
 Äkkiseltään helpon kuuloinen testi: 
 
@@ -22,6 +25,26 @@ Tähän voisi lisätä muutaman lisätarkistuksen....
   * Mitä jos käyttäjä on kirjatunut usealla clientillä ja painaa logout yhdessä niistä ?
   * Mitä tapahtuu, jos verkkoyhteys katkeaa (tai muodostetaan uudestaan) ennen log out tilannetta
   * Jos painaa "back" jatkuuko istunto?
+
+Tuloksean voisi olla testi
+
+  * TESTI: Testaa toimiiko palvelu uloskirjatuminen, eli logout?
+  * ASKELEET: Step 1 Paina logout  ->   
+  * HUOMIOI: Tarkasta sama useammalla clientillä, huonon verkon aikana
+
+  * KRITEERI: PASS -> jos homma toimii, Muuten FAIL
+
+Ja tehdään uusi testi
+
+  * TESTI: Testaa toimiiko palvelu vielä uloskirjatumisenkin jälkeen
+  * Step 1 Paina logout
+  * Step 2 Paina Back
+  * Step 3 Kokeile avata "kauppanäkymä"
+     
+  * HUOMIOI: Tarkasta sama useammalla clientillä
+
+  * KRITEERI: PASS -> jos käyttäjä joutuu login ikkunaan, Muuten FAIL
+
 
 Eli miettikää laajemmin mitä testataan!!! ja tehkää tarvittaessa uusia testitapauksia...
 
