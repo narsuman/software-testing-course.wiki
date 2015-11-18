@@ -12,29 +12,30 @@
   * Kirjaa testiin esim. tarkistuslista, joihin kannattaa kiinnittää huomiota testin aikana
 
 
-###Testitapauksen laajentaminen Esim. 
+##Testitapauksen laajentaminen Esim. 
 
-Äkkiseltään helpon kuuloinen testi: 
+###Äkkiseltään helpon kuuloinen testi: 
 
   * TESTI: Testaa toimiiko palvelu uloskirjatuminen, eli logout?
   * ASKELEET: Step 1 Paina logout  ->   
   * KRITEERI: PASS -> jos homma toimii, Muuten FAIL
 
-Tähän voisi lisätä muutaman lisätarkistuksen.... 
+###Tähän voisi lisätä muutaman lisätarkistuksen.... 
 
   * Mitä jos käyttäjä on kirjatunut usealla clientillä ja painaa logout yhdessä niistä ?
   * Mitä tapahtuu, jos verkkoyhteys katkeaa (tai muodostetaan uudestaan) ennen log out tilannetta
   * Jos painaa "back" jatkuuko istunto?
 
-Tuloksean voisi olla testi
+### Tuloksena voi olla testi
 
   * TESTI: Testaa toimiiko palvelu uloskirjatuminen, eli logout?
-  * ASKELEET: Step 1 Paina logout  ->   
-  * HUOMIOI: Tarkasta sama useammalla clientillä, huonon verkon aikana
+  * Step 1 Paina logout nappulaa
+    
+  * HUOMIOI: Kirjautuminen tapahtunut samaan aikaan useammalla clientillä. Tarkista myös huonon verkon vaihdon jälkeen (WLAN->3G)
 
   * KRITEERI: PASS -> jos homma toimii, Muuten FAIL
 
-Ja tehdään uusi testi
+### Määritellään myös uusi testi
 
   * TESTI: Testaa toimiiko palvelu vielä uloskirjatumisenkin jälkeen
   * Step 1 Paina logout
