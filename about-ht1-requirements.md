@@ -2,7 +2,7 @@
 
 Eli voitteko käydä läpi alla olevan palautteen ja tehdä tarvittavat korjaukset! Tämä koskee aika monia teistä!
 Palauttakaa sitten uusi versio HT1-palautuslaatikoon! Eli tuo alkuperäinen palautuskansio ei ole enää käytössä.
-Siinä ei voi antaa kommentteja!! MEIKSIN MOKA!
+Siinä ei voi antaa kommentteja!! MEIKSIN MOKA! TV:Narsu
 
 
 
@@ -13,11 +13,18 @@ Siinä ei voi antaa kommentteja!! MEIKSIN MOKA!
   * Turhat roska otsikot pois!
   * esim. Testlink-roska pois dokumentin alusta..
   * Tee siisti etulehti ja lyhyt johdatus aiheeseen (Osa on hoitanut tämän jo hyvin!)
+
+Testeistä!
+
+  * Tarkistakaa vielä kerran mitä testissänne yritätte tehdä? Osassa testeistä ei ollu oikein selkeää tavoitetta!
+  * Käyttäkää apuna testlinkin "step" kenttiä! Älkää turhaan yrittäkö pistää niitä askelia kuvauskenttään!
   * Testeissä kannattaa huomioida muitakin asioita, kuin pelkästään perustoiminnallisuus (ks. alla).
   * Jos määrittelet toiminnallisen testin, niin kirjaa sen osaksi muitakin hyviä tarkistuskohteita. 
   * Tee tarvittaessa uusia testejä, jos näet ne tarpeellisiksi!
   * Koeista toiminnallisuutta työkalun avulla esim. BUG-MAGNET työkalu Chrome  
   * Kirjaa testiin esim. tarkistuslista, joihin kannattaa kiinnittää huomiota testin aikana
+
+Alla olevassa testisuunnitelmassa on hyviäkin testitapauksia tutkikaa sieltä esimerkkejä!
 
 
 ##Testitapauksen laajentaminen Esim. 
