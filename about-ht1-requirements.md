@@ -10,7 +10,7 @@ Siinä ei voi antaa kommentteja!! MEIKSIN MOKA! TV:Narsu
 
 
   * Selkeyttäkää dokumentti!! 
-  * Turhat roska otsikot pois!
+  * Turhat roskaotsikot pois!
   * esim. Testlink-roska pois dokumentin alusta..
   * Tee siisti etulehti ja lyhyt johdatus aiheeseen (Osa on hoitanut tämän jo hyvin!)
 
