@@ -10,10 +10,12 @@ MEIKSIN MOKA! TV:Narsu
 # Huomioita liittyen HT1 palautuksiin!
 
 
-  * Selkeyttäkää tuottamanne dokumentti! Nyt siinä on aika paljon "saissea" mukana :) 
-  * Turhat roskaotsikot pois!
-  * esim. Testlink-roska pois dokumentin alusta..
+  * Selkeyttäkää tuottaamanne testaussuunnitelmaa! Nyt useissa  on aika paljon epämääräistä "saissea" mukana :) 
+  * Lukekaa tarvittaessa ristiin tekemiänne testitapauksia? Ymmärtääkö kaveri mitä pitää tehdä?
+  * Poistakaa turhat "roska"-otsikot. esim. Testlink-roska dokumentin alussa on turhaa.
+  * Tuotetun sivun voi editoida kuntoon Wordilla. (Testitapaukset voi aina exportoida myöhemmin uudestaan) 
   * Tee siistitty etulehti ja lyhyt johdatus aiheeseen (Osa on hoitanut tämän jo hyvin!)
+  * Koko alkuosan voi kirjoittaa esim. Wordilla ja sitten lisätä loppuun testitapaus kokoelman
 
 Testeistä!
 
