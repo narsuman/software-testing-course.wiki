@@ -5,14 +5,13 @@ Palauttakaa sitten uusi versio HT1-palautuslaatikoon! Eli tuo alkuperäinen pala
 Siinä ei voi antaa kommentteja!! MEIKSIN MOKA! TV:Narsu
 
 
-
 # Huomioita liittyen HT1 palautuksiin!
 
-
-  * Selkeyttäkää dokumentti!! 
+  * Katsokaa esimerkki dokumentti sivun alalaidasta!
+  * Selkeyttäkää tuottamanne dokumentti! Nyt siinä on aika paljon "saissea" mukana :) 
   * Turhat roskaotsikot pois!
   * esim. Testlink-roska pois dokumentin alusta..
-  * Tee siisti etulehti ja lyhyt johdatus aiheeseen (Osa on hoitanut tämän jo hyvin!)
+  * Tee siistitty etulehti ja lyhyt johdatus aiheeseen (Osa on hoitanut tämän jo hyvin!)
 
 Testeistä!
 
@@ -24,7 +23,7 @@ Testeistä!
   * Testissä voidaan käyttää apuvälineitä esim. BUG-MAGNET työkalu Chromelle.   
   * Kirjaa testin osaksi esim. tarkistuslista, joihin kannattaa kiinnittää huomiota testin aikana
 
-Alla olevassa testisuunnitelma esimerkissä on "hyviäkin" -testitapauksia tutkikaa sieltä esimerkkejä!
+Alla olevassa Contriboard-testisuunnitelma esimerkissä on "hyviäkin" -testitapauksia tutkikaa sieltä esimerkkejä!
 
 
 ##Testitapauksen laajentaminen Esim. 
