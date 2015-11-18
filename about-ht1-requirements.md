@@ -1,9 +1,41 @@
 # Huomioita liittyen HT1 palautuksiin!
 
 
-Siivoa Testlink-roska pois dokumentin alusta..
+-Selkeyttäkää dokumentti!! Turhat roska otsikot pois!
+-esim. Testlink-roska pois dokumentin alusta..
+-Tee siisti etulehti ja johdatus asiaan 
+-Testeissä kannattaa huomioida muitakin asioita, kuin pelkästään perus toiminnallisuus.
+-Jos määrittelet toiminnalisen testin, niin kannattaa lisätä siihen rinnalle muutamia hyviä tarkistuskohteita. 
+-Tee tarvittaessa erilliset testit, jos näet ne tarpeellisiksi!
 
-Tee siisti etulehti ja johdatus asiaan :) ks. esimerkki
+
+###Esim. 
+
+Äkkiseltään helpon kuuloinen testi: 
+
+TESTI: Lestaa toimiiko logout?
+ASKELEET: Step 1 Paina logout  ->   tarkista että ok? PASS -> jos homma toimii
+
+  * Tähän voisi lisätä muutaman tarkistuksen, kuten "Mitä jos käyttäjä on kirjatunut usealla clientillä ja painaa logout yhdessä niistä ?"
+  * Mitä tapahtuu, jos verkkoyhteys katkeaa (tai muodostetaan uudestaan) ennen log out tilannetta
+  * Jos painaa "back" jatkuuko istunto?
+
+Toinen Testiesimerkki:
+
+TESTI: "Tarkista löytyvätkö kaupat lähialueelta painamalla etsi lähikauppa hakua"
+ASKELEET: Paina karttapohjalla "hae lähikauppa"-nappulaa ja katso, että kaupat löytyvät"
+
+Voisi olla aiheellista tehdä tarkistuksia esim. seuraavista asioista?
+
+-Mitkä kaupat pitäisi ehkä löytää? Mikä on hyväksytty tulos ?
+-Mitä tapahtuu jos GPS / sijaintitieto ei ole käytössä?
+-Mitä tapahtuu jos GPS kytketään vahingossa pois/päälle haun aikana
+-Mitä tapahtuu jos GPS ei saa sijaintitietoa 
+
+
+
+
+
 
 [TÄSSÄ Contriboard-palvelun yleisuunnitelma + testit yhdessä PDF:ssä](https://drive.google.com/folderview?id=0B-hPgXTXfK9EQXNfQ1NhSTRUcTg&usp=sharing)
 
