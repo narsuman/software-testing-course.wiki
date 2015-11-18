@@ -13,12 +13,14 @@
 
 Äkkiseltään helpon kuuloinen testi: 
 
+> 
 TESTI: Lestaa toimiiko logout?
 ASKELEET: Step 1 Paina logout  ->   tarkista että ok? PASS -> jos homma toimii
 
   * Tähän voisi lisätä muutaman tarkistuksen, kuten "Mitä jos käyttäjä on kirjatunut usealla clientillä ja painaa logout yhdessä niistä ?"
   * Mitä tapahtuu, jos verkkoyhteys katkeaa (tai muodostetaan uudestaan) ennen log out tilannetta
   * Jos painaa "back" jatkuuko istunto?
+> 
 
 Toinen Testiesimerkki:
 
