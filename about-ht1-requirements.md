@@ -1,3 +1,11 @@
+# OPETTAJA SÖSSI!
+
+Eli voitteko käydä läpi alla olevan palautteen ja tehdä tarvittavat korjaukset! Tämä koskee aika monia teistä!
+Palauttakaa sitten uusi versio HT1-palautuslaatikoon! Eli tuo alkuperäinen palautuskansio ei ole enää käytössä.
+Siinä ei voi antaa kommentteja!! MEIKSIN MOKA!
+
+
+
 # Huomioita liittyen HT1 palautuksiin!
 
 
