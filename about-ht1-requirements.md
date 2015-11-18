@@ -1,13 +1,16 @@
-# OPETTAJA SÖSSI!
+# OPETTAJA SÖSSI palautuslaatikon kanssa..
 
-Eli voitteko käydä läpi alla olevan palautteen ja tehdä tarvittavat korjaukset! Tämä koskee aika monia teistä!
-Palauttakaa sitten uusi versio HT1-palautuslaatikoon! Eli tuo alkuperäinen palautuskansio ei ole enää käytössä.
+Käykää ryhmissä läpi alla oleva palaute ja tehkää tarvittaessa korjauksia HT1-palautukseenne! Tämä koskee aika monia teistä! Palauttakaa korjattu versio HT1-palautuslaatikoon! HUOM! tuo alkuperäinen palautuskansio ei ole enää käytössä.
+
 Siinä ei voi antaa kommentteja!! MEIKSIN MOKA! TV:Narsu
+
+
+*Lisäsin esimerkin testisuunnitelmasta PDF-muodossa tämä sivun loppuun. Tutkikaa sitä!*
 
 
 # Huomioita liittyen HT1 palautuksiin!
 
-  * Katsokaa esimerkki dokumentti sivun alalaidasta!
+
   * Selkeyttäkää tuottamanne dokumentti! Nyt siinä on aika paljon "saissea" mukana :) 
   * Turhat roskaotsikot pois!
   * esim. Testlink-roska pois dokumentin alusta..
