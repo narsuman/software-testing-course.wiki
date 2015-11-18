@@ -19,12 +19,12 @@ Testeistä!
   * Tarkistakaa vielä kerran mitä testissänne yritätte tehdä? Osassa testeistä ei ollu oikein selkeää tavoitetta!
   * Käyttäkää apuna testlinkin "step" kenttiä! Älkää turhaan yrittäkö pistää niitä askelia kuvauskenttään!
   * Testeissä kannattaa huomioida muitakin asioita, kuin pelkästään perustoiminnallisuus (ks. alla).
-  * Jos määrittelet toiminnallisen testin, niin kirjaa sen osaksi muitakin hyviä tarkistuskohteita. 
-  * Tee tarvittaessa uusia testejä, jos näet ne tarpeellisiksi!
-  * Koeista toiminnallisuutta työkalun avulla esim. BUG-MAGNET työkalu Chrome  
-  * Kirjaa testiin esim. tarkistuslista, joihin kannattaa kiinnittää huomiota testin aikana
+  * Jos määrittelet toiminnallisen testin, niin kirjaa sen osaksi hyviä tarkistuskohteita. 
+  * Tee aina tarvittaessa uusia testejä!
+  * Testissä voidaan käyttää apuvälineitä esim. BUG-MAGNET työkalu Chromelle.   
+  * Kirjaa testin osaksi esim. tarkistuslista, joihin kannattaa kiinnittää huomiota testin aikana
 
-Alla olevassa testisuunnitelmassa on hyviäkin testitapauksia tutkikaa sieltä esimerkkejä!
+Alla olevassa testisuunnitelma esimerkissä on "hyviäkin" -testitapauksia tutkikaa sieltä esimerkkejä!
 
 
 ##Testitapauksen laajentaminen Esim. 
