@@ -63,13 +63,13 @@ Alla olevassa testisuunnitelma esimerkissä on "hyviäkin" -testitapauksia tutki
 
 Eli miettikää laajemmin mitä testataan!!! ja tehkää tarvittaessa uusia testitapauksia...
 
-Toinen Testiesimerkki:
+### Toinen Testiesimerkki:
 
   * TESTI: "Tarkista löytyvätkö kaupat lähialueelta painamalla "etsi lähikauppa"-nappulaa"
   Step 1: Avaa kauppakartta
   Step 1: Paina karttapohjalla näkyvää "hae lähikauppa"-nappulaa ja katso, että kaupat löytyvät"
 
-Voisi olla aiheellista tehdä tarkistuksia esim. seuraavista asioista?
+### Voisi olla aiheellista tehdä tarkistuksia esim. seuraavista asioista?
 
   * Mitkä kaupat pitäisi ehkä löytää? Mikä on hyväksytty tulos ?
   * Mitä tapahtuu jos GPS / sijaintitieto ei ole käytössä?
