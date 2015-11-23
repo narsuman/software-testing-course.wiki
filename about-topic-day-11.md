@@ -1,5 +1,5 @@
 ## Harjoitusten teko jatkuu
 
-Tunnin alussa Conmio -firman (kait?) esittelyä, loppuaika harjoitusten tekoa ja ohjausta.
+14:15 Conmio -firman (kait?) esittelyä, muu aika harjoitusten tekoa ja ohjausta.
 
 
