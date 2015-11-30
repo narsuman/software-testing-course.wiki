@@ -18,6 +18,7 @@ Ennen koetta kannattaa kerrata seuraavia:
   * Testiautomaatio
   * Regressiotestaus, mitä se tarkoittaa
   * Yksikkötesti, mikä se on ? 
+  * [Mitä on tutkivatestaus / Explorative testing](https://en.wikipedia.org/wiki/Exploratory_testing)
 
 
  
