@@ -2,6 +2,7 @@
 
 Ennen koetta kannattaa kerrata seuraavia:
 
+  * [Tenttiin tuleva materiaali](https://drive.google.com/folderview?id=0B-hPgXTXfK9EfjZ6a1RBRkcxWC1tYXRCVUlDT25TdmZrN0l4d0p5bEc2dkVVSTVOc2NVQXM&usp=sharing)
 
   * https://en.wikipedia.org/wiki/Software_testing
   * ISTQB ?
@@ -18,5 +19,5 @@ Ennen koetta kannattaa kerrata seuraavia:
   * Regressiotestaus, mitä se tarkoittaa
   * Yksikkötesti, mikä se on ? 
 
-[Tenttiin joulu 2015](https://drive.google.com/folderview?id=0B-hPgXTXfK9EfjZ6a1RBRkcxWC1tYXRCVUlDT25TdmZrN0l4d0p5bEc2dkVVSTVOc2NVQXM&usp=sharing)
+
  
