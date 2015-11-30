@@ -1,10 +1,22 @@
 ## Tenttimateriaali
 
-Kannattaa kerrata seuraavaa:
-
-https://en.wikipedia.org/wiki/Software_testing
+Ennen koetta kannattaa kerrata seuraavia:
 
 
+  * https://en.wikipedia.org/wiki/Software_testing
+  * ISTQB ?
+  * Testisuunnittelu, millainen on hyvä testi?
+  * Testisuunnittelun lähtökohtia: asiakasvaatimukset, riskit, käyttötilanteet, toiminnalliset ja ei-toiminnalliset vaatimukset
+  * Testauksen eri tasot (testing levels)
+  * Mitä tarkoittaa käyttötapaus eli Use Case
+  * Toiminnallinen testi
+  * Ei-toiminnallinen testi
+  * Testisuunnitelma
+  * Yleissuunnitelma (MTP)
+  * CI-prosessi (Jatkuvaintegrointi)
+  * Testiautomaatio
+  * Regressiotestaus, mitä se tarkoittaa
+  * Yksikkötesti, mikä se on ? 
 
 [Tenttiin joulu 2015](https://drive.google.com/folderview?id=0B-hPgXTXfK9EfjZ6a1RBRkcxWC1tYXRCVUlDT25TdmZrN0l4d0p5bEc2dkVVSTVOc2NVQXM&usp=sharing)
  
