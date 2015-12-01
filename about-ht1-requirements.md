@@ -1,4 +1,4 @@
-# OPETTAJA SÖSSI palautuslaatikon kanssa..
+# Tarkista seuraavat!
 
 Käykää ryhmissä läpi alla oleva palaute ja tehkää tarvittaessa korjauksia HT1-palautukseenne! Tämä koskee aika monia teistä! Palauttakaa korjattu versio HT1-palautuslaatikoon! HUOM! tuo alkuperäinen henkilökohtainen palautuskansio ei ole enää käytössä. Siinä ei voi antaa kommentteja!! 
 MEIKSIN MOKA! TV:Narsu
