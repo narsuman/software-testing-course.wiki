@@ -2,7 +2,7 @@
 
 ![](http://img1.wikia.nocookie.net/__cb20140219081356/theflophouse/images/2/29/Sarlacc.jpg)
 
-# HUOMIO! [HT1-valikatselmointi tuloksia!](about-ht1-requirements)
+# HUOMIO! [Tentti 7.12.2015 Klo 12:15 -> ](course-exam-2015)
 
 
 
