@@ -19,6 +19,7 @@ Ennen koetta kannattaa kerrata seuraavia:
   * Regressiotestaus, mitä se tarkoittaa
   * Yksikkötesti, mikä se on ? 
   * [Mitä on tutkivatestaus / Explorative testing](https://en.wikipedia.org/wiki/Exploratory_testing)
+  * [Mitä on Mallipohjainen testaus / Model based testing](https://en.wikipedia.org/wiki/Model-based_testing)
 
 
  
