@@ -9,7 +9,7 @@ Ennen koetta kannattaa kerrata seuraavia:
   * Testisuunnittelu, millainen on hyvä testi?
   * Testisuunnittelun lähtökohtia: asiakasvaatimukset, riskit, käyttötilanteet, toiminnalliset ja ei-toiminnalliset vaatimukset
   * Testauksen eri tasot (testing levels)
-  * Mitä tarkoittaa käyttötapaus eli Use Case
+  * Mitä tarkoittaa käyttötapaus eli Use Case. Mikä sen merkitys on testauksen kannalta ?
   * Toiminnallinen testi
   * Ei-toiminnallinen testi
   * Testisuunnitelma
