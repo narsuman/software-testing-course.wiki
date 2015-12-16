@@ -12,7 +12,7 @@ Omalle koneelle asennettaessa testit voi ajaa suoraan, työpöydättömälle vir
 
 ## Esimerkki asennus
 
-(Robot Framework asennus)[https://bitbucket.org/robotframework/webdemo/wiki/Home#rst-header-downloading-demo-package)
+(Robot Framework asennus)[https://bitbucket.org/robotframework/webdemo/wiki/Home#rst-header-downloading-demo-package]
 
 ## Palautettava tulos:
 
