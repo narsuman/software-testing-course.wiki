@@ -17,6 +17,7 @@ Omalle koneelle asennettaessa testit voi ajaa suoraan, työpöydättömälle vir
   * [VNC ?](https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=vnc+linux)
   * [Aiempi materiaali]()
   * [Robot Framework ohjeita N4S muodossa](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework)
+  * [Robot Frame work ja vagrant pohjainen testiympäristö](https://github.com/N4SJAMK/contriboard_test_automation_envs)
 
 ## Palautettava tulos:
 
