@@ -15,6 +15,7 @@ Omalle koneelle asennettaessa testit voi ajaa suoraan, työpöydättömälle vir
   * [Robot Framework asennus](https://bitbucket.org/robotframework/webdemo/wiki/Home#rst-header-downloading-demo-package)
   * [VNC ?](https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=vnc+linux)
   * [Aiempi materiaali]()
+  * [Robot Framework ohjeita N4S muodossa](https://github.com/N4SJAMK/teamboard-test/tree/master/robot-framework)
 
 ## Palautettava tulos:
 
