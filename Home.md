@@ -2,7 +2,7 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/8990/johnny-automatic-dental-exam.png&disposition=attachment)
 
-# HUOMIO! [Tentti 7.12.2015 Klo 12:15 -> ](course-exam-2015)
+# HUOMIO! [Uusintatentti 21.12.2015 Klo 12:15, D334](course-exam-2015)
 
 
 
