@@ -10,6 +10,10 @@ Ryhmä valitsee testikohteekseen haluamansa nettisivun ja jokainen jäsen kirjoi
 
 Omalle koneelle asennettaessa testit voi ajaa suoraan, työpöydättömälle virtuaalikoneelle asennettaessa vaaditaan vnc4server virtuaaliseksi näytöksi ja VNC Viewer näytön tarkasteluun.
 
+## Esimerkki asennus
+
+(Robot Framework asennus)[https://bitbucket.org/robotframework/webdemo/wiki/Home#rst-header-downloading-demo-package)
+
 ## Palautettava tulos:
 
 Palautustilanne: Tarkistetaan tunnilla/ sähköposti
